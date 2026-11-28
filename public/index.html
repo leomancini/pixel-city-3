@@ -19,11 +19,15 @@
     /* Text metrics: one size on every screen. The font is pixel-exact at
        multiples of 10px. */
     --text: 20px; --line: 27px; --go-text: 30px;
-    --option-pad: 4px; --indent: 24px;
-    --cursor-w: 8px; --cursor-h: 14px; --cursor-top: 11px;
+    /* Space above and below each option: 4px when the card has the room, and
+       less (whole pixels, down to none) on a card too short to hold four
+       lines of text and three options otherwise. 226px is the inside of that
+       card with no space between options; each pixel of padding costs five. */
+    --option-pad: clamp(0px, round(down, calc((100cqh - 226px) / 5), 1px), 4px); --indent: 24px;
+    --cursor-w: 8px; --cursor-h: 14px; --cursor-top: calc(var(--option-pad) + 7px);
     /* Leading above the first line's capitals / below the last option's
        baseline, plus the 8px the card's border and inner line take. */
-    --ink-top: 15px; --ink-bottom: 15px;
+    --ink-top: 15px; --ink-bottom: 12px;
   }
   @font-face {
     font-family: "Analog Mono Plus";
@@ -119,6 +123,8 @@
 
   .dialog {
     position: relative;
+    /* Lets the spacing inside measure the card's height (cqh). */
+    container-type: size;
     flex: 1;
     min-height: 0;
     display: flex;
@@ -143,7 +149,7 @@
     border-radius: calc(var(--radius) - 5px);
     /* Optical padding: the glyph ink (not the line box) sits --card-pad from
        the card's outer edge on every side. */
-    padding: calc(var(--card-pad) - var(--ink-top)) calc(var(--card-pad) - 8px) calc(var(--card-pad) - var(--ink-bottom));
+    padding: calc(var(--card-pad) - var(--ink-top)) calc(var(--card-pad) - 8px) calc(var(--card-pad) - var(--ink-bottom) - var(--option-pad));
     /* The text sits at the top and the options at the bottom, with whatever
        room is left over between them. */
     display: flex;
@@ -363,7 +369,7 @@
   // Phone layout: the screen is the column's width, and as tall as that (square)
   // unless the height left over once the card has a bare minimum and the
   // buttons theirs is less; then the picture is cropped top and bottom.
-  const CARD_MIN = 190;
+  const CARD_MIN = 236;
   function fitFrame() {
     const main = document.querySelector("main");
     const gap = parseFloat(getComputedStyle(main).rowGap) || 20;
