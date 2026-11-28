@@ -1,0 +1,12 @@
+{
+ "id": "c5-d4-t4",
+ "scene": "The rubber floor springs beneath your sneakers.",
+ "arrive": "Bouncy Castle Block",
+ "options": [],
+ "next": [
+  "c5-d4"
+ ],
+ "picture": "Inside a bulbous lift car with padded walls and springy floors, the boy stands centre gripping a yellow safety rail with his skateboard tucked underarm. On the left, a poodle wears goggles. On the right, windows show giant vinyl spires inflating in mid-air.",
+ "shown": [],
+ "view": "interior"
+}

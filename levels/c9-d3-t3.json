@@ -1,0 +1,12 @@
+{
+ "id": "c9-d3-t3",
+ "scene": "The timber cabin sways gently over jade water.",
+ "arrive": "Jade Junk Harbour",
+ "options": [],
+ "next": [
+  "c9-d3"
+ ],
+ "picture": "Inside the junk cabin, the player stands centre in roller skates by brass railings. On the left, an old passenger sips tea on a cushioned bench. Round wooden windows along the right show pagoda silhouettes gliding across green waves under the warm amber glow of a solar sail.",
+ "shown": [],
+ "view": "interior"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "c1-d5-t5",
+ "scene": "The timber trolley clatters along.",
+ "arrive": "Fountain Pen Lane",
+ "options": [],
+ "next": [
+  "c1-d5"
+ ],
+ "picture": "Inside a wooden open-air trolley, the elderly man in the orange cardigan sits holding his wooden cane on a polished pine bench at the left. In the centre, an operator pumps a tall brass crank. Through arched side windows at the right, flapping sheets of paper and giant ink pots glide past.",
+ "shown": [],
+ "view": "interior"
+}

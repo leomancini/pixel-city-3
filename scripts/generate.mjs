@@ -320,7 +320,7 @@ async function generateImage(player, { scene, picture, options, view }, prompt, 
   const context = history.length
     ? `\nStory so far: ${last ? "the second attached image is the PREVIOUS PICTURE, which" : "the previous picture"} showed "${previousScene(history)}"${previous?.picture ? ` (${previous.picture})` : ""}. The player then chose "${prompt}". The new picture is the next moment of the same story and shows what that choice led to.${last ? " Keep the player, any companions, carried objects, the weather and the time of day looking exactly as they do in the previous picture, drawn at the same size with the same camera. If the story stays in the same place, keep that place recognisably the same, changed by what the choice did. If the story moves somewhere new, draw the new place from scratch, in the same world. The previous picture is a guide to content only: the camera, flatness, pixel sharpness and style come from the style reference, even where the previous picture differs from it, so redraw everything with crisp, hard-edged pixels and never copy any blur or softness, and if the previous picture has dark empty bands along its top or bottom, do not reproduce them: fill the whole square." : " Keep whatever carries over (the same character, companions, objects, weather and time of day)."} Do not simply redraw the previous picture: the new picture must clearly show the result of the choice.`
     : "";
-  const inside = view === "interior"
+  const inside = view === "interior" && history.length
     ? `\nThis picture moves inside the vehicle. Its camera and scale come from the Camera and Scale rules above, not from the previous picture: draw the player much larger than there, but keep their face, hair, clothes and what they carry exactly as in the previous picture.`
     : "";
   const zoom = close
@@ -330,7 +330,7 @@ async function generateImage(player, { scene, picture, options, view }, prompt, 
       : "";
   // The picture has to agree with the choices offered under it: each one's
   // subject is drawn, and a door the player can "open" is drawn shut.
-  const choices = `\nThe player will next choose one of these three options, so the picture must clearly show the subject of each one, large enough to recognise, each in a different part of the picture:\n${options
+  const choices = !options.length ? "" : `\nThe player will next choose one of these three options, so the picture must clearly show the subject of each one, large enough to recognise, each in a different part of the picture:\n${options
     .map((o, i) => `${i + 1}. "${o.label}"${o.shown ? `: ${o.shown}` : ""}`)
     .join("\n")}\nNone of these has happened yet. Show the moment before: all three subjects are visible and still in their untouched state. The option names above are only to tell you what to draw: do not write them, or any other words, in the picture, not as a caption strip and not on a sign.`;
   const interaction = await ai.interactions.create({
@@ -526,6 +526,60 @@ The three options are three different things to do on board, each about somethin
       made += 1;
       await saveLedger();
       console.log(`${id}  $${ledger.usd.toFixed(2)}  ${made_.scene}  [${made_.options.join(" | ")}]`);
+      return;
+    } catch (err) {
+      console.error(`${id} attempt ${attempt} failed: ${String(err.message).slice(0, 200)}`);
+      await saveLedger();
+      await new Promise((r) => setTimeout(r, 4000 * attempt));
+    }
+  }
+  failed += 1;
+}
+
+// The trip into a district, seen from inside its transport: one picture and
+// one line of text per district, shown on the way in from any other district
+// while the game counts down to the stop. Its id is the ride "from itself":
+// c3-d2-t2 is the ride into c3-d2.
+const interiorId = (c, b) => rideId(c, b, b);
+const INTERIOR_FORMAT = {
+  type: "text",
+  mime_type: "application/json",
+  schema: { type: "object", properties: { scene: { type: "string" }, picture: { type: "string" } }, required: ["scene", "picture"] },
+};
+async function buildInterior(c, b) {
+  const id = interiorId(c, b);
+  if (await exists(id)) return;
+  if (ledger.usd >= BUDGET) { stopped = true; return; }
+  const player = CHARACTERS[c];
+  const [toName, transport, toAbout] = DISTRICTS[c][b];
+  const input = `The player is riding the ${transport} to ${toName}: ${toAbout}. They boarded it somewhere else in the city and it has not arrived yet.
+This is the ride itself, seen from inside the ${transport}: its seats or deck, its passengers and crew, its windows and what streams past them, with the first hints of ${toName} coming into view outside.
+The player reaches this ride from many different places, so do not mention where they came from, anyone travelling with them, or anything they carry beyond their own description.
+Reply with JSON:
+- "scene": one sentence, at most 8 words and 45 characters, in second person, present tense, about the feel of the ride: a sound, a sway, a glimpse through the window. Do not name ${toName} and do not say the ride has arrived: the game adds "Arriving at ${toName} in 3... 2... 1..." after it.
+- "picture": 35 to 55 words for the illustrator, never shown to the player, describing exactly what is visible inside the ${transport}: the player and where they sit or stand, the other passengers, the fittings, and what is seen through the windows.`;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const interaction = await ai.interactions.create({
+        model: TEXT_MODEL,
+        system_instruction: storySystem(player),
+        input,
+        response_format: INTERIOR_FORMAT,
+        generation_config: { thinking_level: "low" },
+        store: false,
+      });
+      spend("text", interaction.usage);
+      const story = JSON.parse(interaction.output_text);
+      if (typeof story.scene !== "string" || typeof story.picture !== "string") throw new Error("Interior model returned an unexpected shape");
+      const scene = tidyScene(story.scene);
+      if (scene.length > 60) throw new Error(`Scene too long (${scene.length}): ${scene}`);
+      const image = await generateImage(player, { scene, picture: story.picture, view: "interior", options: [] }, "", [], null);
+      const made_ = { id, scene, arrive: toName, options: [], next: [idOf(c, b, [])], picture: story.picture, shown: [], view: "interior" };
+      await writeFile(new URL(`${id}.jpg`, OUT), Buffer.from(image, "base64"));
+      await writeFile(new URL(`${id}.json`, OUT), JSON.stringify(made_, null, 1));
+      made += 1;
+      await saveLedger();
+      console.log(`${id}  $${ledger.usd.toFixed(2)}  ${scene}  -> ${toName}`);
       return;
     } catch (err) {
       console.error(`${id} attempt ${attempt} failed: ${String(err.message).slice(0, 200)}`);
@@ -827,7 +881,13 @@ async function writeIndex() {
   // Pictures are cached by browsers for a day. The pages add this number to
   // every picture address, so a rebuilt story is never shown with old pictures.
   const version = Date.now();
-  await writeFile(new URL("index.json", OUT), JSON.stringify({ version, starts, slots: SLOTS }));
+  // The rides into districts that have been drawn; the game plays one on the
+  // way into its district.
+  const interiors = [];
+  for (let c = 0; c < CHARACTERS.length; c++) for (let b = 0; b < DISTRICTS[c].length; b++) {
+    if (await exists(interiorId(c, b))) interiors.push(interiorId(c, b));
+  }
+  await writeFile(new URL("index.json", OUT), JSON.stringify({ version, starts, slots: SLOTS, interiors }));
   // Everything in one file for the gallery page: who plays where, and every
   // playable level's text and links.
   const characters = [];
@@ -841,9 +901,9 @@ async function writeIndex() {
       player: CHARACTERS[c],
       districts: ready.map((d) => { const [name, transport, about] = DISTRICTS[c][d]; return { id: idOf(c, d, []), name, transport, about }; }),
     });
-    for (const id of [...ids, ...(await ridesOf(c, ready))]) {
-      const { scene, options, next, picture, shown, view, beats, after } = await exists(id);
-      levels[id] = { scene, options, next, picture, shown, view, ...(beats ? { beats, after } : {}) };
+    for (const id of [...ids, ...(await ridesOf(c, ready)), ...ready.map((b) => interiorId(c, b)).filter((x) => interiors.includes(x))]) {
+      const { scene, options, next, picture, shown, view, beats, after, arrive } = await exists(id);
+      levels[id] = { scene, options, next, picture, shown, view, ...(beats ? { beats, after } : {}), ...(arrive ? { arrive } : {}) };
     }
   }
   await writeFile(new URL("gallery.json", OUT), JSON.stringify({ version, characters, levels }));
@@ -869,6 +929,22 @@ if (PILOT) {
     await rewireRides(c);
     await writeIndex();
   }
+} else if (process.argv.includes("--interiors")) {
+  //   node scripts/generate.mjs --interiors 0 3   the ride into each district of characters 0 and 3
+  // A character whose endings already have full rides of their own is skipped.
+  const who = process.argv.slice(process.argv.indexOf("--interiors") + 1).filter((x) => /^\d+$/.test(x)).map(Number);
+  for (const c of who.length ? who : CHARACTERS.map((_, c) => c)) {
+    if ((await ridesOf(c)).length) { console.log(`Skipping character ${c}: it has full rides`); continue; }
+    const ready = await readyDistricts(c);
+    const missing = (await Promise.all(ready.map((b) => exists(interiorId(c, b))))).filter((x) => !x).length;
+    const each = made ? (ledger.usd - startedAt) / made : 0.045;
+    if (missing && ledger.usd + missing * each > BUDGET) {
+      console.log(`Skipping interiors for character ${c}: ${missing} at about $${each.toFixed(3)} would pass the budget`);
+      continue;
+    }
+    await Promise.all(ready.map((b) => slot(() => buildInterior(c, b))));
+  }
+  await writeIndex();
 } else if (process.argv.includes("--variants")) {
   //   node scripts/generate.mjs --variants 14 3   more wordings for characters 14 and 3
   const who = process.argv.slice(process.argv.indexOf("--variants") + 1).filter((x) => /^\d+$/.test(x)).map(Number);

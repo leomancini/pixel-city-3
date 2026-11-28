@@ -1,0 +1,12 @@
+{
+ "id": "c1-d3-t3",
+ "scene": "The cushioned cabin sways gently.",
+ "arrive": "Paper Lantern Row",
+ "options": [],
+ "next": [
+  "c1-d3"
+ ],
+ "picture": "Inside the enclosed wooden rickshaw, the elderly player in his blue flat cap and orange cardigan sits on a red velvet bench holding his cane. Beside him sits a snoozing cat. Through large side windows, glowing red paper lanterns and billowing bamboo steamer smoke glide past.",
+ "shown": [],
+ "view": "interior"
+}

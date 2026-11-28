@@ -1,0 +1,12 @@
+{
+ "id": "c0-d1-t1",
+ "scene": "The cabin sways softly above the clouds.",
+ "arrive": "Rooftop Gardens",
+ "options": [],
+ "next": [
+  "c0-d1"
+ ],
+ "picture": "Inside the wooden cable car cabin, the player stands centre in her yellow raincoat, green boots, and red umbrella. To the left, a sleeping passenger rests on a bench. To the right, big glass windows reveal swirling mist and glowing green glass domes passing outside.",
+ "shown": [],
+ "view": "interior"
+}

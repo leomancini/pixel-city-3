@@ -1,0 +1,12 @@
+{
+ "id": "c2-d1-t1",
+ "scene": "Crates rattle as towers drift by.",
+ "arrive": "Robot Repair Yard",
+ "options": [],
+ "next": [
+  "c2-d1"
+ ],
+ "picture": "Inside the rumbling cargo truck, the player in her purple wheelchair sits on the left by strapped metal crates. In the centre, an apron-wearing driver steers. Wide windows stretch across the right wall, showing flashing neon spires and smoking junkyard cranes rolling past under an orange sky.",
+ "shown": [],
+ "view": "interior"
+}

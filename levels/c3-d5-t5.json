@@ -1,0 +1,12 @@
+{
+ "id": "c3-d5-t5",
+ "scene": "Glass bottles clink softly as neon glows.",
+ "arrive": "Night Bakery Street",
+ "options": [],
+ "next": [
+  "c3-d5"
+ ],
+ "picture": "Inside the open-sided milk float, crates of clinking bottles sit on the left. The player sits centre on a wooden bench beside a drowsy cat in an apron. On the right, a friendly robot steers. Broad windows show glowing pastry shop signs and warm lamplight streaming smoothly past outside.",
+ "shown": [],
+ "view": "interior"
+}

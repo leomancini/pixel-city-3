@@ -1,0 +1,12 @@
+{
+ "id": "c0-d3-t3",
+ "scene": "The brass car clatters along gleaming tracks.",
+ "arrive": "Clocktower Square",
+ "options": [],
+ "next": [
+  "c0-d3"
+ ],
+ "picture": "Inside a wooden tram, the player in a yellow raincoat and green boots holds a brass handrail on the left. Other passengers sit on velvet benches along the centre. On the right, large rectangular windows reveal blurry cobblestone alleys and the silhouette of a massive geared tower rising above.",
+ "shown": [],
+ "view": "interior"
+}

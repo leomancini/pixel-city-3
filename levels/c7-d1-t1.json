@@ -1,0 +1,12 @@
+{
+ "id": "c7-d1-t1",
+ "scene": "Brass bells chime over rooftops.",
+ "arrive": "Snow Globe Works",
+ "options": [],
+ "next": [
+  "c7-d1"
+ ],
+ "picture": "Inside the wooden sleigh tram, velvet benches line the floor. On the left, a badger passenger naps beside a glowing stove. In the centre, the lanky boy in his orange vest watches through arched frosted windows. On the right, glowing workshop chimneys and spinning gears speed past in the twilight snow.",
+ "shown": [],
+ "view": "interior"
+}

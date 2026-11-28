@@ -1,0 +1,12 @@
+{
+ "id": "c4-d2-t2",
+ "scene": "The brass cage hums as roosts spin past.",
+ "arrive": "Pigeon Post Tower",
+ "options": [],
+ "next": [
+  "c4-d2"
+ ],
+ "picture": "Inside a curving brass lift, the player in her lilac scarf and mustard coat stands centre, holding a polished rail. On the left, a conductor checks a ticking meter. On the right, a mail clerk sits beside canvas sacks. Through tall curved glass, spiralling pigeon perches and fluttering wings blur upward.",
+ "shown": [],
+ "view": "interior"
+}

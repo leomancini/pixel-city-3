@@ -1,0 +1,12 @@
+{
+ "id": "c8-d2-t2",
+ "scene": "Rain taps gently on the hovering glass.",
+ "arrive": "New Albion Clockworks",
+ "options": [],
+ "next": [
+  "c8-d2"
+ ],
+ "picture": "Inside the bus top deck, the grandmother in pink tracksuit sits on red patterned seats on the left, white dog at her feet. A brass-plated conductor stands centre punching tickets. A bowler-hatted gentleman reads a newspaper on the right. Through wide side windows, misty cobblestones and glowing red phone boxes glide by.",
+ "shown": [],
+ "view": "interior"
+}

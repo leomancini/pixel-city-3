@@ -1,0 +1,12 @@
+{
+ "id": "c13-d1-t1",
+ "scene": "The circular cabin hums, tilting gently upward.",
+ "arrive": "Upside-Down Museum",
+ "options": [],
+ "next": [
+  "c13-d1"
+ ],
+ "picture": "Inside the curved glass revolving elevator, the player stands centre holding her sketchbook, gripped by sudden low gravity. On the left, a tourist straps on magnetic boots. Curved glass walls reveal inverted gallery spires rushing past outside, while on the right, a brass altitude dial spins wildly beside glowing floor indicator lights.",
+ "shown": [],
+ "view": "interior"
+}

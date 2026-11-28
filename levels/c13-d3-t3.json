@@ -1,0 +1,12 @@
+{
+ "id": "c13-d3-t3",
+ "scene": "Brass gears chime as the cars sway gently.",
+ "arrive": "Clockwork Zoo",
+ "options": [],
+ "next": [
+  "c13-d3"
+ ],
+ "picture": "A side view inside the ornate brass train car. On the left, two robot passengers sit quietly. In the centre, the teenage girl in her blue windbreaker grips an overhead pole. On the right, arched windows reveal tall mechanical giraffe cranes and ticking aviaries gliding by outside.",
+ "shown": [],
+ "view": "interior"
+}

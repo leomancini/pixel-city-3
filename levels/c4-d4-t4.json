@@ -1,0 +1,12 @@
+{
+ "id": "c4-d4-t4",
+ "scene": "The wooden carriage sways softly.",
+ "arrive": "Tea Garden Steps",
+ "options": [],
+ "next": [
+  "c4-d4"
+ ],
+ "picture": "Inside a wooden gondola, the player stands centre in her mustard coat and lilac scarf. To the left, an old passenger sips tea on a cushioned bench. To the right, brass levers hum near an open arched window revealing misty hillside bushes and terracotta rooftops passing outside.",
+ "shown": [],
+ "view": "interior"
+}

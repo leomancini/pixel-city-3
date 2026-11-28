@@ -1,0 +1,12 @@
+{
+ "id": "c9-d2-t2",
+ "scene": "The sleek cabin hums softly.",
+ "arrive": "Sakura Circuit Arcade",
+ "options": [],
+ "next": [
+  "c9-d2"
+ ],
+ "picture": "Inside a sleek bullet train carriage, the player in red bomber jacket and white roller skates stands centre in the aisle. Passengers sit in blue seats left and right. Through panoramic windows, blurred pink cherry blossoms and glowing neon torii gates streak past at high speed under glowing overhead light panels.",
+ "shown": [],
+ "view": "interior"
+}

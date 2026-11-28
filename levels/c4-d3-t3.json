@@ -1,0 +1,12 @@
+{
+ "id": "c4-d3-t3",
+ "scene": "The cable car sways through mist.",
+ "arrive": "Hot Spring Terraces",
+ "options": [],
+ "next": [
+  "c4-d3"
+ ],
+ "picture": "Inside a wooden cable car, the player stands centre holding an overhead strap. On the left, an old conductor operates brass levers. On the right, a passenger naps on a red cushioned bench. Wide windows span the car, showing foggy cliff sides, distant rising steam plumes, and faint stone terraced rooftops.",
+ "shown": [],
+ "view": "interior"
+}

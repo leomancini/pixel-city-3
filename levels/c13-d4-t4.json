@@ -1,0 +1,12 @@
+{
+ "id": "c13-d4-t4",
+ "scene": "The capsule hums as paper cranes dart outside.",
+ "arrive": "Origami Wind Tunnel",
+ "options": [],
+ "next": [
+  "c13-d4"
+ ],
+ "picture": "Inside a curved glass pod, the player stands centre holding her sketchbook. On the left, an old passenger sleeps on a plush bench. Through clear tube walls, neon rings blur by, while on the right, giant mechanical origami swans soar past into bright draft tunnels.",
+ "shown": [],
+ "view": "interior"
+}

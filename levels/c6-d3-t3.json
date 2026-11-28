@@ -1,0 +1,12 @@
+{
+ "id": "c6-d3-t3",
+ "scene": "The rattling cage sinks into humming purple neon.",
+ "arrive": "Vinyl Vaults",
+ "options": [],
+ "next": [
+  "c6-d3"
+ ],
+ "picture": "Inside a cage-like freight elevator, the boy in the denim jacket stands near the centre, camera hanging from his neck. On the left, a tall operator leans on a brass lever. Behind the steel mesh walls, glowing neon signage and spinning neon discs blur past as the car descends.",
+ "shown": [],
+ "view": "interior"
+}

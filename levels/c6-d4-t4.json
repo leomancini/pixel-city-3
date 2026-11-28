@@ -1,0 +1,12 @@
+{
+ "id": "c6-d4-t4",
+ "scene": "The cart rattles past tall green walls.",
+ "arrive": "Movie Set Backlot",
+ "options": [],
+ "next": [
+  "c6-d4"
+ ],
+ "picture": "Inside an open-sided golf-cart shuttle facing right, a driver in an orange cap grips the steering wheel far left. The curly-haired boy sits in the centre bench with his camera ready, next to a sleepy mime passenger, while wooden fake building facades and studio scaffolding roll past outside on the right.",
+ "shown": [],
+ "view": "interior"
+}

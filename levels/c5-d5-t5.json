@@ -1,0 +1,12 @@
+{
+ "id": "c5-d5-t5",
+ "scene": "The yellow bus rattles uphill.",
+ "arrive": "Dinosaur Museum Roof",
+ "options": [],
+ "next": [
+  "c5-d5"
+ ],
+ "picture": "Inside the yellow bus, vinyl seats line the floor. On the left, the dark-haired boy in his green striped shirt clutches his skateboard. In the centre, sleepy students chat together. Large side windows on the right reveal the rooftop silhouettes of mechanical dinosaur skeletons stomping across a bright sunny skyline.",
+ "shown": [],
+ "view": "interior"
+}

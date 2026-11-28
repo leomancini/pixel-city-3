@@ -1,0 +1,12 @@
+{
+ "id": "c12-d0-t0",
+ "scene": "The green carriage sways among drifting clouds.",
+ "arrive": "Bonsai Sky Nursery",
+ "options": [],
+ "next": [
+  "c12-d0"
+ ],
+ "picture": "Inside a wooden tram carriage, the grandfather in his navy apron stands on the left holding his plant-laden bicycle. Centred passengers sit on vine-wrapped wicker benches reading maps, while on the right a smiling conductor punches tickets. Wide picture windows reveal floating islands crowned with giant potted pine trees drifting by outside.",
+ "shown": [],
+ "view": "interior"
+}

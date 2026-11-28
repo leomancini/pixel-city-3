@@ -1,0 +1,12 @@
+{
+ "id": "c2-d0-t0",
+ "scene": "Engines hum as mist drifts past.",
+ "arrive": "Sky Dock",
+ "options": [],
+ "next": [
+  "c2-d0"
+ ],
+ "picture": "Inside the wood-panelled cabin, brass lamps gently sway. A South Asian girl with a long black braid in a teal hoodie sits in her purple wheelchair near the middle. An owl-headed passenger reads left, a badger conductor checks tickets right, and round portholes reveal pink clouds and wooden moorings.",
+ "shown": [],
+ "view": "interior"
+}

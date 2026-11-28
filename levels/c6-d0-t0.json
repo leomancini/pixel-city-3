@@ -1,0 +1,12 @@
+{
+ "id": "c6-d0-t0",
+ "scene": "The tram hums, swaying gently into red neon glow.",
+ "arrive": "Photo Bazaar",
+ "options": [],
+ "next": [
+  "c6-d0"
+ ],
+ "picture": "Inside the night tram, flat side view. On the left, an old woman sleeps beneath an amber lamp. In the centre, the boy with dark curly hair and glasses holds a brass handrail. On the right, windows show passing strings of glowing red bulbs and clotheslines draped with glossy prints.",
+ "shown": [],
+ "view": "interior"
+}

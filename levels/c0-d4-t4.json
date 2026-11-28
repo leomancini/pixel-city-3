@@ -1,0 +1,12 @@
+{
+ "id": "c0-d4-t4",
+ "scene": "The bus rumbles down wet streets.",
+ "arrive": "Moonlit Laundromat",
+ "options": [],
+ "next": [
+  "c0-d4"
+ ],
+ "picture": "Inside a dim bus, the player sits centre in yellow raincoat with red umbrella. An old badger in a coat dozes left. Yellow handrails line the ceiling. Bright neon signs of a glowing storefront with spinning blue washers shine right through large rain-streaked windows.",
+ "shown": [],
+ "view": "interior"
+}

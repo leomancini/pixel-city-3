@@ -1,0 +1,12 @@
+{
+ "id": "c7-d3-t3",
+ "scene": "The wicker creaks gently as clouds drift past.",
+ "arrive": "Balloon Fields",
+ "options": [],
+ "next": [
+  "c7-d3"
+ ],
+ "picture": "Inside the woven basket, a bearded pilot stands far left pulling burner ropes. In the centre, the lanky boy in his orange vest peers over the padded rim. On the right, a girl clutches a brass telescope. Through open portholes, colourful drifting canopies float beneath a blue sky.",
+ "shown": [],
+ "view": "interior"
+}

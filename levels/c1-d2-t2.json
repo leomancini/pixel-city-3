@@ -1,0 +1,12 @@
+{
+ "id": "c1-d2-t2",
+ "scene": "Cables hum as brass gears gently sway.",
+ "arrive": "Observatory Hill",
+ "options": [],
+ "next": [
+  "c1-d2"
+ ],
+ "picture": "Inside a sloped wooden funicular, the bearded elderly player in his orange cardigan sits on a polished bench on the left, gripping his cane. In the centre, an astronomer naps over star charts. Through wide glass windows on the right, hillside pine trees and distant brass telescope domes slide past.",
+ "shown": [],
+ "view": "interior"
+}

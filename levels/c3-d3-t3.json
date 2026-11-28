@@ -1,0 +1,12 @@
+{
+ "id": "c3-d3-t3",
+ "scene": "The rickshaw rattles as breezes swirl.",
+ "arrive": "Windmill Flats",
+ "options": [],
+ "next": [
+  "c3-d3"
+ ],
+ "picture": "Inside the open canopy rickshaw, a cyclist pedals on the far left. The player in his teal jacket sits on the striped vinyl bench at centre holding his messenger bag, beside an old woman knitting on the right. Wide side windows show spinning windmill blades and billowing laundry lines streaming past.",
+ "shown": [],
+ "view": "interior"
+}

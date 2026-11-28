@@ -1,0 +1,12 @@
+{
+ "id": "c3-d2-t2",
+ "scene": "The bus sways beneath neon rain.",
+ "arrive": "Jazz Basement",
+ "options": [],
+ "next": [
+  "c3-d2"
+ ],
+ "picture": "Inside a dim bus, the tall Latino man in a teal bomber jacket sits centre by a wet window. Sleeping passengers occupy seats to the left. The driver sits far left. Outside the right windows, blurred blue streetlights and a glowing saxophone neon sign streak through darkness.",
+ "shown": [],
+ "view": "interior"
+}

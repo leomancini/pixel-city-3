@@ -1,0 +1,12 @@
+{
+ "id": "c2-d3-t3",
+ "scene": "Sweet pink steam rattles the windows.",
+ "arrive": "Candy Foundry",
+ "options": [],
+ "next": [
+  "c2-d3"
+ ],
+ "picture": "Inside a polished brass train carriage, the South Asian girl in her purple wheelchair sits on the left, looking right. At centre, a robotic conductor stamps tickets. On the right, an old badger naps on velvet seats. Outside the wide picture windows, towering peppermint chimneys puff magenta clouds.",
+ "shown": [],
+ "view": "interior"
+}

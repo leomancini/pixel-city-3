@@ -1,0 +1,12 @@
+{
+ "id": "c10-d1-t1",
+ "scene": "Steam curls past rattling noodle bowls.",
+ "arrive": "Cloud Noodle Factory",
+ "options": [],
+ "next": [
+  "c10-d1"
+ ],
+ "picture": "Inside the swaying carriage, red booths line the floor. On the left, a chef stirs boiling broth. In the centre, the player stands on roller skates holding a ceiling strap. On the right, a passenger slurps noodles. Outside wide windows, giant towers stringing noodle bridges through flour-dusted air speed past.",
+ "shown": [],
+ "view": "interior"
+}

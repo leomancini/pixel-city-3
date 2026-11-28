@@ -1,0 +1,12 @@
+{
+ "id": "c3-d1-t1",
+ "scene": "Brass pulleys groan as you ascend smoothly.",
+ "arrive": "Old Library Stacks",
+ "options": [],
+ "next": [
+  "c3-d1"
+ ],
+ "picture": "Inside a cage-like brass lift, the player stands centre holding a polished railing. On the left, stacked leather tomes wobble on wooden trolleys. On the right, an owl-faced attendant cranks a lever. Through wide lattice windows, towering oak bookshelves and rolling ladders glide steadily downwards.",
+ "shown": [],
+ "view": "interior"
+}

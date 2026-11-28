@@ -1,0 +1,12 @@
+{
+ "id": "c10-d5-t5",
+ "scene": "Brass gears hum as glass panels glide past.",
+ "arrive": "Puzzle Box Hotel",
+ "options": [],
+ "next": [
+  "c10-d5"
+ ],
+ "picture": "Inside a giant revolving brass door compartment, the young woman with a black ponytail, red bomber jacket, and white roller skates stands holding an ornate brass grab-bar. Beside her sits a suited passenger reading a brochure, while through curved glass panels shifting checkered tiles and shifting geometric hotel corridors spin past.",
+ "shown": [],
+ "view": "interior"
+}

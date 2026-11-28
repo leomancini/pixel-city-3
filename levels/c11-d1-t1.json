@@ -1,0 +1,12 @@
+{
+ "id": "c11-d1-t1",
+ "scene": "Neon hums as glowing signs blur past.",
+ "arrive": "Starlight Convenience Arcade",
+ "options": [],
+ "next": [
+  "c11-d1"
+ ],
+ "picture": "A glass-walled walkway capsule lit with cyan strips. On the rubber floor, the silver-haired boy in a mint hoodie and headphones stands holding his dance bag. Beside him, an android passenger clutches groceries. Outside the wide side windows, giant neon ramen signs and flashing claw-machine displays glide swiftly past.",
+ "shown": [],
+ "view": "interior"
+}

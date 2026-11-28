@@ -1,0 +1,12 @@
+{
+ "id": "c2-d4-t4",
+ "scene": "The cabin hums softly as starry mists drift by.",
+ "arrive": "Planetarium Dome",
+ "options": [],
+ "next": [
+  "c2-d4"
+ ],
+ "picture": "Inside the glowing star shuttle, a South Asian girl with a long braid, teal hoodie, and purple wheelchair sits on the left. In the centre, an alien passenger sleeps in a reclining seat. Across large right windows, swirling purple stardust and a faint curved silhouette of a dome stream past.",
+ "shown": [],
+ "view": "interior"
+}

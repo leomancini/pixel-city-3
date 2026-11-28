@@ -245,6 +245,12 @@
   // A ride (c0-d1-t3) is the trip from one district to another; where an
   // option leads, look through the ride to the district it arrives in.
   const isRide = (id) => /-t\d+$/.test(id);
+  // A district with a ride of its own (c3-d2-t2 is the ride into c3-d2) is
+  // entered by that ride.
+  const viaRide = (id) => {
+    const ride = /^c\d+-d(\d+)$/.test(id) && `${id}-t${id.split("-d")[1]}`;
+    return ride && data.levels[ride] ? ride : id;
+  };
   const arrivalOf = (id) => (isRide(id) ? data.levels[id].next[0] : id);
   const district = (id) => {
     for (const character of data.characters) {
@@ -377,7 +383,7 @@
     let row = 5;
     hops.forEach((hop, n) => {
       const from = block.leaves[hop.leaf];
-      const next = from && data.levels[hop.leaf].next[hop.option];
+      const next = from && viaRide(data.levels[hop.leaf].next[hop.option]);
       if (!next) return;
       prefix += `/${hop.leaf}.${hop.option}`;
       // The branch comes down from the number that was picked, through the

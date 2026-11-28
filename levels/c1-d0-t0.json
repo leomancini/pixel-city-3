@@ -1,0 +1,12 @@
+{
+ "id": "c1-d0-t0",
+ "scene": "The wooden cabin gently rocks on waves.",
+ "arrive": "Canal Quarter",
+ "options": [],
+ "next": [
+  "c1-d0"
+ ],
+ "picture": "Inside a wooden water taxi, the elderly player sits centre on a bench with his cane. Left, a commuter reads a paper. Right, a captain steers near a brass bell. Through large windows across the rear, stone arches and floating tea houses glide past under warm paper lanterns.",
+ "shown": [],
+ "view": "interior"
+}

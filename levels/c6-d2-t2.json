@@ -1,0 +1,12 @@
+{
+ "id": "c6-d2-t2",
+ "scene": "The wooden oars splash in glowing water.",
+ "arrive": "Flooded Subway Garden",
+ "options": [],
+ "next": [
+  "c6-d2"
+ ],
+ "picture": "Inside a wide wooden rowboat, the dark-haired boy in his denim jacket sits on a polished bench in the centre. A silent rower grips oars on the left, an old passenger reads on the right, and arched tunnel openings reveal glowing green lily pads floating past in the dark.",
+ "shown": [],
+ "view": "interior"
+}

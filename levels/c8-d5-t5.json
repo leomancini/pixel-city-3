@@ -1,0 +1,12 @@
+{
+ "id": "c8-d5-t5",
+ "scene": "The carriage hums over towering green spirals.",
+ "arrive": "Hedge Maze Mansion",
+ "options": [],
+ "next": [
+  "c8-d5"
+ ],
+ "picture": "Inside a plush brass-trimmed hover carriage, the silver-haired grandmother and her white dog sit centre on velvet cushions. On the left, an owl conductor checks tickets. Wide windows reveal enormous topiary arches rushing past, and a clockwork automaton sits quietly on the right beside an ornate brass handrail.",
+ "shown": [],
+ "view": "interior"
+}

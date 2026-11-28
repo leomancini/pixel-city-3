@@ -537,6 +537,34 @@
   // Every session starts somewhere different, and so with a different
   // character: never where the last session on this device started.
   let storyVersion = 0;   // changes whenever the story is rebuilt
+  // Rides into districts that have a picture of their own: c3-d2-t2 is the
+  // ride into c3-d2. A district reached from another one is entered by its
+  // ride when there is one.
+  let interiors = new Set();
+  const viaRide = (from, to) => {
+    const district = /^c\d+-d(\d+)$/.exec(to);
+    const ride = district && to + "-t" + district[1];
+    return ride && interiors.has(ride) && /^c\d+-d\d+-\d-\d$/.test(from) ? ride : to;
+  };
+  // On such a ride there is nothing to choose: its line of text, a countdown
+  // to the stop, and then the district itself.
+  const TICK_MS = 900;
+  const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+  async function countDown(data, text, ahead) {
+    const here = data.id;
+    const still = () => current === here;
+    setScene(text + " Arriving at " + data.arrive + " in 3...");
+    showOptions([]);
+    while (typing && still()) await pause(50);
+    for (const tick of [" 2...", " 1..."]) {
+      await pause(TICK_MS);
+      if (!still()) return;
+      sceneEl.append(tick);
+    }
+    await pause(TICK_MS);
+    if (still()) play(data.next[0], ahead[0]);
+  }
+  let current = null;     // the level on screen
   const slots = {};       // {quest}, {friend}, {tune} for this playthrough
   let sinceSlot = 9;      // levels since a slot was last mentioned
   const fill = (text) => String(text).replace(/\{(\w+)\}/g, (all, name) => slots[name] ?? all);
@@ -588,8 +616,9 @@
   async function pickStart() {
     const res = await fetch("/levels/index.json");
     if (!res.ok) throw new Error("Request failed");
-    const { starts, version, slots: lists } = await res.json();
+    const { starts, version, slots: lists, interiors: drawn } = await res.json();
     storyVersion = version || 0;
+    interiors = new Set(drawn || []);
     // This playthrough's quest, pen pal and tune, kept until the page closes.
     const any = (list) => list[Math.floor(Math.random() * list.length)];
     if (lists) for (const [name, list] of Object.entries(lists)) slots[name] ??= any(list);
@@ -766,8 +795,11 @@
       const welcome = "Welcome to Pixel City!" + (slots.quest ? " You're here looking for " + slots.quest + "." : "");
       const greet = level === 1 && arriving;
       if (greet) sinceSlot = 0;
-      setScene(greet ? welcome : words.scene);
-      const next = prefetch(data.next);
+      if (!data.arrive) setScene(greet ? welcome : words.scene);
+      current = data.id;
+      const next = prefetch(data.next.map((to) => viaRide(id, to)));
+      if (data.arrive) { countDown(data, words.scene, next); return; }
+      const nextId = (i) => viaRide(id, data.next[i]);
       // On a ride, a choice first plays out as a line of text under the same
       // picture; then on to wherever the ride arrives.
       // Then step off where it arrives, or stay on: one more line of text
@@ -786,7 +818,7 @@
         label: text,
         action: words.beats?.[i]
           ? () => { setScene(words.beats[i]); showOptions(stops()); }
-          : () => play(data.next[i], next[i]),
+          : () => play(nextId(i), next[i]),
       }));
       showOptions(choices);
     } catch (err) {

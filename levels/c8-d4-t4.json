@@ -1,0 +1,12 @@
+{
+ "id": "c8-d4-t4",
+ "scene": "The brass car sways, climbing steep tracks.",
+ "arrive": "Teapot Tower",
+ "options": [],
+ "next": [
+  "c8-d4"
+ ],
+ "picture": "Inside the curved tram, the pink-tracksuited grandmother and her white dog sit centre on red velvet. On the left, a conductor punches tickets. On the right, passengers sip cups. Through wide arched windows up high, giant ceramic spouts and steaming porcelain tiers tilt past as the car spirals upward.",
+ "shown": [],
+ "view": "interior"
+}

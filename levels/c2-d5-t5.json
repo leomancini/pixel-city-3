@@ -1,0 +1,12 @@
+{
+ "id": "c2-d5-t5",
+ "scene": "The glass cabin sways in the breeze.",
+ "arrive": "Wind Turbine Racetrack",
+ "options": [],
+ "next": [
+  "c2-d5"
+ ],
+ "picture": "Inside a wide glass gondola, a girl with a braid in a teal hoodie sits in her purple wheelchair at centre. On the left, an old robot passenger clutches a handrail. On the right, wide windows show gigantic white turbine blades spinning above elevated neon racing tracks under blue sky.",
+ "shown": [],
+ "view": "interior"
+}

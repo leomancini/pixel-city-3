@@ -1,0 +1,12 @@
+{
+ "id": "c12-d1-t1",
+ "scene": "The streetcar rattles round a bend.",
+ "arrive": "Bathhouse Chimney Street",
+ "options": [],
+ "next": [
+  "c12-d1"
+ ],
+ "picture": "Inside the timber streetcar, the grandfather sits left holding his plant bicycle. A cat sleeps on green velvet seats at centre, and a conductor in a cap stands right. Large windows show an approaching brick bathhouse chimney and steam clouds rising over old tiled rooftops.",
+ "shown": [],
+ "view": "interior"
+}

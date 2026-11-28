@@ -1,0 +1,12 @@
+{
+ "id": "c11-d2-t2",
+ "scene": "The hover ferry glides over humming water.",
+ "arrive": "Han River Sky Deck",
+ "options": [],
+ "next": [
+  "c11-d2"
+ ],
+ "picture": "Inside the sleek ferry cabin, passengers sit on bright blue bench seats. The silver-haired boy stands in the centre gripping an overhead rail with his bag slung across him. Wide panoramic windows line the wall, revealing sparkling river spray and distant rainbow fountain jets arcing against the sky.",
+ "shown": [],
+ "view": "interior"
+}

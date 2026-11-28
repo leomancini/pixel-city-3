@@ -1,0 +1,12 @@
+{
+ "id": "c10-d0-t0",
+ "scene": "Glass walls rattle as neon light floods in.",
+ "arrive": "Roller Rink Rooftop",
+ "options": [],
+ "next": [
+  "c10-d0"
+ ],
+ "picture": "Inside a glass-tube escalator ascending steeply, the player stands centre in her red jacket and skates, holding a glowing handrail. On the left, a commuter cat sleeps on a bench. On the right, large glass panes reveal shimmering disco lights and towering neon roof signs outside in the night sky.",
+ "shown": [],
+ "view": "interior"
+}

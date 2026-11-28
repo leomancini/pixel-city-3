@@ -1,0 +1,12 @@
+{
+ "id": "c12-d4-t4",
+ "scene": "The brass cage hums through root-filled rock.",
+ "arrive": "Seed Library Vault",
+ "options": [],
+ "next": [
+  "c12-d4"
+ ],
+ "picture": "A cross-section side view inside the descending brass-mesh lift. On the left, an owl conductor checks pocket watches. Centre, the player stands beside his plant-laden bicycle, holding the rail. On the right, glass windows reveal dark soil, glowing subterranean roots, and a tall shelf of labelled seed drawers sliding into view below.",
+ "shown": [],
+ "view": "interior"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "c1-d4-t4",
+ "scene": "The brass cage hums and sways gently.",
+ "arrive": "Chess Pavilion",
+ "options": [],
+ "next": [
+  "c1-d4"
+ ],
+ "picture": "Inside the lift, the player in blue cap and orange cardigan rests on his cane at centre. To the left sits a woman sipping hot tea from a porcelain cup. To the right, a glass window shows giant chess pieces perched atop rooftop hedges, basking under soft morning light.",
+ "shown": [],
+ "view": "interior"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "c0-d5-t5",
+ "scene": "The misty tram sways softly through raindrops.",
+ "arrive": "Puddle Park",
+ "options": [],
+ "next": [
+  "c0-d5"
+ ],
+ "picture": "Inside a vaporous cloud tram, the player in a yellow raincoat stands centre holding her red umbrella. On the left, a friendly duck passenger sits reading a newspaper. Wide panoramic windows right reveal giant shimmering puddles and glowing frog fountains rushing closer across the park floor below.",
+ "shown": [],
+ "view": "interior"
+}

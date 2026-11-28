@@ -1,0 +1,12 @@
+{
+ "id": "c7-d5-t5",
+ "scene": "The sled glides smoothly across the ice.",
+ "arrive": "Frozen Pond Fair",
+ "options": [],
+ "next": [
+  "c7-d5"
+ ],
+ "picture": "Inside the wooden sled cabin, warm lanterns glow along the ceiling. On the left, a bundled passenger sips cocoa. In the centre, the lanky boy sits on a velvet bench, kite on his back. Through the wide glass windows on the right, glowing fair lights and frosted banners rush past.",
+ "shown": [],
+ "view": "interior"
+}

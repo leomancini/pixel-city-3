@@ -1,0 +1,12 @@
+{
+ "id": "c11-d0-t0",
+ "scene": "Neon lights streak past as you sway.",
+ "arrive": "Hologram Dance Studio Row",
+ "options": [],
+ "next": [
+  "c11-d0"
+ ],
+ "picture": "Inside a sleek pod, the silver-haired boy in a mint hoodie sits left on glowing blue bench seats. An automated conductor drone hovers center beside sitting passengers. Through wide glass windows, giant holographic dancing silhouettes and bright neon billboards slide past against the dark city sky.",
+ "shown": [],
+ "view": "interior"
+}

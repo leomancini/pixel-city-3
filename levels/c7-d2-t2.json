@@ -1,0 +1,12 @@
+{
+ "id": "c7-d2-t2",
+ "scene": "The green hull hums over coral gardens.",
+ "arrive": "Lighthouse Reef",
+ "options": [],
+ "next": [
+  "c7-d2"
+ ],
+ "picture": "Inside a brass cabin, the boy in the orange vest sits on a wooden bench at centre, looking down at glowing glass floor panels where fish dart. To the left, an old sailor grips a steering wheel. Through wide starboard windows to the right, rocky islets and sea spray drift past.",
+ "shown": [],
+ "view": "interior"
+}

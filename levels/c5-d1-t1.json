@@ -1,0 +1,12 @@
+{
+ "id": "c5-d1-t1",
+ "scene": "The red deck sways past vibrant billboards.",
+ "arrive": "Comic Book Lane",
+ "options": [],
+ "next": [
+  "c5-d1"
+ ],
+ "picture": "Inside the bright top deck, patterned vinyl seats line the floor. On the left, the dark-haired boy in his green striped shirt grips his skateboard by a window. In the centre, an old man reads. Through big right-hand windows, colourful comic signs and towering superhero posters flash past.",
+ "shown": [],
+ "view": "interior"
+}

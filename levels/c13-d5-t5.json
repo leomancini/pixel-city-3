@@ -1,0 +1,12 @@
+{
+ "id": "c13-d5-t5",
+ "scene": "The sphere hums past neon vats.",
+ "arrive": "Bubble Laboratory",
+ "options": [],
+ "next": [
+  "c13-d5"
+ ],
+ "picture": "Inside a translucent orb lift, the Pacific Islander teenage girl with her high bun and sketchbook stands left. A seated cat wearing goggles sleeps centre on curved benching, while control dials glow softly right. Through curved glass walls, floating green orbs and mechanical copper pipes drift past against a purple twilight sky.",
+ "shown": [],
+ "view": "interior"
+}

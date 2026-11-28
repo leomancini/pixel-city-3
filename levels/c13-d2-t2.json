@@ -1,0 +1,12 @@
+{
+ "id": "c13-d2-t2",
+ "scene": "The gondola gently sways above the skyline.",
+ "arrive": "Cloud Cinema Rooftop",
+ "options": [],
+ "next": [
+  "c13-d2"
+ ],
+ "picture": "Inside the brass-trimmed glass gondola cabin, the girl stands centre holding her sketchbook. An elderly robot passenger sits left reading a glowing map. Polished handrails line the interior, and through the curved panoramic window on the right, towering neon buildings and swirling illuminated clouds drift smoothly into view.",
+ "shown": [],
+ "view": "interior"
+}

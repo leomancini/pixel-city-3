@@ -1,0 +1,12 @@
+{
+ "id": "c9-d0-t0",
+ "scene": "The sleek cabin hums softly.",
+ "arrive": "Dragon Lantern Market",
+ "options": [],
+ "next": [
+  "c9-d0"
+ ],
+ "picture": "Inside the train, the woman in roller skates leans on a grab rail at left. Down the center row, passengers sit under curved bamboo ribs. At right, wide panoramic windows show glowing red paper lanterns and a shimmering green holographic dragon tail swirling past outside in the dark.",
+ "shown": [],
+ "view": "interior"
+}

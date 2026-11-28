@@ -1,0 +1,12 @@
+{
+ "id": "c8-d0-t0",
+ "scene": "The carriage hums over rooftops.",
+ "arrive": "Nouveau Paris Rooftops",
+ "options": [],
+ "next": [
+  "c8-d0"
+ ],
+ "picture": "Inside the sleek metro, the grandmother in pink tracksuit sits centre with her white dog on a lead. To the left, a sleeping robot passenger slumps in a velvet seat. Wide windows show zinc rooflines, twinkling lace-iron spires, and drifting pastel balloons floating past on the right.",
+ "shown": [],
+ "view": "interior"
+}

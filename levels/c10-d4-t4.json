@@ -1,0 +1,12 @@
+{
+ "id": "c10-d4-t4",
+ "scene": "The spherical car hums, swaying gently.",
+ "arrive": "Neon Bowling Alley",
+ "options": [],
+ "next": [
+  "c10-d4"
+ ],
+ "picture": "Inside a spherical cabin, curved chrome handrails line the floor. On the left, a sleeping passenger hugs a duffel bag. In the centre, the player sits on a cushioned bench in her red jacket and roller skates. On the right, large circular windows show glowing neon pins streaming past outside.",
+ "shown": [],
+ "view": "interior"
+}

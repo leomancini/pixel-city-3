@@ -1,0 +1,12 @@
+{
+ "id": "c4-d5-t5",
+ "scene": "Glass steps glide past blossoms.",
+ "arrive": "Moonlight Roller Garden",
+ "options": [],
+ "next": [
+  "c4-d5"
+ ],
+ "picture": "Inside the ascending glass tube escalator, the woman in lilac headscarf and mustard coat stands centre holding the brass handrail. On the left, two passengers sit on mossy velvet benches. On the right, glowing purple blooms and roller skater silhouettes stream past arched panoramic windows under a starry indigo sky.",
+ "shown": [],
+ "view": "interior"
+}

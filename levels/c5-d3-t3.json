@@ -1,0 +1,12 @@
+{
+ "id": "c5-d3-t3",
+ "scene": "The paddle wheel thumps as neon blinks outside.",
+ "arrive": "Pinball Pier",
+ "options": [],
+ "next": [
+  "c5-d3"
+ ],
+ "picture": "Inside the wood-panelled paddle steamer cabin, passengers sit along benches on the level floor. Centre, the dark-haired boy in a green striped T-shirt holds his skateboard. Far left, a brass steam gauge hisses. Through wide glass windows along the right, flashing neon signs and a lighthouse tower appear over shimmering blue waves.",
+ "shown": [],
+ "view": "interior"
+}

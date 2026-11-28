@@ -1,0 +1,12 @@
+{
+ "id": "c8-d3-t3",
+ "scene": "The drone hums gently through the dusk.",
+ "arrive": "Carnival Canals",
+ "options": [],
+ "next": [
+  "c8-d3"
+ ],
+ "picture": "Inside the sleek cabin, a silver-haired grandmother in a pink tracksuit sits with her white dog on the left. In the centre, masked passengers whisper by brass railings. On the right, large panoramic windows reveal distant arched stone bridges and glowing lanterns hovering over shimmering waterways.",
+ "shown": [],
+ "view": "interior"
+}

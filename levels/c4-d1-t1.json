@@ -1,0 +1,12 @@
+{
+ "id": "c4-d1-t1",
+ "scene": "The trolley hums past fluttering awnings.",
+ "arrive": "Tailors' Arcade",
+ "options": [],
+ "next": [
+  "c4-d1"
+ ],
+ "picture": "Inside the bright, glass-roofed trolley, the player sits on polished wooden benches on the left in her lilac headscarf and mustard coat. Two passengers converse on the right, brass grab poles line the centre, and large glass windows show colourful banners and arches gliding by outside.",
+ "shown": [],
+ "view": "interior"
+}

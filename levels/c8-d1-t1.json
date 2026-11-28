@@ -1,0 +1,12 @@
+{
+ "id": "c8-d1-t1",
+ "scene": "Warm air hums past the curved canopy.",
+ "arrive": "Piazza Nova",
+ "options": [],
+ "next": [
+  "c8-d1"
+ ],
+ "picture": "Inside a flying scooter cabin, the pink-tracksuit grandmother sits centre on vinyl cushions holding her dog on its lead. A robot driver steers far left at a brass console. Large windows right reveal terracotta rooftops, terracotta arcades, and fluttering laundry drifting past beneath a bright Mediterranean sky.",
+ "shown": [],
+ "view": "interior"
+}

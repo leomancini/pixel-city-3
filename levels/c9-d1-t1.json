@@ -1,0 +1,12 @@
+{
+ "id": "c9-d1-t1",
+ "scene": "The cable pod gently hums and sways.",
+ "arrive": "Hanok Sky Village",
+ "options": [],
+ "next": [
+  "c9-d1"
+ ],
+ "picture": "Inside a glass-bottomed pod, the player stands centre in roller skates holding a brass handrail. To the left, an old man sips tea from a thermos. To the right, a robot conductor checks tickets. Outside wide panoramic windows, curved tiled hanok roofs and glowing paper lanterns drift past pink clouds.",
+ "shown": [],
+ "view": "interior"
+}

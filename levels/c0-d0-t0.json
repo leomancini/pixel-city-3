@@ -1,0 +1,12 @@
+{
+ "id": "c0-d0-t0",
+ "scene": "The wooden deck sways gently as lights glow.",
+ "arrive": "Neon Harbor",
+ "options": [],
+ "next": [
+  "c0-d0"
+ ],
+ "picture": "Inside the ferry cabin, a flat side view shows bench seating on a level floor. The young Black woman in a yellow raincoat stands centre holding a red umbrella. A tired sailor naps far left. Through wide windows stretching across the top, luminous harbour cranes and teal dock lanterns drift by.",
+ "shown": [],
+ "view": "interior"
+}

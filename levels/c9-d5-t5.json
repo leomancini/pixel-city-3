@@ -1,0 +1,12 @@
+{
+ "id": "c9-d5-t5",
+ "scene": "The gondola sways into dark clouds.",
+ "arrive": "Thunderstorm Laboratory",
+ "options": [],
+ "next": [
+  "c9-d5"
+ ],
+ "picture": "Inside a circular wicker gondola, the young Chinese woman in a red bomber jacket and roller skates grips a brass railing left. Centre sits a passenger reading a damp newspaper. Right, an automated boiler hums beneath round windows revealing swirling grey storm clouds and distant flashes of blue lightning.",
+ "shown": [],
+ "view": "interior"
+}

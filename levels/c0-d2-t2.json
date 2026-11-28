@@ -1,0 +1,12 @@
+{
+ "id": "c0-d2-t2",
+ "scene": "The rattling subway car gently sways.",
+ "arrive": "Undercity Market",
+ "options": [],
+ "next": [
+  "c0-d2"
+ ],
+ "picture": "Inside a clattering subway car, a Black woman with an afro in a yellow raincoat and green boots holds a red umbrella, standing centre by a silver pole. Passengers sit along retro teal seats on the left and right. Glowing lanterns flicker past large dark windows across the wall.",
+ "shown": [],
+ "view": "interior"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "c10-d2-t2",
+ "scene": "The woven cabin sways over mist.",
+ "arrive": "Panda Cable Park",
+ "options": [],
+ "next": [
+  "c10-d2"
+ ],
+ "picture": "Inside a woven bamboo cabin, the player in red bomber jacket and roller skates stands left, gripping an overhead brass ring. An old passenger naps on a bench right. Centre, wide glass windows frame floating green treetops, a distant suspension bridge, and a suspended ropeway crossing the cloudy sky.",
+ "shown": [],
+ "view": "interior"
+}

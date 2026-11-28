@@ -1,0 +1,12 @@
+{
+ "id": "c7-d0-t0",
+ "scene": "The open bench sways in the cool breeze.",
+ "arrive": "Kite Hill",
+ "options": [],
+ "next": [
+  "c7-d0"
+ ],
+ "picture": "In a wide cross-section view of a suspended chairlift cabin, a boy in an orange vest and white scarf sits on a bench at centre. An older passenger reads a map on the left, while large open side windows on the right reveal flapping windsocks on a grassy crest outside.",
+ "shown": [],
+ "view": "interior"
+}

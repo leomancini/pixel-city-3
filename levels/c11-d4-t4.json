@@ -1,0 +1,12 @@
+{
+ "id": "c11-d4-t4",
+ "scene": "The glass pod hums, rising gently.",
+ "arrive": "Mirror Maze Mall",
+ "options": [],
+ "next": [
+  "c11-d4"
+ ],
+ "picture": "Inside a curved glass capsule, on a flat side view along the floor line: left, a business woman checking a holographic watch; centre, the player in mint-green hoodie and headphones stands gripping a yellow handrail; right, panoramic glass reveals neon signs and glittering mirror-tiled arches passing outside.",
+ "shown": [],
+ "view": "interior"
+}

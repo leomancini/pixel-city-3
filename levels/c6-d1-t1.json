@@ -1,0 +1,12 @@
+{
+ "id": "c6-d1-t1",
+ "scene": "The metal cage rattles upward.",
+ "arrive": "Radio Tower Roof",
+ "options": [],
+ "next": [
+  "c6-d1"
+ ],
+ "picture": "Inside an open iron service lift, the boy in the denim jacket grips a brass handrail on the left. Beside him stands a weary mechanic with a wrench. Through mesh grates on the right, towering metal girders flash past, revealing blinking red aerial lights and misty roofline edges above.",
+ "shown": [],
+ "view": "interior"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "c9-d4-t4",
+ "scene": "The carriage hums as neon towers rush past.",
+ "arrive": "Skate Ramp Skyway",
+ "options": [],
+ "next": [
+  "c9-d4"
+ ],
+ "picture": "Inside a glass monorail carriage, the player in red bomber jacket and roller skates stands left, clutching a steel pole. A passenger reading sits centre. An open interior door is on the right. Wide windows along the carriage show glowing orange launch ramps and hovering drones among sky-high towers.",
+ "shown": [],
+ "view": "interior"
+}

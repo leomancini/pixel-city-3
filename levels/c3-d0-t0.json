@@ -1,0 +1,12 @@
+{
+ "id": "c3-d0-t0",
+ "scene": "The gondola sways under neon.",
+ "arrive": "Midnight Carnival",
+ "options": [],
+ "next": [
+  "c3-d0"
+ ],
+ "picture": "Inside a rounded ferris wheel gondola, the player stands at the center holding an overhead metal bar. On the left, an elderly woman in a polka-dot scarf sits on a bench. Through the wide glass windows on the right, striped festival tents and glowing carnival lights slowly rise into view.",
+ "shown": [],
+ "view": "interior"
+}

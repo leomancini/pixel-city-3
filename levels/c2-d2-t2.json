@@ -1,0 +1,12 @@
+{
+ "id": "c2-d2-t2",
+ "scene": "The glass lift hums downward.",
+ "arrive": "Glass Aquarium Hall",
+ "options": [],
+ "next": [
+  "c2-d2"
+ ],
+ "picture": "Inside the transparent lift, the South Asian girl in her purple wheelchair sits on the left. An elderly passenger in a rain poncho stands right. Through the glass walls, dark blue water streams past, revealing glowing pink jellyfish drifts and massive illuminated submerged arches ahead.",
+ "shown": [],
+ "view": "interior"
+}

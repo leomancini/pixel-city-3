@@ -1,0 +1,12 @@
+{
+ "id": "c13-d0-t0",
+ "scene": "The tram rattles past towering spray-painted walls.",
+ "arrive": "Mural Mile",
+ "options": [],
+ "next": [
+  "c13-d0"
+ ],
+ "picture": "Inside the paint-splattered tram, a flat side view. The player sits centre on a rainbow-streaked bench, sketchbook tucked under her arm. Left, an old conductor naps by the exit lever. Wide windows behind them show blurred neon graffiti walls speeding past. Right, a sleeping commuter rests beside a rack of drying stencils.",
+ "shown": [],
+ "view": "interior"
+}

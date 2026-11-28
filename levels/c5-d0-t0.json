@@ -1,0 +1,12 @@
+{
+ "id": "c5-d0-t0",
+ "scene": "The shuttle rattles past bright neon signs.",
+ "arrive": "Skate Plaza",
+ "options": [],
+ "next": [
+  "c5-d0"
+ ],
+ "picture": "Inside the rattling shuttle, a flat side view shows a row of worn vinyl seats. On the left, a teenage skater slumps in headphones. The boy in his green striped shirt grips a handrail at centre, board in hand. On the right, windows reveal distant towering half-pipes under humming purple floodlights.",
+ "shown": [],
+ "view": "interior"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "c1-d1-t1",
+ "scene": "The carriage hums softly over the tracks.",
+ "arrive": "Arcade Alley",
+ "options": [],
+ "next": [
+  "c1-d1"
+ ],
+ "picture": "Inside the monorail car, an elderly East Asian man in a blue cap, orange cardigan, and holding a wooden cane sits on an orange bench. Beside him, passengers chat under glowing ceiling lights. Through large glass windows, neon arcade signs, giant joysticks, and flashing pinball displays streak past against the evening sky.",
+ "shown": [],
+ "view": "interior"
+}

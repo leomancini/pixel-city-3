@@ -1,0 +1,12 @@
+{
+ "id": "c12-d3-t3",
+ "scene": "The fish-shaped cabin hums along.",
+ "arrive": "Koi Canal Workshop",
+ "options": [],
+ "next": [
+  "c12-d3"
+ ],
+ "picture": "Inside the koi boat, the grandfather sits holding his plant bicycle near glowing portholes. Slender wooden ribs line the curving interior. A commuter dozes on a bench while orange light glimmers outside through round windows, where floating paper umbrellas and a tall metallic heron drift past on the rippling canal.",
+ "shown": [],
+ "view": "interior"
+}

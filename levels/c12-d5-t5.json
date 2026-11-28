@@ -1,0 +1,12 @@
+{
+ "id": "c12-d5-t5",
+ "scene": "The glass tram hums through mist.",
+ "arrive": "Night Greenhouse Market",
+ "options": [],
+ "next": [
+  "c12-d5"
+ ],
+ "picture": "Inside a transparent tram cabin, the grandfather stands left holding his bicycle with its crate of plants. Along the centre, seated passengers gaze outside. On the right, sliding glass doors show glowing glasshouse domes, illuminated giant pumpkins, and warm amber lantern light drifting through the foggy night.",
+ "shown": [],
+ "view": "interior"
+}

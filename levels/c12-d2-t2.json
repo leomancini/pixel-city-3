@@ -1,0 +1,12 @@
+{
+ "id": "c12-d2-t2",
+ "scene": "Neon signs blur past the glass.",
+ "arrive": "Bullet Train Bento Station",
+ "options": [],
+ "next": [
+  "c12-d2"
+ ],
+ "picture": "Inside a sleek train carriage, the grandfather stands on the left holding his plant-laden bicycle. Along the centre aisle, passengers eat from neat bento boxes on swivel tables. Wide picture windows on the right show streaking coloured lights and flashing signs shaped like giant chopsticks and gleaming bento boxes.",
+ "shown": [],
+ "view": "interior"
+}

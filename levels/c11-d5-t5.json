@@ -1,0 +1,12 @@
+{
+ "id": "c11-d5-t5",
+ "scene": "The open cage rattles upward.",
+ "arrive": "Rooftop Recording Studio",
+ "options": [],
+ "next": [
+  "c11-d5"
+ ],
+ "picture": "Inside an open iron mesh elevator, a silver-haired boy in a mint-green hoodie stands centre with his dance bag. On the left, a mechanic monitors lever controls. On the right, stack amps sit strapped down. Through the rear grating, neon sound-wave lights glow atop a rising rooftop tower.",
+ "shown": [],
+ "view": "interior"
+}

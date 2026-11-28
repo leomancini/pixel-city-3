@@ -1,0 +1,12 @@
+{
+ "id": "c6-d5-t5",
+ "scene": "The metal floor hums underfoot.",
+ "arrive": "Hologram Billboard Alley",
+ "options": [],
+ "next": [
+  "c6-d5"
+ ],
+ "picture": "Inside the ascending lift, the boy in the denim jacket grips a yellow handrail at the centre. An engineer checks a glowing tablet on the left. On the right, a technician leans against toolboxes. Through wide glass windows, neon glitching signs and floating holographic letters stream upward past the cabin.",
+ "shown": [],
+ "view": "interior"
+}

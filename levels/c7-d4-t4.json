@@ -1,0 +1,12 @@
+{
+ "id": "c7-d4-t4",
+ "scene": "Wind roars past the cabin windows.",
+ "arrive": "Paper Plane Airport",
+ "options": [],
+ "next": [
+  "c7-d4"
+ ],
+ "picture": "Inside a wooden trolley, the player sits on a bench on the left wearing his orange vest and kite. An elderly robot conductor stands centre clipping tickets. On the right, large open windows show blue sky and a distant runway perched high on a red brick rooftop.",
+ "shown": [],
+ "view": "interior"
+}

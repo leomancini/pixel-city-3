@@ -1,0 +1,12 @@
+{
+ "id": "c3-d4-t4",
+ "scene": "The brass cage hums, spiraling ever upward.",
+ "arrive": "Mapmakers' Gallery",
+ "options": [],
+ "next": [
+  "c3-d4"
+ ],
+ "picture": "Inside a circular glass elevator, the player stands centre holding a curved brass railing. To the left sits an elderly passenger reading a rolled chart. To the right, a brass control lever clicks upward. Curved glass panels reveal glowing parchment globes and lofty archways rising outside.",
+ "shown": [],
+ "view": "interior"
+}
