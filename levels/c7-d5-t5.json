@@ -1,12 +1,12 @@
 {
  "id": "c7-d5-t5",
- "scene": "The sled glides smoothly across the ice.",
+ "scene": "The wooden runners hiss over smooth ice.",
  "arrive": "Frozen Pond Fair",
  "options": [],
  "next": [
   "c7-d5"
  ],
- "picture": "Inside the wooden sled cabin, warm lanterns glow along the ceiling. On the left, a bundled passenger sips cocoa. In the centre, the lanky boy sits on a velvet bench, kite on his back. Through the wide glass windows on the right, glowing fair lights and frosted banners rush past.",
+ "picture": "A side view along a snowy bank. The lanky boy in an orange puffer vest, scarf trailing, sits bundled on a low wooden sled on steel runners steered by a wool-capped driver. Glowing paper lanterns hang from frozen branches, while distant ice carvings and colorful fair banners sparkle ahead.",
  "shown": [],
  "view": "interior"
 }

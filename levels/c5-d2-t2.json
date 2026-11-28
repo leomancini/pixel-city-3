@@ -1,12 +1,12 @@
 {
  "id": "c5-d2-t2",
- "scene": "The wooden carriage sways among rustling leaves.",
+ "scene": "The open wooden basket sways high among leaves.",
  "arrive": "Treehouse Heights",
  "options": [],
  "next": [
   "c5-d2"
  ],
- "picture": "Inside a timber cable car, the boy in the green striped shirt stands gripping a brass handrail on the left. A squirrel conductor in a blue cap punches tickets in the centre, while huge arched windows on the right reveal glowing lantern-lit branches gliding slowly past.",
+ "picture": "A small wooden basket lift hangs from thick overhead cables, gliding past giant leafy branches. The boy stands inside clutching his skateboard, while an old man with binoculars leans over the slatted railing beside him. Glowing paper lanterns dangle from massive mossy trunks nearby against the dusky sky.",
  "shown": [],
  "view": "interior"
 }

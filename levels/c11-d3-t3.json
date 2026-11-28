@@ -1,12 +1,12 @@
 {
  "id": "c11-d3-t3",
- "scene": "Bass hums through the rising floor.",
+ "scene": "Bass hums through the rising glass floor.",
  "arrive": "Vinyl Karaoke Tower",
  "options": [],
  "next": [
   "c11-d3"
  ],
- "picture": "Inside a glowing glass lift, the silver-haired boy in a mint hoodie and headphones stands at the centre holding his dance bag. Neon-tinted speakers line the left wall, an elderly passenger sits on the right, and colourful stackable karaoke pods glitter outside through panoramic glass windows.",
+ "picture": "A small transparent elevator pod climbs a glowing track outside neon-lit, stacked colourful room cubes. Inside the lift, the silver-haired boy stands holding a retro microphone beside a glowing songbook screen, his mint-green hoodie illuminated by purple floor lights as city spires glow outside.",
  "shown": [],
  "view": "interior"
 }

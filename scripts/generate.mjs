@@ -105,7 +105,7 @@ const DISTRICTS = [
    ["Carnival Canals", "gondola drone", "a Venetian maze of canals and arched bridges, with masked revellers, glassblowers and lantern-lit gondolas that float just above the water"]],
   // East Asian-themed, still whimsical and futuristic.
   [["Dragon Lantern Market", "maglev dragon train", "a Chinese night market of red lanterns, moon gates, tea-pouring robots, steaming dumpling towers and a holographic dragon winding overhead"],
-   ["Hanok Sky Village", "cloud cable pod", "a Korean village of curved tiled hanok roofs on floating platforms, with kimchi-jar gardens, rice-cake carts, paper lamps and a hologram pop stage"],
+   ["Korean Sky Village", "cloud cable pod", "a Korean village of curved tiled hanok roofs on floating platforms, with kimchi-jar gardens, rice-cake carts, paper lamps and a hologram pop stage"],
    ["Sakura Circuit Arcade", "bullet train", "a Japanese street of cherry blossoms, neon-lit torii gates, capsule-toy machines, ramen robots and waving lucky-cat machines"],
    ["Jade Junk Harbour", "solar-sail junk", "a harbour of Chinese junks with glowing solar sails, jade-green water, pagoda lighthouses and floating tea barges"]],
   [["Roller Rink Rooftop", "rooftop escalator", "a neon roller rink on a tower roof, with a disco-ball drone, skate rental robots and a bubble-tea bar"],
@@ -294,10 +294,17 @@ Camera: we are inside the vehicle with the player. A flat, straight-on side view
 Scale: much closer than the usual wide shot. People are about one third of the image height, so faces, clothes and what they hold read clearly, and the cabin is packed with small, lived-in details: tickets, bags, cups, worn seats, pictogram signs, a pet in a basket, warm lamplight.
 Player: the player is ${PLAYER}, about one third of the image height, sitting or standing in the cabin among the other passengers, not posed in the exact centre.`;
 
+// Riding something that is not a carriage (a scooter, a sled, a balloon, a
+// rickshaw, a lift): drawn as the thing it is, with the player on it.
+const aboardView = (PLAYER) => `
+Camera: a flat, straight-on side view, close in, of the player riding the vehicle named in the scene. Draw that vehicle as exactly what it is, with its own true shape and size: a scooter is a small scooter the player sits astride, a sled is a low sled, a balloon is a basket hanging under its balloon, a chairlift is an open hanging chair, a rickshaw is a small cart with its puller, a lift is a small cage or platform, a barge is a low open deck, a moving walkway is a belt people stand on. It is never a train, tram, bus or subway carriage: no long cabin wall of windows, no rows of seated passengers, no hanging straps, handrails or luggage racks unless that vehicle really has them. The vehicle and whoever rides it sit in the middle of the square, and the scenery it is passing fills everything around it, edge to edge, with a few horizontal speed streaks. No perspective, no vanishing point, no tilted angle.
+Scale: much closer than the usual wide shot. People are about one third of the image height, so faces, clothes and what they hold read clearly, and the whole vehicle fits in the picture.
+Player: the player is ${PLAYER}, about one third of the image height, plainly the one riding the vehicle, with at most the few other riders such a vehicle could really carry.`;
+
 // One fixed art direction for every level, so the game reads as a single
 // world. Words alone drift (camera angle, pixel size, how big the people are),
 // so every picture is also generated against the same reference image.
-const camera = (PLAYER, view) => (view === "close" ? closeView(PLAYER) : view === "interior" ? interiorView(PLAYER) : wideView(PLAYER));
+const camera = (PLAYER, view) => (view === "close" ? closeView(PLAYER) : view === "interior" ? interiorView(PLAYER) : view === "aboard" ? aboardView(PLAYER) : wideView(PLAYER));
 const artStyle = (PLAYER, view) => `Draw a new scene for a pixel art video game, in exactly the art style of the STYLE REFERENCE image (the first attached image). The reference shows the style only: match its pixel size, outline weight, shading, colour palette, lighting, level of detail, camera and the scale of its people, but draw the new scene described below from scratch. Do not copy any of the reference's content: not its buildings, shopfronts, tram, tram stop, people or main character.${camera(PLAYER, view)}
 Style: highly detailed 16-bit pixel art with the reference's fine, uniform pixel size, clean dark outlines, flat shading with a little dithering, and its dusk palette of deep purples and blues with warm window and neon accents, indoors as well as outdoors. Many small characters and props. No text, no letters, no UI: never write captions, labels, subtitles, option names or numbers anywhere in the picture, and draw any sign, screen, ticket or poster with pictograms or tiny illegible marks instead of readable words.
 Framing: a square, full-bleed image. The scene fills the whole canvas edge to edge on all four sides, with detailed artwork right up to every edge. No border, frame, vignette, letterbox bars, or empty black or blank bands at the top, bottom or sides; the ground or street continues, fully drawn, to the bottom edge.`;
@@ -541,6 +548,9 @@ The three options are three different things to do on board, each about somethin
 // while the game counts down to the stop. Its id is the ride "from itself":
 // c3-d2-t2 is the ride into c3-d2.
 const interiorId = (c, b) => rideId(c, b, b);
+// Transports with a carriage to sit inside. Anything else is ridden in the
+// open and drawn as itself, not as a train.
+const CARRIAGE = /train|tram|bus|metro|subway|monorail|streetcar|trolley|express|rail|cable car|shuttle|ferry|steamer|airship|truck|float/i;
 const INTERIOR_FORMAT = {
   type: "text",
   mime_type: "application/json",
@@ -552,12 +562,15 @@ async function buildInterior(c, b) {
   if (ledger.usd >= BUDGET) { stopped = true; return; }
   const player = CHARACTERS[c];
   const [toName, transport, toAbout] = DISTRICTS[c][b];
+  const carriage = CARRIAGE.test(transport);
   const input = `The player is riding the ${transport} to ${toName}: ${toAbout}. They boarded it somewhere else in the city and it has not arrived yet.
-This is the ride itself, seen from inside the ${transport}: its seats or deck, its passengers and crew, its windows and what streams past them, with the first hints of ${toName} coming into view outside.
+${carriage
+    ? `This is the ride itself, seen from inside the ${transport}: its seats or deck, its passengers and crew, its windows and what streams past them, with the first hints of ${toName} coming into view outside.`
+    : `This is the ride itself: the player on the ${transport}, seen from the side as it travels, with the first hints of ${toName} coming into view around it. A ${transport} is not a train, tram or bus: describe it as exactly the kind of thing it is, at its true small size, with only the riders it could really carry, and never give it a carriage's rows of seats, windows, straps or luggage racks.`}
 The player reaches this ride from many different places, so do not mention where they came from, anyone travelling with them, or anything they carry beyond their own description.
 Reply with JSON:
 - "scene": one sentence, at most 8 words and 45 characters, in second person, present tense, about the feel of the ride: a sound, a sway, a glimpse through the window. Do not name ${toName} and do not say the ride has arrived: the game adds "Arriving at ${toName} in 3... 2... 1..." after it.
-- "picture": 35 to 55 words for the illustrator, never shown to the player, describing exactly what is visible inside the ${transport}: the player and where they sit or stand, the other passengers, the fittings, and what is seen through the windows.`;
+- "picture": 35 to 55 words for the illustrator, never shown to the player, describing exactly what is visible ${carriage ? `inside the ${transport}: the player and where they sit or stand, the other passengers, the fittings, and what is seen through the windows` : `: the ${transport} itself and what it looks like, the player and how they ride it, anyone riding with them, and the scenery passing around it`}.`;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const interaction = await ai.interactions.create({
@@ -573,7 +586,7 @@ Reply with JSON:
       if (typeof story.scene !== "string" || typeof story.picture !== "string") throw new Error("Interior model returned an unexpected shape");
       const scene = tidyScene(story.scene);
       if (scene.length > 60) throw new Error(`Scene too long (${scene.length}): ${scene}`);
-      const image = await generateImage(player, { scene, picture: story.picture, view: "interior", options: [] }, "", [], null);
+      const image = await generateImage(player, { scene: `${scene} (The player is riding a ${transport}.)`, picture: story.picture, view: carriage ? "interior" : "aboard", options: [] }, "", [], null);
       const made_ = { id, scene, arrive: toName, options: [], next: [idOf(c, b, [])], picture: story.picture, shown: [], view: "interior" };
       await writeFile(new URL(`${id}.jpg`, OUT), Buffer.from(image, "base64"));
       await writeFile(new URL(`${id}.json`, OUT), JSON.stringify(made_, null, 1));

@@ -1,12 +1,12 @@
 {
  "id": "c8-d3-t3",
- "scene": "The drone hums gently through the dusk.",
+ "scene": "The brass rotors hum as water gleams below.",
  "arrive": "Carnival Canals",
  "options": [],
  "next": [
   "c8-d3"
  ],
- "picture": "Inside the sleek cabin, a silver-haired grandmother in a pink tracksuit sits with her white dog on the left. In the centre, masked passengers whisper by brass railings. On the right, large panoramic windows reveal distant arched stone bridges and glowing lanterns hovering over shimmering waterways.",
+ "picture": "A small polished wooden gondola suspended beneath four buzzing brass drone rotors glides horizontally above shimmering water. The silver-haired grandmother sits comfortably on a red velvet cushion holding her white dog, while a masked pilot in harlequin silks steers at the front. Arched stone bridges and glowing paper lanterns flank the canal.",
  "shown": [],
  "view": "interior"
 }

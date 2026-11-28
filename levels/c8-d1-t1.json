@@ -1,12 +1,12 @@
 {
  "id": "c8-d1-t1",
- "scene": "Warm air hums past the curved canopy.",
+ "scene": "Warm air rushes past as you soar.",
  "arrive": "Piazza Nova",
  "options": [],
  "next": [
   "c8-d1"
  ],
- "picture": "Inside a flying scooter cabin, the pink-tracksuit grandmother sits centre on vinyl cushions holding her dog on its lead. A robot driver steers far left at a brass console. Large windows right reveal terracotta rooftops, terracotta arcades, and fluttering laundry drifting past beneath a bright Mediterranean sky.",
+ "picture": "A small retro mint-green flying scooter with tiny chrome thrusters glides mid-air across the center. The silver-haired grandmother steers, her pink tracksuit fluttering, while her small white dog sits happily inside the front handlebar basket. Below, rooftops give way to warm terracotta tiles and ochre arched arcades.",
  "shown": [],
  "view": "interior"
 }

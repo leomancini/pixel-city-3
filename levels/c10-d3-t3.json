@@ -1,12 +1,12 @@
 {
  "id": "c10-d3-t3",
- "scene": "Rockets streak past the glass.",
+ "scene": "The glowing paper sphere sways.",
  "arrive": "Firework Workshop Lane",
  "options": [],
  "next": [
   "c10-d3"
  ],
- "picture": "Inside the glowing lantern balloon basket, round windows show bursting spark trails. On the left, a brass pilot robot grips the steering ropes. The player in her red bomber jacket sits centre on a bamboo bench beside an old woman with a caged cricket, facing round portholes on the right.",
+ "picture": "A small round paper-lantern balloon floats rightward across the sky, glowing warm red. Standing in its compact round wicker basket, the player in her red bomber jacket holds the rim beside a sleepy mechanical cat. Below them, tilted clay rooftops drift past beneath stray sparks and trailing smoke.",
  "shown": [],
  "view": "interior"
 }

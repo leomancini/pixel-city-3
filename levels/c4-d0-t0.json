@@ -1,12 +1,12 @@
 {
  "id": "c4-d0-t0",
- "scene": "The timber hull creaks as water rushes past.",
+ "scene": "The timber barge gently cuts the water.",
  "arrive": "Spice Bridge",
  "options": [],
  "next": [
   "c4-d0"
  ],
- "picture": "Inside the wood-paneled river barge, the woman in lilac headscarf and mustard coat sits on a bench at the left. Center, passengers chat beside brass lanterns. On the right, wide windows show swirling river water and distant hints of red roof tiles and glowing copper lamps.",
+ "picture": "A flat wooden river barge floats on greenish water along the bottom. The player stands centre in her lilac headscarf and mustard coat, holding the low rail. An old boatman steers at far left, while crates of cinnamon and glowing lanterns appear near the wooden arches of a bridge on the right.",
  "shown": [],
  "view": "interior"
 }

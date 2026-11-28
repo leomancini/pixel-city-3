@@ -1,12 +1,12 @@
 {
  "id": "c7-d3-t3",
- "scene": "The wicker creaks gently as clouds drift past.",
+ "scene": "The wicker creaks gently in the breeze.",
  "arrive": "Balloon Fields",
  "options": [],
  "next": [
   "c7-d3"
  ],
- "picture": "Inside the woven basket, a bearded pilot stands far left pulling burner ropes. In the centre, the lanky boy in his orange vest peers over the padded rim. On the right, a girl clutches a brass telescope. Through open portholes, colourful drifting canopies float beneath a blue sky.",
+ "picture": "A striped hot-air balloon drifts across the sky with a small wicker basket holding the lanky boy in his orange vest and an elderly pilot beside the hissing burner. Green hills with tiny colourful tethered envelopes and ribbon streamers appear along the bottom below them.",
  "shown": [],
  "view": "interior"
 }
