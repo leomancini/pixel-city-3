@@ -7,9 +7,9 @@
   "Open glove box"
  ],
  "beats": [
-  "Warm saxophone music bursts from the speaker as the bike skids to a neat halt. Midnight Radio Repair's glowing doorway slides wide open beside you.",
-  "The courier beeps pleasantly and hands you a spare vacuum tube. The bike rolls to a halt, and Midnight Radio Repair's workshop doors slide open.",
-  "You find a glowing frequency chart inside and fold it neatly away. The engine cuts as the sidecar glides inside, the workshop doors sliding open wide."
+  "Warm saxophone bursts out as the bike halts. Midnight Radio Repair's doorway opens.",
+  "The courier beeps and hands you a spare vacuum tube at Midnight Radio Repair.",
+  "You fold away a glowing frequency chart as the sidecar glides into the workshop."
  ],
  "next": [
   "c14-d5",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You zoom past the repair shop, ducking under a fluttering laundry line. At the terminus you hop into a rumbling tow truck, pulling up outside the buzzing, colourful Neon Sign Hospital.",
+   "beat": "You zoom past under a laundry line, then hop in a tow truck to Neon Sign Hospital.",
    "then": "Step off at Neon Sign Hospital",
    "next": "c14-d4"
   }
@@ -44,11 +44,11 @@
     "Unlatch small compartment"
    ],
    "beats": [
-    "Lively horn melodies crackle out across the rushing breeze as you pull up. Midnight Radio Repair's bright doors glide apart before you.",
-    "Your guide chirps in greeting, passing back a glass valve. The motorcycle slows to a stop, and Midnight Radio Repair's entrance rolls open.",
-    "A folded paper map of broadcast bands sits inside, pocketed with care. The motor softly purrs to silence as the repair shop doors slide apart."
+    "Lively horn melodies crackle out. Midnight Radio Repair's bright doors glide apart.",
+    "Your guide chirps and passes back a glass valve as Midnight Radio Repair opens.",
+    "You pocket a paper map of broadcast bands as the repair shop doors slide apart."
    ],
-   "ride_on": "You speed past the workshop, dodging damp clotheslines overhead. Trading the sidecar for a clattering tow truck at the terminus, you reach the buzzing, vibrant Neon Sign Hospital."
+   "ride_on": "You speed past, dodging clotheslines, then a tow truck clatters to Neon Sign Hospital."
   },
   {
    "scene": "The motor hums softly as shadows slip across towering stacks of wooden crates.",
@@ -58,11 +58,11 @@
     "Check brass glovebox"
    ],
    "beats": [
-    "Sweet brass notes fill the chilly tunnel air. With a smooth slide, the bike stops, and the repair shop's glowing entryway slides open.",
-    "The mechanical driver offers an encouraging click and a glass tube. The vehicle settles to a halt, and Midnight Radio Repair's front doors slide open.",
-    "Tucked within is a bright wavelength guide that you tuck safely away. The journey ends smoothly as the workshop's tall entrance slides open wide."
+    "Sweet brass notes fill the tunnel air as the shop's glowing entryway slides open.",
+    "The mechanical driver clicks and offers a glass tube at Midnight Radio Repair.",
+    "You tuck away a bright wavelength guide as the workshop's tall entrance opens."
    ],
-   "ride_on": "Whizzing right past the stop, you duck under flapping linens. You switch into a noisy tow truck at the depot terminus, pulling up beside the humming Neon Sign Hospital."
+   "ride_on": "You whizz past, ducking flapping linens, then take a noisy tow truck to Neon Sign Hospital."
   },
   {
    "scene": "Cool basement air rushes past your collar as you search for {quest}.",
@@ -72,11 +72,11 @@
     "Lift front latch"
    ],
    "beats": [
-    "A cheerful saxophone tune rings through the dashboard speaker as the wheels brake. Midnight Radio Repair's illuminated doors slide quietly open.",
-    "The robot beeps kindly, handing you a glowing spare component. The ride brakes smoothly, and Midnight Radio Repair's wide doors part for you.",
-    "You slide out an illuminated sheet of radio channels for safekeeping. The engine shuts down right as the repair shop entrance slides wide open."
+    "A cheerful saxophone tune rings out as Midnight Radio Repair's doors slide open.",
+    "The robot beeps kindly and hands you a glowing spare part at Midnight Radio Repair.",
+    "You slide out a glowing sheet of radio channels as the shop entrance opens."
    ],
-   "ride_on": "Skipping your stop, you glide under strung-up sheets. At the terminus you climb into a rumbling yellow tow truck, coasting directly toward the dazzling Neon Sign Hospital."
+   "ride_on": "Skipping your stop, you glide under sheets, then ride a yellow tow truck to Neon Sign Hospital."
   }
  ]
 }

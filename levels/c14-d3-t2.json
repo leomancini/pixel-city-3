@@ -7,9 +7,9 @@
   "Inspect rattling bucket"
  ],
  "beats": [
-  "You squeegee the soapy glass clear, spotting a lightning-catcher spire just as the gondola docks at Rainmaker Rooftops and its metal gate swings wide.",
-  "The operator coos cheerfully and presses a damp umbrella token into your hand. The cables lock, and the exit doors slide open.",
-  "A tiny clockwork frog springs from the glowing green suds straight into your pocket! The gondola jolts to a halt, opening its doors to the mist."
+  "You squeegee the glass and spot a lightning-catcher spire at Rainmaker Rooftops.",
+  "The operator coos and presses a damp umbrella token into your hand. The exit doors slide open.",
+  "A clockwork frog springs from the green suds into your pocket as the doors open."
  ],
  "next": [
   "c14-d2",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as the gondola glides past the roof, dodging a rogue cloud puff. At the terminus, you hop into a sputtering sidecar motorbike that zips you straight to Midnight Radio Repair.",
+   "beat": "You stay put, dodging a cloud puff. A sidecar motorbike zips you to Midnight Radio Repair.",
    "then": "Step off at Midnight Radio Repair",
    "next": "c14-d5"
   }
@@ -44,11 +44,11 @@
     "Check shiny pail"
    ],
    "beats": [
-    "You scrub away the sparkly froth, glimpse a gleaming spire, and feel the gondola dock at Rainmaker Rooftops as the exit swings wide.",
-    "The pigeon conductor gives a soft trill, handing you a damp umbrella token right as the cables clunk and the entryway slides back.",
-    "A winding toy frog jumps from the neon broth and lands safely in your pocket while the lift bumps to a gentle, open stop."
+    "You scrub off the froth and glimpse a gleaming spire at Rainmaker Rooftops.",
+    "The pigeon conductor trills and hands you a damp umbrella token as the cables clunk.",
+    "A winding toy frog jumps from the neon broth into your pocket as the lift bumps to a gentle stop."
    ],
-   "ride_on": "Riding past the rooftop, you dodge an unruly cloud, hop in a sputtering sidecar motorbike at the end of the line, and zip to Midnight Radio Repair."
+   "ride_on": "Riding on, you dodge a cloud, then zip by sidecar motorbike to Midnight Radio Repair."
   },
   {
    "scene": "Lavender foam drifts across the windows while you ponder {quest}.",
@@ -58,11 +58,11 @@
     "Peep in bucket"
    ],
    "beats": [
-    "Wiping the shimmering bubbles reveals a tall lightning-catcher spire just as the car rattles into Rainmaker Rooftops and opens up.",
-    "The operator makes a friendly coo and offers a soggy token for umbrellas. With a hiss of iron cables, the doors pull apart.",
-    "A mechanical frog leaps straight out of the sparkling green liquid into your coat, just as the gondola stops and the exit parts."
+    "Wiping the bubbles reveals a lightning-catcher spire at Rainmaker Rooftops.",
+    "The operator coos and offers a soggy umbrella token as the doors pull apart.",
+    "A mechanical frog leaps from the green liquid into your coat as the gondola stops."
    ],
-   "ride_on": "You skip the stop, sail around a puff of cloud, and board a noisy sidecar motorbike at the terminus for a ride to Midnight Radio Repair."
+   "ride_on": "You skip the stop, sail round a puff of cloud and board a sidecar motorbike to Midnight Radio Repair."
   },
   {
    "scene": "Cables hum overhead as the yellow car rises through the evening chill.",
@@ -72,11 +72,11 @@
     "Examine glowing tub"
    ],
    "beats": [
-    "You clear the iridescent lather and spot a lightning spire as the lift clatters into Rainmaker Rooftops, opening its iron grating.",
-    "After a gentle bird chirp, the pilot gifts you a wet umbrella token. The pulleys lock tightly, letting the heavy doors slide aside.",
-    "Out of the bright green wash jumps a wind-up frog into your pocket, right as the ride halts and reveals the misty air."
+    "You clear the lather and spot a lightning spire as the lift clatters into Rainmaker Rooftops.",
+    "After a gentle chirp, the pilot gifts you a wet umbrella token. The heavy doors slide aside.",
+    "Out of the bright green wash jumps a wind-up frog, into your pocket, right as the ride halts."
    ],
-   "ride_on": "Floating past the rooftop and ducking a stray cloud, you catch an energetic sidecar motorbike at the final station bound for Midnight Radio Repair."
+   "ride_on": "You float past, duck a stray cloud and catch a sidecar motorbike to Midnight Radio Repair."
   }
  ]
 }

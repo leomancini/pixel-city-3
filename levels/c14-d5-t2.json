@@ -7,9 +7,9 @@
   "Wake sleepy pigeon"
  ],
  "beats": [
-  "You crank the winch faster, surging through a mist bank until the gondola clanks to a halt beside giant rain barrels. The grated doors slide open.",
-  "You stir the glowing foam, releasing a floating iridescent bubble. The cradle bumps smoothly against an iron mooring, and the cage gate unlatches with a happy ring.",
-  "The pigeon coos indignantly and drops a brass key before fluttering up. The gondola glides into the misty rooftop dock, its accordion gate rolling back."
+  "You crank the winch faster through the mist until the gondola halts by rain barrels.",
+  "You stir the glowing foam and a shimmering bubble floats up as the gate unlatches.",
+  "The pigeon coos crossly and drops a brass key as you glide into the misty dock."
  ],
  "next": [
   "c14-d2",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as the gondola breezes past the rooftops, a stray cloud tickling your beanie. At the terminus, you board a clanking bridge crawler that rattles toward Gear Bridge's turning cogs.",
+   "beat": "A cloud tickles your beanie as you stay put. You board a bridge crawler to Gear Bridge.",
    "then": "Step off at Gear Bridge",
    "next": "c14-d1"
   }
@@ -44,11 +44,11 @@
     "Greet the pigeon"
    ],
    "beats": [
-    "You spin the handle quickly, darting through cold fog. The gondola rattles to a stop right by huge rain barrels, its grated doors sliding open.",
-    "Your touch sends a bright, sparkling bubble aloft. The lift knocks gently against an iron post, and the cage gate unlatches with a cheerful ding.",
-    "With an offended flap and coo, the bird leaves behind a tiny brass key. The carriage floats into the foggy landing, its accordion gate rolling back."
+    "You spin the handle, darting through cold fog to a stop by huge rain barrels.",
+    "Your touch sends a sparkling bubble aloft. The cage gate unlatches with a ding.",
+    "With an offended coo, the bird leaves a tiny brass key as you reach the landing."
    ],
-   "ride_on": "Riding past the stop, city breezes brush your warm knit cap. At the final platform, you hop onto a rattling bridge crawler bound for Gear Bridge's cogs."
+   "ride_on": "You ride past the stop in the breeze, then hop on a bridge crawler to Gear Bridge."
   },
   {
    "scene": "Salty night air fills the cage while you hum {tune}.",
@@ -58,11 +58,11 @@
     "Disturb the bird"
    ],
    "beats": [
-    "You wind the gears faster, racing past swirling clouds until the cradle halts beside giant rain barrels. The grated doors slide open with a metallic hum.",
-    "Swirling the blue foam frees a glowing sphere into the sky. The metal frame nudges the iron mooring, and the gate springs open with a merry ping.",
-    "The hatted bird ruffles its feathers in protest, dropping a brass key. The gondola eases into the misty roof stop, accordion gates peeling back."
+    "You wind the gears faster past the clouds until you halt beside giant rain barrels.",
+    "Swirling the blue foam frees a glowing sphere. The gate springs open with a ping.",
+    "The hatted bird ruffles its feathers and drops a brass key at the misty roof stop."
    ],
-   "ride_on": "You drift along high above the quiet streets. Leaving at the final line, you switch to a clattering bridge crawler heading straight for Gear Bridge."
+   "ride_on": "You drift on above the quiet streets, then switch to a bridge crawler for Gear Bridge."
   },
   {
    "scene": "The rusty sky cage hums gently, surrounded by tools, gears, and sunset clouds.",
@@ -72,11 +72,11 @@
     "Nudge hatted pigeon"
    ],
    "beats": [
-    "Turning the spool speeds your climb through the vapor. The cage stops firmly alongside massive rain barrels as the grated doors slide open.",
-    "You dip a hand into the shimmering lather, popping gentle lights. The basket bumps its iron dock softly, and the cage gate unlatches with a chime.",
-    "Startled awake, the pigeon squeaks indignantly and drops a shiny brass key. The lift meets the rooftop station, and the accordion gate slides wide."
+    "Turning the spool speeds your climb. The cage stops by massive rain barrels.",
+    "You dip a hand in the lather, popping gentle lights, as the gate chimes open.",
+    "Startled awake, the pigeon squeaks and drops a shiny brass key at the rooftop."
    ],
-   "ride_on": "You stay aboard as towers slip by beneath your boots. At the end of the line, you catch a bridge crawler rumbling toward Gear Bridge's spinning cogs."
+   "ride_on": "You stay aboard as towers slip by, then catch a bridge crawler to Gear Bridge."
   }
  ]
 }

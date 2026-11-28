@@ -7,9 +7,9 @@
   "Rummage floor sack"
  ],
  "beats": [
-  "The dial hums with static, tuning right into the flashing storefront as the sidecar glides inside and the doors slide open.",
-  "The mechanical pigeon drops a warm, glowing vacuum tube into your lap just as the motorbike rolls inside and the garage doors open.",
-  "You find a coiled copper wire that hums cheerfully, matching the shop's neon glow as the sidecar halts inside and the bay doors open."
+  "The dial hums with static, tuning in as the sidecar glides inside the shop.",
+  "The mechanical pigeon drops a warm, glowing vacuum tube in your lap as the garage doors open.",
+  "You find a coil of copper wire that hums cheerfully as the sidecar halts and the bay doors open."
  ],
  "next": [
   "c14-d5",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You wave Midnight Radio Repair goodbye as a neon banner ruffles your beanie. At the line's end, you board the clanking bridge crawler, trundling toward the turning cog towers of bustling Gear Bridge.",
+   "beat": "You wave Midnight Radio Repair goodbye and board the bridge crawler to Gear Bridge.",
    "then": "Step off at Gear Bridge",
    "next": "c14-d1"
   }
@@ -44,11 +44,11 @@
     "Open canvas sack"
    ],
    "beats": [
-    "A clear radio melody crackles to life from the dashboard speaker just as the sidecar touches down and the depot doors open.",
-    "The fluttering mechanical bird drops a bright vacuum tube into your hand right as the motorbike rolls inside and the sliding doors open.",
-    "Your fingers pull out a springy copper coil from the bag just as the sidecar settles onto the floor and the big doors open."
+    "A clear radio melody crackles out just as the sidecar stops and the doors open.",
+    "The mechanical bird drops a bright vacuum tube into your hand as the motorbike rolls inside.",
+    "You pull a springy copper coil from the bag just as the sidecar settles and the big doors open."
    ],
-   "ride_on": "You breeze past Midnight Radio Repair with a friendly wave. At the end of the line, you hop onto a clanking bridge crawler bound for the whirring towers of Gear Bridge."
+   "ride_on": "You breeze past Midnight Radio Repair, then hop on a clanking bridge crawler to Gear Bridge."
   },
   {
    "scene": "Stars twinkle above purple skies while your sidecar hums through the city.",
@@ -58,11 +58,11 @@
     "Search floor bag"
    ],
    "beats": [
-    "Faint station chatter resolves into cheerful music as the sidecar steers smoothly inside and the glass entrance doors open.",
-    "The clockwork flyer releases a warm, glowing glass tube neatly into your palms as the motorcycle lands and the hangar doors open.",
-    "You unearth a tidy spool of copper wire from the pouch just as the sidecar glides to a stop and the wide doors open."
+    "Station chatter turns into cheerful music as the sidecar steers inside.",
+    "The clockwork flyer drops a warm glass tube into your palms as the motorcycle lands.",
+    "You dig a tidy spool of copper wire from the pouch just as the sidecar glides to a stop."
    ],
-   "ride_on": "Leaving Midnight Radio Repair behind in the neon glow, you ride to the final stop and climb aboard a clattering bridge crawler headed straight for bustling Gear Bridge."
+   "ride_on": "You leave Midnight Radio Repair behind and, at the last stop, board a bridge crawler to Gear Bridge."
   },
   {
    "scene": "Your corduroy coat rustles while humming {tune} above the purple towers.",
@@ -72,11 +72,11 @@
     "Check canvas bag"
    ],
    "beats": [
-    "The needle swings and broadcasts a crisp broadcast chime right as the sidecar slips indoors and the garage entrance doors open.",
-    "A gleaming vacuum tube falls gently into your lap from the mechanical pigeon just as the bike parks and the shop doors open.",
-    "You fish out a buzzing bundle of copper wire right as the sidecar coasts onto the ramp and the steel doors open."
+    "The needle swings and a crisp chime rings out as the sidecar slips indoors and the doors open.",
+    "A gleaming vacuum tube falls into your lap from the mechanical pigeon just as the bike parks.",
+    "You fish out a buzzing bundle of copper wire as the sidecar coasts up the ramp."
    ],
-   "ride_on": "You watch Midnight Radio Repair fade into the distance. At the final platform, you transfer to the lumbering bridge crawler that clanks right up toward Gear Bridge."
+   "ride_on": "You watch Midnight Radio Repair fade, then take the bridge crawler to Gear Bridge."
   }
  ]
 }

@@ -7,9 +7,9 @@
   "Signal helmeted driver"
  ],
  "beats": [
-  "You dial past static until singing toasters harmonize through the speaker. The sidecar skids outside Midnight Radio Repair, and the door pops open.",
-  "Unbuckling the pouch reveals glowing vacuum tubes cushioned in velvet. The driver brakes firmly outside Midnight Radio Repair as the sidecar door swings wide.",
-  "You tap the driver's shoulder, and they nod toward flickering neon signs. The motor purrs to a stop at Midnight Radio Repair, its door unlatching."
+  "You dial past static to singing toasters as you skid up at Midnight Radio Repair.",
+  "The pouch holds glowing vacuum tubes in velvet. You brake at Midnight Radio Repair.",
+  "You tap the driver, who nods at the neon signs. You stop at Midnight Radio Repair."
  ],
  "next": [
   "c14-d5",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay seated as the bike zooms past, catching a rogue soap bubble before the terminal. Transferring to the mail train, you clatter into the umbrella-stacked cavern of Lost Property Depot.",
+   "beat": "You stay on and catch a rogue soap bubble, then change to the mail train for Lost Property Depot.",
    "then": "Step off at Lost Property Depot",
    "next": "c14-d3"
   }
@@ -44,11 +44,11 @@
     "Tap driver shoulder"
    ],
    "beats": [
-    "You twist the red dial until playful toaster chatter sparkles through the static. The carriage brakes at Midnight Radio Repair, and the door pops open.",
-    "Unstrapping the heavy pouch shows shiny glass vacuum tubes resting safely inside. The vehicle pulls up to Midnight Radio Repair as the sidecar door swings wide.",
-    "You gently nudge the leather sleeve, and the driver points ahead. The engine purrs still at Midnight Radio Repair, its sidecar door unlatching."
+    "You twist the red dial until toasters chatter. The door pops at Midnight Radio Repair.",
+    "You unstrap the pouch and find shiny vacuum tubes at Midnight Radio Repair.",
+    "You nudge the driver's sleeve and they point ahead to Midnight Radio Repair."
    ],
-   "ride_on": "You hold tight as the vehicle zips onward, grabbing a stray soap bubble on the breeze. Switching to the mail train, you roll into the umbrella-filled Lost Property Depot."
+   "ride_on": "You hold tight and grab a stray soap bubble, then switch to the mail train into Lost Property Depot."
   },
   {
    "scene": "Engine vibrations rattle the floorboards while you hum {tune} beneath your warm beanie.",
@@ -58,11 +58,11 @@
     "Nudge motorcycle driver"
    ],
    "beats": [
-    "A quick twist of the little dial brings cheerful humming toasters over the speaker. Wheels screech neatly at Midnight Radio Repair, and the passenger door pops open.",
-    "Peeking into the front pocket reveals glowing tubes nestled securely together. The engine idles smoothly at Midnight Radio Repair, and the sidecar door swings wide.",
-    "A light tap on the shoulder earns a quick nod toward nearby streetlights. The ride halts by Midnight Radio Repair, its sidecar door unlatching."
+    "A twist of the dial brings humming toasters as you screech up at Midnight Radio Repair.",
+    "In the front pocket, glowing tubes nestle together as you idle at Midnight Radio Repair.",
+    "A light tap earns a nod toward the streetlights. You halt by Midnight Radio Repair."
    ],
-   "ride_on": "Riding past the stop, you pop a drifting soap bubble in the air. You hop onto the whistling mail train, entering the vast umbrella stacks of Lost Property Depot."
+   "ride_on": "Riding past the stop, you pop a soap bubble, then hop on the mail train to Lost Property Depot."
   },
   {
    "scene": "Sunset tints the glass while the warm cabin rattles over high rooftop rails.",
@@ -72,11 +72,11 @@
     "Alert the driver"
    ],
    "beats": [
-    "Spinning the red tuner brings singing toasters crackling across the airwaves. The sidecar slides neatly outside Midnight Radio Repair, and the side door pops open.",
-    "Opening the worn leather flap uncovers warm vacuum tubes cushioned against the bumps. Tires settle at Midnight Radio Repair, and the vehicle door swings wide.",
-    "You gesture toward the glass, and the rider steers toward glowing signs. With a gentle shudder, you halt outside Midnight Radio Repair, its door unlatching."
+    "Spinning the red tuner brings singing toasters as you slide up at Midnight Radio Repair.",
+    "Under the leather flap are warm vacuum tubes. Tires settle at Midnight Radio Repair.",
+    "You point and the rider steers for the glowing signs outside Midnight Radio Repair."
    ],
-   "ride_on": "You remain in your seat as the motorcycle speeds ahead, snagging a floating bubble. Boarding the click-clacking mail train, you glide into the umbrella-packed Lost Property Depot."
+   "ride_on": "You stay seated, snag a floating bubble, then take the mail train into Lost Property Depot."
   }
  ]
 }

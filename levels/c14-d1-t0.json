@@ -7,9 +7,9 @@
   "Check perch basket"
  ],
  "beats": [
-  "Inside rests a mechanical compass aimed at the stars. As the car reaches Comet Watch Rooftop and the doors slide open, the needle twitches with excitement.",
-  "You tighten a loose valve, earning a warm grin and a shiny brass comet token just as the funicular brakes at Comet Watch Rooftop and the doors roll open.",
-  "A starry messenger bird hops out, drops a folded constellation chart into your palm, and flutters ready by the doorway as Comet Watch Rooftop slides into view and opens."
+  "Inside, a compass needle twitches at the stars as you reach Comet Watch Rooftop.",
+  "You tighten a loose valve and earn a brass comet token at Comet Watch Rooftop.",
+  "A messenger bird drops a constellation chart in your palm at Comet Watch Rooftop."
  ],
  "next": [
   "c14-d0",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as the car glides past, humming through misty rails until the terminus. Transferring to the clattering mail train, you roll right into the cavernous, toy-heaped Lost Property Depot.",
+   "beat": "You stay put to the terminus, then take the mail train into Lost Property Depot.",
    "then": "Step off at Lost Property Depot",
    "next": "c14-d3"
   }
@@ -44,11 +44,11 @@
     "Examine woven basket"
    ],
    "beats": [
-    "You unlatch the tiny box to find a mechanical compass. Its needle quivers toward the sky as the car reaches Comet Watch Rooftop and the doors slide open.",
-    "You steady a spinning cog on the pedestal. The conductor beams, gifting you a brass token just as the car slows at Comet Watch Rooftop and doors open wide.",
-    "A speckled pigeon wiggles free, nudging a tiny paper star map into your fingers. It flaps beside you as the tram reaches Comet Watch Rooftop and the doors part."
+    "You unlatch the box and find a compass. Its needle quivers skyward at Comet Watch Rooftop.",
+    "You steady a spinning cog and the conductor gifts you a token at Comet Watch Rooftop.",
+    "A speckled pigeon nudges a tiny star map to you at Comet Watch Rooftop."
    ],
-   "ride_on": "You remain aboard through the quiet mountain mist. Switching onto the rumbling mail train at the final stop, you clatter straight into the sprawling Lost Property Depot."
+   "ride_on": "You ride on through the mist, then switch to the rumbling mail train into Lost Property Depot."
   },
   {
    "scene": "Warm lights flicker while the cable car hums softly above the rocky heights.",
@@ -58,11 +58,11 @@
     "Peek in basket"
    ],
    "beats": [
-    "Inside sits an intricate star-seeking compass. It clicks excitedly toward the heavens just as the car docks at Comet Watch Rooftop and the entryway rolls open.",
-    "Together you balance the golden mechanism. The grateful driver hands you an embossed brass coin as the funicular halts at Comet Watch Rooftop and the doors slide apart.",
-    "The gentle passenger's basket opens, releasing a feathered friend with a folded night sky diagram right as the car brakes at Comet Watch Rooftop and doors swing open."
+    "A star-seeking compass clicks excitedly as the car docks at Comet Watch Rooftop.",
+    "You balance the mechanism and the driver hands you a coin at Comet Watch Rooftop.",
+    "A bird hops from the basket with a folded sky diagram as the car brakes at Comet Watch Rooftop."
    ],
-   "ride_on": "Staying in your seat, you ride along the winding track until the line ends. You hop aboard the loud mail train, pulling into the huge, cluttered Lost Property Depot."
+   "ride_on": "You stay seated until the line ends, then hop on the loud mail train into Lost Property Depot."
   },
   {
    "scene": "Brass cogs click inside the cabin while glowing insect shades sway in rhythm.",
@@ -72,11 +72,11 @@
     "Search shaking basket"
    ],
    "beats": [
-    "You lift the brass latch, revealing a curious brass compass whirring with glee as the funicular glides into Comet Watch Rooftop and the carriage doors pull open.",
-    "You help align the heavy clockwork. The conductor tips his cap with a shiny comet token when the vehicle arrives at Comet Watch Rooftop and the doors roll apart.",
-    "A cozy messenger bird rustles, offering you a crumpled constellation scroll from its perch as the carriage reaches Comet Watch Rooftop and the doors slide open wide."
+    "You lift the latch on a brass compass that whirs with glee as you glide into Comet Watch Rooftop.",
+    "You align the clockwork and get a shiny comet token at Comet Watch Rooftop.",
+    "A cozy bird offers you a crumpled constellation scroll at Comet Watch Rooftop."
    ],
-   "ride_on": "You wait through the stop, gliding smoothly to the end of the line. Bounding across to the rattly mail train, you roll into the treasure-filled Lost Property Depot."
+   "ride_on": "You wait out the stop, then the rattly mail train rolls into Lost Property Depot."
   }
  ]
 }

@@ -7,9 +7,9 @@
   "Signal the driver"
  ],
  "beats": [
-  "You dial past crackling static into swinging jazz trumpet riffs just as the bike screeches into Midnight Radio Repair and its doors glide open.",
-  "You pop the wooden latch and pocket a humming vacuum tube right as the sidecar skids inside Midnight Radio Repair and the doors roll wide.",
-  "You tap the driver's leather shoulder; they nod and cut the engine as the sidecar glides into Midnight Radio Repair and its doors part."
+  "You dial past static into jazz trumpets as you screech into Midnight Radio Repair.",
+  "You pop the latch and pocket a humming vacuum tube inside Midnight Radio Repair.",
+  "You tap the driver, who nods and cuts the engine inside Midnight Radio Repair."
  ],
  "next": [
   "c14-d5",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "Zooming past the repair shop, you catch a drifting neon leaf before switching to the midnight funicular at the line's end. The glass car glides upward, docking right at Comet Watch Rooftop.",
+   "beat": "Zooming past, you catch a neon leaf, then switch to the midnight funicular for Comet Watch Rooftop.",
    "then": "Step off at Comet Watch Rooftop",
    "next": "c14-d0"
   }
@@ -44,11 +44,11 @@
     "Nudge the driver"
    ],
    "beats": [
-    "Bright brass horns suddenly burst over the speakers as the sidecar screeches into Midnight Radio Repair and the bay doors glide open.",
-    "The small latch clicks open and you grab a spare glass tube just as the vehicle skids into Midnight Radio Repair and its garage doors roll wide.",
-    "You pat the pilot's padded coat; they throttle down as the roaring rig glides into Midnight Radio Repair and the entrance doors part."
+    "Bright brass horns burst over the speakers as the sidecar screeches into Midnight Radio Repair.",
+    "The latch clicks and you grab a spare glass tube as you skid into Midnight Radio Repair.",
+    "You pat the pilot's coat and they throttle down into Midnight Radio Repair."
    ],
-   "ride_on": "Whizzing right past the radio garage, you snag a glowing scrap of paper, transfer to the night funicular, and ride the glass lift up until it docks beside Comet Watch Rooftop."
+   "ride_on": "You whizz past, snag a glowing paper scrap, then ride the night funicular to Comet Watch Rooftop."
   },
   {
    "scene": "Your brass telescope clinks softly against the metal frame on this bumpy cruise.",
@@ -58,11 +58,11 @@
     "Tap driver's arm"
    ],
    "beats": [
-    "Fiddling with the tuner brings lively swing music whistling into the air, right as the bike halts inside Midnight Radio Repair and its tall doors open.",
-    "Unlatching the small timber cubby, you stow away a warm glass bulb before the car halts at Midnight Radio Repair and the wide doors slide apart.",
-    "You give the goggled rider a quick signal, steering smoothly to a quiet stop inside Midnight Radio Repair just as the hangar doors rumble open wide."
+    "Fiddling with the tuner brings lively swing as the bike halts in Midnight Radio Repair.",
+    "You stow a warm glass bulb from the timber cubby as you halt at Midnight Radio Repair.",
+    "You signal the goggled rider, who steers to a quiet stop inside Midnight Radio Repair."
    ],
-   "ride_on": "Staying aboard, you race along the street, hop onto the glass midnight funicular, and soar upward through town to disembark cleanly at Comet Watch Rooftop."
+   "ride_on": "Staying aboard, you race on, hop on the midnight funicular and soar to Comet Watch Rooftop."
   },
   {
    "scene": "The motor hums a steady beat, matching {tune} tucked in your mind.",
@@ -72,11 +72,11 @@
     "Wave to driver"
    ],
    "beats": [
-    "You spin the red tuner until sweet horn melodies ring out, just as your ride brakes sharply inside Midnight Radio Repair and the doors roll open.",
-    "You flip open the dashboard box and snatch a spare audio tube as the sidecar slides safely inside Midnight Radio Repair and the great doors open.",
-    "A light tap gets the rider's attention; the engine slows as you glide together right into Midnight Radio Repair and its heavy doors pull open."
+    "You spin the red tuner until sweet horns ring out inside Midnight Radio Repair.",
+    "You flip open the dashboard box and snatch a spare audio tube at Midnight Radio Repair.",
+    "A light tap and the rider slows the engine, gliding into Midnight Radio Repair."
    ],
-   "ride_on": "Leaving the shop behind, you speed to the final stop, board the humming midnight funicular, and ascend toward the stars to step out onto Comet Watch Rooftop."
+   "ride_on": "You speed past the shop, board the midnight funicular and climb to Comet Watch Rooftop."
   }
  ]
 }

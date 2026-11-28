@@ -7,9 +7,9 @@
   "Turn brass dial"
  ],
  "beats": [
-  "Inside rests a tame clockwork cricket that chirps cheerfully just as the crawler docks at Gear Bridge and the doors slide open.",
-  "She trades a shiny gear token for your comet rumor, then gives the whistle a cheerful toot as the doors open at Gear Bridge.",
-  "Sweet cinnamon steam puffs into the cabin with a soft hiss, just as the crawler glides into Gear Bridge and the doors open wide."
+  "A tame clockwork cricket chirps inside as the crawler docks at Gear Bridge.",
+  "She trades a gear token for your comet rumor and toots at Gear Bridge.",
+  "Sweet cinnamon steam puffs out with a hiss as the crawler glides into Gear Bridge."
  ],
  "next": [
   "c14-d1",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as the crawler rumbles past, rocking like a cradle. At the line's end, a squeaky window-cleaner gondola whisks you up into the swirling cloud tanks of Rainmaker Rooftops.",
+   "beat": "You stay on to the end of the line, where a squeaky gondola whisks you up to Rainmaker Rooftops.",
    "then": "Step off at Rainmaker Rooftops",
    "next": "c14-d2"
   }
@@ -44,11 +44,11 @@
     "Twist pipe wheel"
    ],
    "beats": [
-    "A friendly clockwork cricket peeks from the trunk with a tiny chirp, right as the crawler halts and doors open at Gear Bridge.",
-    "You trade stories about the comet for a polished gear token, and she blasts a merry note as the doors slide open at Gear Bridge.",
-    "Warm cinnamon-scented vapor hisses from the valve in a cozy cloud, just as the crawler pulls into Gear Bridge and doors slide open."
+    "A friendly clockwork cricket peeks out with a tiny chirp as the doors open at Gear Bridge.",
+    "You trade comet stories for a polished gear token. She blasts a merry note at Gear Bridge.",
+    "Warm cinnamon vapor hisses out in a cozy cloud as the crawler pulls into Gear Bridge."
    ],
-   "ride_on": "You keep your seat as the car hums forward. At the final stop, an old window-cleaner gondola carries you upward into the misty cloud tanks of Rainmaker Rooftops."
+   "ride_on": "You keep your seat to the final stop, where an old gondola carries you up to Rainmaker Rooftops."
   },
   {
    "scene": "Rhythmic clicks tick beneath the floorboards as you hum {tune} to yourself.",
@@ -58,11 +58,11 @@
     "Spin metal dial"
    ],
    "beats": [
-    "The lid quivers to reveal a metal cricket singing happily, just as your train brakes at Gear Bridge and the doors slide apart.",
-    "She gladly gives you a brass token for your rooftop rumor, sounding a bright brass whistle as the doors slide open at Gear Bridge.",
-    "A gentle puff of cinnamon steam billows into the air, right as the crawler glides up to Gear Bridge and the doors open."
+    "The lid quivers and a metal cricket sings as your train brakes at Gear Bridge.",
+    "She gives you a brass token for your rumor and whistles as the doors open at Gear Bridge.",
+    "A gentle puff of cinnamon steam billows out as the crawler reaches Gear Bridge."
    ],
-   "ride_on": "Remaining aboard as the wheels rumble along, you reach the end of the line, where a creaking window-cleaner gondola lifts you straight up into Rainmaker Rooftops."
+   "ride_on": "You ride on to the last stop. A creaking gondola lifts you to Rainmaker Rooftops."
   },
   {
    "scene": "Overhead handles sway in unison as evening commuters rest in the rumbling car.",
@@ -72,11 +72,11 @@
     "Rotate pipe valve"
    ],
    "beats": [
-    "Inside, a mechanical cricket chimes out a lively tune, just as the crawler eases into Gear Bridge and the train doors glide open.",
-    "In exchange for news of the comet, she offers a shiny gear token and plays a friendly toot as the doors open at Gear Bridge.",
-    "Spicy cinnamon vapor whistles softly into the car, right as the crawler rolls into Gear Bridge and its doors slide wide open."
+    "A mechanical cricket chimes a lively tune as the crawler eases into Gear Bridge.",
+    "For news of the comet she offers a shiny gear token, tooting as Gear Bridge arrives.",
+    "Spicy cinnamon vapor whistles into the car as the crawler rolls into Gear Bridge."
    ],
-   "ride_on": "You ride past the stop, rocked by the train's steady sway. At the route's end, a squeaking window-cleaner gondola floats you into the swirling mist of Rainmaker Rooftops."
+   "ride_on": "You skip the stop. At the route's end a squeaking gondola floats you to Rainmaker Rooftops."
   }
  ]
 }

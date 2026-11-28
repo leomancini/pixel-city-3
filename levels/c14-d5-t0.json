@@ -7,9 +7,9 @@
   "Turn skylight periscope"
  ],
  "beats": [
-  "You twiddle the brass dial, filling the car with dreamy cosmic synth tunes just as the funicular docks and the glass doors slide open.",
-  "You peek inside the rattling crate, delighted by fluttering neon-green moths, until the car clunks to a halt and the observation deck doors slide open.",
-  "Twisting the brass periscope, you watch the sparkling comet streak overhead right as the arrival chime rings and the moonlit exit doors part wide."
+  "You twiddle the brass dial and dreamy cosmic synth fills the car just as the funicular docks.",
+  "You peek in the rattling crate at fluttering neon-green moths as the car halts.",
+  "Through the brass periscope you watch the comet streak overhead as the arrival chime rings."
  ],
  "next": [
   "c14-d0",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay aboard as the funicular climbs into swirling mist, where a sleepy moth flutters by. At the terminus, a squeaky window-cleaner gondola carries you toward the clanking cloud tanks of Rainmaker Rooftops.",
+   "beat": "You stay on as a sleepy moth flutters by, then a squeaky gondola rises to Rainmaker Rooftops.",
    "then": "Step off at Rainmaker Rooftops",
    "next": "c14-d2"
   }
@@ -44,11 +44,11 @@
     "Spin ceiling viewer"
    ],
    "beats": [
-    "A twist of the small knob fills the cabin with warm synth melodies just as the car reaches its stop and the glass doors whisper open.",
-    "Through the drilled airholes, you spot glowing green wings fluttering softly, right as the brakes hiss and the station doors open.",
-    "You tilt the overhead lens to catch a shimmering comet tail across the night sky, just as the arrival bell dings and the exit opens."
+    "A twist of the knob fills the cabin with warm synth melodies as the glass doors whisper open.",
+    "Through the airholes you spot glowing green wings fluttering, right as the station doors open.",
+    "You tilt the overhead lens to catch a shimmering comet tail as the bell dings."
    ],
-   "ride_on": "Riding past the platform into thick night mist, you watch a lonely moth drift outside before switching to an old window-washing gondola heading for Rainmaker Rooftops."
+   "ride_on": "Riding on into mist, you watch a lonely moth, then take an old gondola to Rainmaker Rooftops."
   },
   {
    "scene": "Warm yellow lamps glow while the night sky glides past the slanted glass.",
@@ -58,11 +58,11 @@
     "Aim high periscope"
    ],
    "beats": [
-    "Fiddling with the receiver unlocks a cascade of starry synth chords just as the car bumps to a halt and the doors part.",
-    "Peering into the slotted timber box reveals vibrant neon moths inside, right when the tram docks smoothly and the exit doors slide back.",
-    "Swiveling the rooftop scope gives you a clear view of a blazing comet overhead, right as the tram settles and the doors glide open."
+    "Fiddling with the receiver unlocks starry synth chords just as the car bumps to a halt.",
+    "Peering into the slotted box, you see bright neon moths, right when the tram docks.",
+    "Swiveling the rooftop scope gives you a clear view of a blazing comet as the doors glide open."
    ],
-   "ride_on": "You stay seated as clouds swallow the rails and a tiny moth flits past, transferring at the final stop to a creaky gondola bound for Rainmaker Rooftops."
+   "ride_on": "A tiny moth flits by as you stay seated. A creaky gondola takes you to Rainmaker Rooftops."
   },
   {
    "scene": "The funicular climbs steeply while you hum {tune} beneath the humming cabin lamps.",
@@ -72,11 +72,11 @@
     "Twist ceiling scope"
    ],
    "beats": [
-    "You click the brass switch to summon breezy synth melodies from the speaker, just as the brakes catch and the glass doors slide open.",
-    "Looking between the wooden slats, bright green moths flutter in the shadows, right as the car clunks to a stop and the doors open.",
-    "Adjusting the high brass eyepiece shows a glittering comet streaking through the dark, right as the tram bell chimes and the doors slide wide."
+    "You click the brass switch and breezy synth melodies play just as the glass doors slide open.",
+    "Between the wooden slats, bright green moths flutter in the shadows as the car clunks to a stop.",
+    "The high brass eyepiece shows a glittering comet streaking by as the tram bell chimes."
    ],
-   "ride_on": "Drifting on past the stop, a moth dances in the fog until the line ends, where a rattling gondola lifts you toward Rainmaker Rooftops."
+   "ride_on": "Drifting on, you watch a moth dance. A rattling gondola lifts you to Rainmaker Rooftops."
   }
  ]
 }

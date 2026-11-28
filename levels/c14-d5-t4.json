@@ -7,9 +7,9 @@
   "Ask about charm"
  ],
  "beats": [
-  "Static crackles into smooth synth jazz as the tow truck halts under buzzing discharge tubes. The passenger door glides open onto Neon Sign Hospital.",
-  "A chilled coil of argon tubing glows inside with a gentle hum. The driver honks twice, braking beside glowing torches as the door clicks open.",
-  "The driver taps the flamingo, sparking a flash of hot pink brilliance. You roll through the wide hangar doors, which swing open with a hiss."
+  "Static crackles into smooth synth jazz as the door opens onto Neon Sign Hospital.",
+  "A chilled coil of argon tubing glows inside. The driver honks twice and brakes.",
+  "The driver taps the flamingo and it flashes hot pink as the hangar doors hiss open."
  ],
  "next": [
   "c14-d4",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You wave the hospital goodbye as the tow truck rattles on. At the depot, you board a clanking bridge crawler that carries you up to Gear Bridge's turning cogs.",
+   "beat": "You wave the hospital goodbye, then board a clanking bridge crawler to Gear Bridge.",
    "then": "Step off at Gear Bridge",
    "next": "c14-d1"
   }
@@ -44,11 +44,11 @@
     "Point to flamingo"
    ],
    "beats": [
-    "Warm synth melodies chime across the cab as the truck rolls to a stop under buzzing violet lamps. The door swings wide at Neon Sign Hospital.",
-    "Frosty violet rays beam from the lid, cooling your face until the truck honks twice and brakes. The side door unlocks with a welcoming click.",
-    "With a gentle tap, the flamingo flares into electric pink light. The truck glides smoothly through open hangar doors that hiss to welcome you."
+    "Warm synth melodies chime under violet lamps as the door opens at Neon Sign Hospital.",
+    "Frosty violet rays cool your face until the truck honks twice and the door unlocks.",
+    "With a gentle tap, the flamingo flares electric pink as you glide into the hangar."
    ],
-   "ride_on": "Waving goodbye to the hospital, you rumble onward to the depot. A clattering bridge crawler lifts you straight up into the giant ticking cogs of Gear Bridge."
+   "ride_on": "Waving the hospital goodbye, you ride on. A bridge crawler lifts you up to Gear Bridge."
   },
   {
    "scene": "Your robot chauffeur steers through the soggy city while humming {tune}.",
@@ -58,11 +58,11 @@
     "Touch mirror flamingo"
    ],
    "beats": [
-    "Fuzzy static melts into mellow synthesizer chords as the truck docks beneath flickering neon tubes. The passenger door glides open right onto Neon Sign Hospital.",
-    "You glimpse buzzing argon tubes chilling safely inside. The driver honks twice, braking beside glowing torches as your door snaps unlocked for you.",
-    "A soft finger flick makes the little bird glow blazing pink. The truck trundles inside wide hangar bay doors that part with a pneumatic sigh."
+    "Fuzzy static melts into mellow synth chords as you dock at Neon Sign Hospital.",
+    "You glimpse buzzing argon tubes chilling inside as the driver honks twice.",
+    "A finger flick makes the little bird glow blazing pink as you trundle into the hangar."
    ],
-   "ride_on": "You roll past the hospital and rattle toward the main depot. There, you switch into a rumbling bridge crawler that climbs toward the churning gears of Gear Bridge."
+   "ride_on": "You roll past the hospital, then switch to a bridge crawler climbing to Gear Bridge."
   },
   {
    "scene": "The cozy cab rattles steadily as rain blurs the glowing city streets.",
@@ -72,11 +72,11 @@
     "Nudge dangling flamingo"
    ],
    "beats": [
-    "Lively synth notes whistle over the speaker as the truck coasts under humming purple lights. The side door slides open to reveal Neon Sign Hospital.",
-    "Inside rests icy argon glass glowing purple and buzzing softly. The driver taps the horn twice, pulling to the curb as your door clicks ajar.",
-    "The tiny bird lights up with brilliant pink sunshine at a tap. The truck drives smoothly inside, and the tall hangar doors hiss shut behind."
+    "Lively synth notes whistle under purple lights as you reach Neon Sign Hospital.",
+    "Inside rests icy argon glass, glowing purple. The driver taps the horn and pulls over.",
+    "At a tap, the tiny bird lights up brilliant pink as the truck drives into the hangar."
    ],
-   "ride_on": "Leaving the hospital behind, you ride along to the terminal. You hop aboard a clanking crawler that carries you up among the spinning wheels of Gear Bridge."
+   "ride_on": "Leaving the hospital behind, you hop on a clanking crawler up to Gear Bridge."
   }
  ]
 }

@@ -7,9 +7,9 @@
   "Check wicker crate"
  ],
  "beats": [
-  "The fragrant cinnamon tea warms you thoroughly. Gears grind to a halt at Gear Bridge, and the doors slide open to the bustling walkway.",
-  "The blinking bulbs reveal a hidden bypass under the turning cogs. With a hearty clang, the crawler docks at Gear Bridge, its heavy doors parting.",
-  "You peek inside to find three sleeping miniature grease-monkeys curled like donuts. With a pneumatic hiss, the doors slide wide at Gear Bridge."
+  "The cinnamon tea warms you through as the doors open at Gear Bridge.",
+  "Blinking bulbs reveal a hidden bypass under the cogs as you dock at Gear Bridge.",
+  "Inside, three tiny grease-monkeys sleep curled like donuts at Gear Bridge."
  ],
  "next": [
   "c14-d1",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as the crawler rattles past the stop, humming to a distant horn. At the terminal, you hop a tow truck bound for the glowing hum of Neon Sign Hospital.",
+   "beat": "You stay put past the stop, then hop a tow truck to glowing Neon Sign Hospital.",
    "then": "Step off at Neon Sign Hospital",
    "next": "c14-d4"
   }
@@ -44,11 +44,11 @@
     "Inspect tied basket"
    ],
    "beats": [
-    "Spiced cinnamon steam drifts up, warming your hands. The train slows with a click-clack, and the doors slide open at Gear Bridge.",
-    "Tiny lights reveal an unexpected detour beneath the gears. With a cheerful rumble, the train brakes at Gear Bridge, and its doors roll wide.",
-    "Untying the cord, you spot three sleepy baby grease-monkeys curled in a knot. Air hisses softly as the train arrives and doors slide open at Gear Bridge."
+    "Spiced cinnamon steam warms your hands. The train slows with a click-clack at Gear Bridge.",
+    "Tiny lights reveal a detour beneath the gears as the train brakes at Gear Bridge.",
+    "You spot three baby grease-monkeys curled in a sleepy knot at Gear Bridge."
    ],
-   "ride_on": "You remain in your seat past the station. At the end line, you catch a sturdy tow truck that rumbles straight toward Neon Sign Hospital."
+   "ride_on": "You stay seated past the station, then catch a sturdy tow truck rumbling to Neon Sign Hospital."
   },
   {
    "scene": "Inside the twilight crawler, {tune} hums over the rattle of mechanical wings.",
@@ -58,11 +58,11 @@
     "Untie wicker basket"
    ],
    "beats": [
-    "A sip of sweet cinnamon brew chases away the evening chill. The vehicle slows to a friendly halt, and doors open wide at Gear Bridge.",
-    "A flicker of brass dials traces a winding shortcut ahead. The carriage eases into the platform with a hiss, opening its doors at Gear Bridge.",
-    "Peering through the wicker weave, you see three tiny, snoozing grease-monkeys cuddled together. The train bumps gently to a stop, its doors sliding open at Gear Bridge."
+    "A sip of sweet cinnamon brew chases off the chill. The doors open wide at Gear Bridge.",
+    "Flickering brass dials trace a winding shortcut. The carriage hisses to a stop at Gear Bridge.",
+    "Through the wicker, three tiny grease-monkeys snooze as you stop at Gear Bridge."
    ],
-   "ride_on": "You ride along as the car rumbles past the stop. At the final yard, you hitch a ride aboard a tow truck heading for Neon Sign Hospital."
+   "ride_on": "You ride on past the stop, then hitch a ride on a tow truck to Neon Sign Hospital."
   },
   {
    "scene": "Clockwork pigeons carry fresh mugs as dusk glows outside the train windows.",
@@ -72,11 +72,11 @@
     "Open the basket"
    ],
    "beats": [
-    "The warm cinnamon drink fills you with cozy comfort. Iron wheels squeak to a steady halt, and the carriage doors open onto Gear Bridge.",
-    "The brass transit board glows, marking an alternate track. With a resonant thud, the train docks and parts its doors at Gear Bridge.",
-    "Inside the weave, three sleeping grease-monkeys twitch their tiny paws in sweet dreams. The crawler settles at Gear Bridge, sliding its heavy doors open."
+    "The warm cinnamon drink is cozy comfort as the doors open onto Gear Bridge.",
+    "The brass transit board marks another track as the train docks at Gear Bridge.",
+    "Three sleeping grease-monkeys twitch their paws as you settle at Gear Bridge."
    ],
-   "ride_on": "You stay aboard while the car rolls on. Reaching the end of the line, you hop onto a yellow tow truck bound for Neon Sign Hospital."
+   "ride_on": "You stay aboard to the end, then hop onto a yellow tow truck for Neon Sign Hospital."
   }
  ]
 }

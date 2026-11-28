@@ -7,9 +7,9 @@
   "Ask driver route"
  ],
  "beats": [
-  "The neon dachshund lets out a crackling bark and sputters bright blue, just as the truck brakes smoothly inside the hospital bay and the passenger door pops open.",
-  "A fuzzy synth melody fills the cab, synchronising with the dashboard glow as the truck rolls through the workshop gates and its doors hiss open wide.",
-  "The driver chuckles and slips you a phosphor voucher just as the truck glides beside glowing glass-blowing benches, swinging its doors open to the hum of neon."
+  "The neon dachshund barks and sputters blue as the truck stops in the hospital bay.",
+  "A fuzzy synth tune fills the cab as the truck rolls in through the workshop gates.",
+  "The driver slips you a phosphor voucher as the truck stops by the glass benches."
  ],
  "next": [
   "c14-d4",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You wave the hospital goodbye as the tow truck rumbles past. At the depot, you hop aboard the clanking bridge crawler, which creaks up to gear-lined stalls and simmering soup carts atop Gear Bridge.",
+   "beat": "You wave the hospital goodbye and hop on the bridge crawler up to Gear Bridge.",
    "then": "Step off at Gear Bridge",
    "next": "c14-d1"
   }
@@ -44,11 +44,11 @@
     "Chat with driver"
    ],
    "beats": [
-    "The neon dachshund gives a crackling static bark and blinks electric blue just as the truck glides smoothly into the hospital bay and the cab door unlatches.",
-    "Catchy synth notes burble from the dashboard speaker, perfectly matching the speedometer's amber glow as the heavy truck rolls into the bustling workshop and swings its door open wide.",
-    "The lizard driver chuckles, handing you a phosphor voucher as the truck halts by busy glass-blowing tables, its heavy door swinging open to bright neon crackles."
+    "The neon dachshund gives a static bark and blinks blue as the truck glides into the hospital bay.",
+    "Catchy synth notes match the speedometer's amber glow as the truck rolls into the busy workshop.",
+    "The lizard driver hands you a phosphor voucher as the truck halts by the glass-blowing tables."
    ],
-   "ride_on": "You roll past the hospital gates without stopping. At the depot, you transfer onto the clanking bridge crawler, which carries you up to steaming soup pots and bustling stalls across Gear Bridge."
+   "ride_on": "You roll past the hospital. A clanking bridge crawler takes you to Gear Bridge."
   },
   {
    "scene": "City lights streak past as your scaly chauffeur steers the rumbling tow truck.",
@@ -58,11 +58,11 @@
     "Check next stop"
    ],
    "beats": [
-    "A playful zap of blue light flashes along the glowing dog as the tow truck halts gently in the hospital garage, its passenger door clicking open.",
-    "A cheerful retro synth tune hums over the airwaves, vibrating the cozy cab just as the truck enters the open workshop and the door unlocks with a hiss.",
-    "Your driver grins toothily, sliding you a shiny phosphor voucher as the truck eases alongside glowing glass-craft benches, opening its door to warm humming lights."
+    "A zap of blue flashes along the glowing dog as the truck halts at the hospital.",
+    "A cheery retro synth tune hums in the cab as the truck enters the workshop and the door unlocks.",
+    "Your driver grins and slides you a phosphor voucher by the glowing benches."
    ],
-   "ride_on": "Passing the hospital, you keep riding all the way to the depot. There, you catch the clanking bridge crawler as it rattles up toward fragrant soup stalls along high Gear Bridge."
+   "ride_on": "You ride past the hospital to the depot and catch the bridge crawler to Gear Bridge."
   },
   {
    "scene": "Your mind hums with {tune} while the neon dachshund shines upon the seat.",
@@ -72,11 +72,11 @@
     "Question friendly driver"
    ],
    "beats": [
-    "Sparking blue with a perky neon yip, the glowing dachshund buzzes happily as the truck eases to a halt inside the hospital driveway and pops open its door.",
-    "A warm wave of synth melodies drifts across the dashboard as the tow truck purrs past the workshop entrance, swinging its sturdy passenger door wide open.",
-    "With a hearty reptilian chuckle, the driver offers a phosphor voucher as the truck parks neatly by glass-bending workbenches, opening its cab to lively neon sizzles."
+    "Sparking blue with a perky yip, the neon dachshund buzzes as the door pops open.",
+    "Warm synth melodies drift over the dashboard as the tow truck purrs up to the workshop door.",
+    "With a chuckle, the driver offers a phosphor voucher as the truck parks."
    ],
-   "ride_on": "Leaving the hospital behind, you ride directly to the depot and board the clanking bridge crawler, climbing up into the misty air toward savoury soup stands lining Gear Bridge."
+   "ride_on": "Leaving the hospital behind, you board the bridge crawler up to Gear Bridge."
   }
  ]
 }

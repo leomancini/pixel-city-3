@@ -7,9 +7,9 @@
   "Pull ceiling cord"
  ],
  "beats": [
-  "The parcel hums a gentle lullaby, soothing the roaring engine into a purr. The train glides smoothly into the Lost Property Depot as the heavy doors slide open.",
-  "The conductor beams, pressing a stamped voucher for one unclaimed keepsake into your palm. Brakes hiss musically, the carriage halts, and the depot doors roll wide.",
-  "The bell chimes overhead, dusting your beanie in colourful confetti. With a merry jingle, the train halts at Lost Property Depot and the doors part before you."
+  "The parcel hums a lullaby, soothing the engine, as you reach the Lost Property Depot.",
+  "The conductor beams and hands you a voucher for one unclaimed keepsake at the depot.",
+  "The bell chimes, dusting your beanie in confetti as you halt at Lost Property Depot."
  ],
  "next": [
   "c14-d3",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put, watching depot lights fade as the conductor shares a warm cinnamon biscuit. At the terminus, you board the creaking bridge crawler, chugging up to the turning gears of Gear Bridge.",
+   "beat": "The conductor shares a warm biscuit as you stay put. The bridge crawler chugs up to Gear Bridge.",
    "then": "Step off at Gear Bridge",
    "next": "c14-d1"
   }
@@ -44,11 +44,11 @@
     "Tug braided cord"
    ],
    "beats": [
-    "The parcel hums a soft tune that calms the rumbling train car. You coast smoothly into Lost Property Depot as the wide doors slide open.",
-    "The conductor chirps happily and hands you a stamped voucher for an unclaimed treasure. Air brakes hiss gently as the train halts and depot doors part.",
-    "A bright chime rings out, scattering paper confetti across your shoulders. With a cheerful ring, the car stops at Lost Property Depot and doors slide open."
+    "The parcel hums a soft tune that calms the rumbling car. You coast into Lost Property Depot.",
+    "The conductor chirps and hands you a stamped voucher as the depot doors part.",
+    "A bright chime scatters confetti over your shoulders at Lost Property Depot."
    ],
-   "ride_on": "You remain aboard, nibbling a shared cinnamon biscuit as the stop recedes. At the terminus line, you catch the creaking bridge crawler climbing toward Gear Bridge."
+   "ride_on": "You stay aboard, nibbling a cinnamon biscuit, then catch the bridge crawler to Gear Bridge."
   },
   {
    "scene": "Night air rushes past the windows while paper envelopes rustle softly.",
@@ -58,11 +58,11 @@
     "Ring brass bell"
    ],
    "beats": [
-    "Sweet humming drifts from the parcel, softening the engine noise to a purr. The train rolls into Lost Property Depot and the doors glide open.",
-    "The grateful conductor gives you a shiny voucher for one forgotten keepsake. Brakes whistle softly, the train glides to a stop, and the depot doors open wide.",
-    "The overhead bell rings out with a shower of festive confetti. The train eases into Lost Property Depot with a jolly clatter as the doors slide open."
+    "Sweet humming from the parcel softens the engine as you roll into Lost Property Depot.",
+    "The grateful conductor gives you a shiny keepsake voucher as the depot doors open.",
+    "The overhead bell rings with a shower of confetti as the train clatters into Lost Property Depot."
    ],
-   "ride_on": "Riding past the stop, you share a spiced biscuit with the conductor. At the end of the line, you step onto the bridge crawler bound for Gear Bridge."
+   "ride_on": "Riding on, you share a spiced biscuit, then step onto the bridge crawler to Gear Bridge."
   },
   {
    "scene": "Wooden floorboards vibrate gently while you wonder where {quest} might be.",
@@ -72,11 +72,11 @@
     "Yank bell rope"
    ],
    "beats": [
-    "Gentle melodies buzz from the glowing wrapping, quietening the rattling wheels. The train drifts into Lost Property Depot as the heavy doors slide aside.",
-    "The conductor nods with thanks, sliding a stamped keepsake voucher into your pocket. The train settles to a gentle halt and the depot doors roll open.",
-    "The brass bell clangs merrily, showering you with a swirl of colourful confetti. The carriage stops at Lost Property Depot and the front doors roll open."
+    "Gentle melodies buzz from the glowing wrapping as you drift into Lost Property Depot.",
+    "The conductor nods thanks and slides a keepsake voucher into your pocket at the depot.",
+    "The brass bell clangs, showering you with confetti at Lost Property Depot."
    ],
-   "ride_on": "Staying in your seat, you enjoy a sweet cinnamon biscuit together. At the final terminus, you board the sturdy bridge crawler heading up to Gear Bridge."
+   "ride_on": "You stay seated, sharing a cinnamon biscuit, then board the bridge crawler to Gear Bridge."
   }
  ]
 }

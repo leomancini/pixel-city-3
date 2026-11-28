@@ -184,7 +184,7 @@ Continuity comes first. This is one continuous story, not a series of unrelated 
 - The player is always ${PLAYER}.
 
 Fields:
-- "scene": at most 12 words, in second person, present tense, describing a single place or moment that would make a good picture. Just the moment: do not end with a question such as "What next?", "Where to?" or "What now?", because the options below already ask it.
+- "scene": at most 12 words and 85 characters (it must fit four short lines on a phone), in second person, present tense, describing a single place or moment that would make a good picture. Just the moment: do not end with a question such as "What next?", "Where to?" or "What now?", because the options below already ask it.
 - "options": exactly three distinct actions the player could take next. Each has:
   - "label": 2 or 3 short words, starting with a verb, no trailing punctuation. The three lead in genuinely different directions.
   - "shown": 6 to 14 words naming the specific thing in the picture this option acts on, where it is in the picture (far left, left, centre, right, far right, or up high) and the state it is in BEFORE the option is taken. Three different things in three different parts of the picture.
@@ -501,7 +501,7 @@ async function buildRide(c, a, b) {
   const input = `The player has just boarded the ${transport} in ${fromName} (${fromAbout}). It is taking them to ${toName}: ${toAbout}.
 This scene is the ride itself, inside the ${transport}: its seats, passengers, crew, windows and luggage, with ${fromName} falling away outside. Something small, curious and particular to this ride happens on board. Use the wide view.
 The player reaches this ride from many different paths, so do not mention anyone travelling with them, or anything they carry beyond their own description.
-The three options are three different things to do on board, each about something visible in the picture. For each option also write "outcome": one or two sentences, at most 30 words, in second person, present tense, saying what happens when the player does it, and ending as the ${transport} arrives in ${toName} and they step off. Make each outcome a small surprise or payoff, not just a summary of the option.`;
+The three options are three different things to do on board, each about something visible in the picture. For each option also write "outcome": one or two short sentences, at most 15 words and 90 characters (it must fit four short lines on a phone), in second person, present tense, saying what happens when the player does it, and ending as the ${transport} arrives in ${toName} and they step off. Make each outcome a small surprise or payoff, not just a summary of the option.`;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const interaction = await ai.interactions.create({
@@ -594,8 +594,8 @@ async function addStops(c, a, b) {
 They were offered three things to do on board, and each has an outcome:
 ${ride.options.map((o, i) => `${i + 1}. "${o}": ${ride.beats[i]}`).join("\n")}
 Write two things, in second person, present tense, playful and suitable for all ages:
-- "beats": the three outcomes again, in the same order, each one or two sentences and at most 30 words, keeping what happens, but ending as the ${transport} pulls into ${toName} and its doors open. The player has not stepped off yet.
-- "ride_on": one or two sentences, at most 35 words, for when the player stays aboard instead: the ${transport} carries on past ${toName}, something small happens, and at the end of the line they change onto the ${onTransport}, which brings them to ${onName} (${onAbout}). End just as it arrives. Do not mention anything the player picked up on board.`;
+- "beats": the three outcomes again, in the same order, each one or two short sentences and at most 15 words and 90 characters, keeping what happens, but ending as the ${transport} pulls into ${toName} and its doors open. The player has not stepped off yet.
+- "ride_on": one or two short sentences, at most 16 words and 90 characters, for when the player stays aboard instead: the ${transport} carries on past ${toName}, something small happens, and at the end of the line they change onto the ${onTransport}, which brings them to ${onName} (${onAbout}). End just as it arrives. Do not mention anything the player picked up on board.`;
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const interaction = await ai.interactions.create({
@@ -708,10 +708,10 @@ The level's text now:
 ${ride ? `- what happens after each option, as the vehicle pulls in: ${level.beats.map((b, i) => `${i + 1}. ${b}`).join(" ")}
 - if they stay on past the stop: ${level.after?.[1]?.beat || ""}\n` : ""}
 Write three new versions of this text. Each describes exactly the same moment and the same picture, in different words: notice different things that are really in the picture, or sounds, smells and feelings that fit it. Keep the playful tone and second person, present tense.
-- "scene": at most 14 words. Do not end with a question.
+- "scene": at most 12 words and 85 characters (it must fit four short lines on a phone). Do not end with a question.
 - "options": the same three actions, in the same order, each acting on the same thing as before and meaning the same thing, reworded: 2 or 3 short words, starting with a verb, no trailing punctuation.${ride ? `
-- "beats": the same three outcomes, in the same order, reworded, each at most 30 words, keeping what happens and ending as the vehicle pulls in and its doors open.
-- "ride_on": the stay-on line reworded, at most 35 words, keeping where they change and where they arrive.` : ""}
+- "beats": the same three outcomes, in the same order, reworded, each at most 15 words and 90 characters, keeping what happens and ending as the vehicle pulls in and its doors open.
+- "ride_on": the stay-on line reworded, at most 16 words and 90 characters, keeping where they change and where they arrive.` : ""}
 Each version must be a clear, natural sentence a child could read aloud and understand. Never draw attention to anyone's body or disability; if the player's own prosthetic leg comes up at all, call it a prosthetic leg.
 Never add a person, animal or object that is not in the picture, never give anyone a name, and never move or change anything: later scenes depend on the picture exactly as it is.
 ${SLOT_NOTE}`;

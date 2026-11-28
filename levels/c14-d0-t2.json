@@ -7,9 +7,9 @@
   "Taste glowing foam"
  ],
  "beats": [
-  "You wipe the glass just as a silver weather-kite guides the gondola into the dock. The doors hiss open to Rainmaker Rooftops.",
-  "You crank the stubborn gear until it clicks, easing the gondola against rain barrels. The doors rattle open onto the misty rooftop.",
-  "The foam fizzes like mint soda on your tongue! The floor bumps gently against cloud tanks, and the cabin doors slide wide open."
+  "You wipe the glass as a silver weather-kite guides you in at Rainmaker Rooftops.",
+  "You crank the stubborn gear until it clicks. The doors rattle open by rain barrels.",
+  "The foam fizzes like mint soda! The cabin bumps the cloud tanks and opens."
  ],
  "next": [
   "c14-d2",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as the gondola glides past, dodging a stray raindrop. At the terminus, you hop aboard the bridge crawler, arriving just as Gear Bridge turns into view.",
+   "beat": "You stay put, dodging a raindrop, then hop on the bridge crawler to Gear Bridge.",
    "then": "Step off at Gear Bridge",
    "next": "c14-d1"
   }
@@ -44,11 +44,11 @@
     "Sample the bubbles"
    ],
    "beats": [
-    "A quick swipe clears the pane just as a silver weather-kite leads the car safely into port. The doors hiss wide.",
-    "You heave the brass winch until the gears click, settling the car against rooftop rain barrels. The doors rattle open.",
-    "The bright lather sparkles like sweet peppermint soda! With a soft bump against mist tanks, the cabin doors slide apart."
+    "A quick swipe clears the pane as a silver weather-kite leads the car into port.",
+    "You heave the brass winch until it clicks. The car settles by rain barrels.",
+    "The lather sparkles like peppermint soda! The doors slide apart by the mist tanks."
    ],
-   "ride_on": "You sit tight as the platform slips away, ducking a cold raindrop. At the final station you board the bridge crawler, rolling right up to Gear Bridge."
+   "ride_on": "You sit tight, ducking a raindrop, then take the bridge crawler to Gear Bridge."
   },
   {
    "scene": "Warm lights hum overhead as frothy suds splash against the chilly window.",
@@ -58,11 +58,11 @@
     "Taste the suds"
    ],
    "beats": [
-    "Your sleeve rubs a circle clear as a shimmering weather-kite steers you toward the landing. The passenger doors hiss open.",
-    "You haul on the heavy spool until it catches, bringing the gondola gently beside rainwater barrels. The doors rattle open.",
-    "A tiny dab tastes just like fizzy mint candy! The floor thuds lightly beside tall cloud reservoirs, and the doors slide open."
+    "Your sleeve rubs a clear circle as a shimmering weather-kite steers you in. The doors hiss open.",
+    "You haul the heavy spool until it catches. The gondola stops beside rainwater barrels.",
+    "A dab tastes like fizzy mint candy! The floor thuds beside the cloud reservoirs."
    ],
-   "ride_on": "You keep your seat as the stop glides by, missing a splash of rain. At the terminus you switch to the bridge crawler, arriving just as Gear Bridge appears."
+   "ride_on": "You keep your seat, missing a splash of rain, then switch to the bridge crawler for Gear Bridge."
   },
   {
    "scene": "Neon suds shine on the floorboards inside the gently swaying cabin.",
@@ -72,11 +72,11 @@
     "Try the foam"
    ],
    "beats": [
-    "You sweep away the mist as a sleek weather-kite guides the craft into the station dock. The doors hiss open.",
-    "You turn the squeaking handle until it locks, parking the cabin right next to wooden rain barrels. The doors rattle open.",
-    "The glowing lather tickles your tongue like cool peppermint! The car nudges against big cloud tanks, and the doors slide open."
+    "You sweep away the mist as a sleek weather-kite guides you into the dock.",
+    "You turn the squeaking handle until it locks, parking the cabin by wooden rain barrels.",
+    "The glowing lather tickles like peppermint! The car nudges the cloud tanks."
    ],
-   "ride_on": "You remain aboard while the stop drifts past, avoiding a stray raindrop. Switching to the bridge crawler at the line's end, you pull in beside Gear Bridge."
+   "ride_on": "You stay aboard, avoid a raindrop, and change to the bridge crawler for Gear Bridge."
   }
  ]
 }

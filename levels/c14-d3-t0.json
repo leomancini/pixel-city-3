@@ -7,9 +7,9 @@
   "Peer through window"
  ],
  "beats": [
-  "The warm star token chimes happily in your palm, unlocking the upper hatch just as the funicular docks and its doors glide open.",
-  "You tuck away the comet charts found inside the satchel right as the carriage reaches Comet Watch Rooftop and slides open.",
-  "Your telescope catches the comet's greenish glow through the glass, just before the funicular halts smoothly and the doors part wide."
+  "The warm star token chimes and unlocks the upper hatch just as the funicular docks.",
+  "The satchel's comet charts go in your pocket as the doors open at Comet Watch Rooftop.",
+  "Your telescope catches the comet's greenish glow just before the funicular halts and the doors part."
  ],
  "next": [
   "c14-d0",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "Rattling past the rooftop, a stray spark tickles your sleeve before the terminal switch. You hop into a sidecar motorbike that putters straight to the glowing valves of Midnight Radio Repair.",
+   "beat": "You rattle on as a spark tickles you, then hop in a sidecar motorbike to Midnight Radio Repair.",
    "then": "Step off at Midnight Radio Repair",
    "next": "c14-d5"
   }
@@ -44,11 +44,11 @@
     "Watch night sky"
    ],
    "beats": [
-    "The twinkling token hums pleasantly against your fingers, ready to unlock the upper platform as the funicular eases into its stall and the carriage doors slide apart.",
-    "Inside the unbuckled satchel you discover folded comet maps to pocket quickly, right as the ride reaches Comet Watch Rooftop and the wooden doors pull open.",
-    "Raising the brass scope to the glass, you spot a faint emerald streak across the skyline right as the tram docks and the exit doors roll open."
+    "The twinkling token hums, ready to unlock the upper platform as the doors part.",
+    "In the satchel you find folded comet maps, right as you reach Comet Watch Rooftop.",
+    "Through the brass scope you spot a faint emerald streak in the sky as the tram docks."
    ],
-   "ride_on": "Rumbling beyond the platform, a stray ember brushes your corduroy jacket before the switch tracks. You transfer into a sputtering sidecar motorbike bound for Midnight Radio Repair."
+   "ride_on": "You rumble on past an ember, then take a sidecar motorbike to Midnight Radio Repair."
   },
   {
    "scene": "Gears whir softly as you ride uphill, humming {tune} under glowing carriage lamps.",
@@ -58,11 +58,11 @@
     "Look outside window"
    ],
    "beats": [
-    "The bright little star tinkles warmly in your hand, releasing the hatch above just as the funicular brakes at the summit and the entryway opens.",
-    "You slide out crisp paper star maps from beneath the empty seat, just as the tram clatters into Comet Watch Rooftop and its heavy doors slide wide.",
-    "Your telescope brings the greenish tail of the comet into view through the archway, just as the carriage halts and the doors slide back smoothly."
+    "The bright little star tinkles in your hand and frees the hatch above as the funicular brakes.",
+    "You slide crisp star maps from under the empty seat as the tram clatters into Comet Watch Rooftop.",
+    "Your telescope finds the comet's greenish tail through the archway just as the carriage halts."
    ],
-   "ride_on": "Sailing past the dark roof stop, a bright spark grazes your sleeve near the rail switch. You leap onto a waiting sidecar motorbike that putters to Midnight Radio Repair."
+   "ride_on": "A spark grazes you past the stop. You leap on a sidecar motorbike to Midnight Radio Repair."
   },
   {
    "scene": "Warm lamplight fills the climbing carriage while a tin robot hands out starry shapes.",
@@ -72,11 +72,11 @@
     "Gaze through glass"
    ],
    "beats": [
-    "The chiming star shines in your grasp, ready for the overhead gate just as the funicular settles at the landing and the double doors open.",
-    "You unfasten the abandoned satchel to retrieve detailed comet charts, tucking them away safely as the tram stops at Comet Watch Rooftop and slides open.",
-    "Peering past the arched frame, your telescope catches a pale green comet trail before the car glides to a stop and the wide doors open."
+    "The chiming star shines in your grasp, ready for the overhead gate, as the double doors open.",
+    "You tuck away comet charts from the abandoned satchel at Comet Watch Rooftop.",
+    "Your telescope catches a pale green comet trail before the car glides to a stop and opens."
    ],
-   "ride_on": "Coasting beyond the landing, a flick of static hits your coat at the railway switch. You board a noisy sidecar motorbike that putters straight toward Midnight Radio Repair."
+   "ride_on": "You coast on as static flicks your coat, then board a sidecar motorbike to Midnight Radio Repair."
   }
  ]
 }

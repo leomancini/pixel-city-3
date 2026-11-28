@@ -7,9 +7,9 @@
   "Turn brass valve"
  ],
  "beats": [
-  "You unfold the glowing note, chuckling at its neon warning about runaway umbrellas. With a metallic screech, the mail train glides into Lost Property Depot and the doors slide open.",
-  "You flick errant letters into the pigeon's copper hopper, earning a shiny brass receipt token. Brakes hiss, and the doors part before the depot's towering shelves.",
-  "A quick twist releases a puff of violet steam, sending the train coasting smoothly to the bumpers. The depot doors open wide to reveal mountains of forgotten hats."
+  "The glowing note warns of runaway umbrellas! The mail train screeches into Lost Property Depot.",
+  "You flick stray letters into the pigeon's hopper and earn a brass token at the depot.",
+  "A quick twist puffs violet steam. The depot doors open on mountains of forgotten hats."
  ],
  "next": [
   "c14-d3",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay aboard as the depot fades behind you. The train rattles to the line's end, where you board the night funicular, climbing steadily toward the cocoa-scented glow of Comet Watch Rooftop.",
+   "beat": "You stay on as the depot fades, then board the night funicular to Comet Watch Rooftop.",
    "then": "Step off at Comet Watch Rooftop",
    "next": "c14-d0"
   }
@@ -44,11 +44,11 @@
     "Wrench hot valve"
    ],
    "beats": [
-    "You read the glowing letter's goofy warning about escaped umbrellas. With a loud clatter, the train halts at Lost Property Depot and its doors slide wide.",
-    "You drop loose envelopes into the clockwork bird's sorter, gaining a round brass token. The brakes squeal, and doors slide open right at the depot.",
-    "Twisting the valve lets out fragrant purple steam that eases the engine. The car glides to a stop, opening doors to great heaps of lost luggage."
+    "You read a goofy warning about escaped umbrellas as the train clatters into Lost Property Depot.",
+    "You drop envelopes in the clockwork bird's sorter and gain a brass token at the depot.",
+    "Twisting the valve lets out purple steam. Doors open on heaps of lost luggage."
    ],
-   "ride_on": "You remain inside while the depot vanishes behind. Rolling to the final switch, you catch the night funicular upward to the warm, cocoa-scented air of Comet Watch Rooftop."
+   "ride_on": "You stay inside past the depot, then catch the night funicular to Comet Watch Rooftop."
   },
   {
    "scene": "You hum {tune} while riding through the twilight inside the rattling post car.",
@@ -58,11 +58,11 @@
     "Crank steam pipe"
    ],
    "beats": [
-    "A quick peek reveals a funny warning about mischievous umbrellas. Wheels screech over cold rails as the train docks and the depot doors roll back.",
-    "You toss scattered postcards toward the mechanical pigeon, receiving a shiny brass token. Pneumatic brakes wheeze, and the passenger doors part before the depot.",
-    "You turn the hot wheel, venting violet mist that calms the rumbling train. The cars slide to a halt, opening wide to the depot's towering stacks."
+    "A peek shows a funny warning about mischievous umbrellas as the train docks.",
+    "You toss postcards to the mechanical pigeon and get a brass token as brakes wheeze.",
+    "You turn the hot wheel, venting violet mist. Doors open to the depot's tall stacks."
    ],
-   "ride_on": "You stay aboard as the station drifts away. At the line's end, you transfer to the night funicular, rising up toward the sweet cocoa glow of Comet Watch Rooftop."
+   "ride_on": "You stay aboard, then transfer to the night funicular rising to Comet Watch Rooftop."
   },
   {
    "scene": "Overhead pipes hum warmly as letters drift from the glass delivery chute.",
@@ -72,11 +72,11 @@
     "Twist glowing pipe"
    ],
    "beats": [
-    "You unfold the violet paper to read silly notes on runaway umbrellas. The engine slows with a clunk, and the depot doors part smoothly.",
-    "Sliding stray envelopes into the metal bird's cart earns you a polished brass token. The car jerks to a stop and depot doors open ahead.",
-    "A stout turn vents sweet purple vapor, slowing the train down gently. It pulls into the depot station, where the doors roll open right away."
+    "You read silly notes on runaway umbrellas in violet paper as the depot doors part.",
+    "Sliding envelopes into the metal bird's cart earns a polished brass token at the depot.",
+    "A stout turn vents sweet purple vapor, slowing the train gently into the depot station."
    ],
-   "ride_on": "You ride past the stop into the dark. Reaching the terminus, you switch to the cozy night funicular, soaring straight to the cocoa warmth of Comet Watch Rooftop."
+   "ride_on": "You ride past into the dark, then switch to the night funicular for Comet Watch Rooftop."
   }
  ]
 }

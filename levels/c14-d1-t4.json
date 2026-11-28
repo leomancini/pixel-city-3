@@ -7,9 +7,9 @@
   "Pet sleeping pug"
  ],
  "beats": [
-  "Static pops into jaunty synth jazz as the truck rolls to a stop. The door swings wide to a dazzling, buzzing pink glow.",
-  "Inside rests a glowing miniature glass pretzel. You slip it into your jacket just as the truck stops and the door opens into the humming neon workshop.",
-  "The pug snorts softly and rests its chin on your knee. The truck purrs to a halt, and the door pops open to a kaleidoscope of flickering signs."
+  "Static pops into jaunty synth jazz as the truck stops. The door opens to a pink glow.",
+  "Inside is a glowing glass pretzel. You pocket it as the truck stops at the humming neon workshop.",
+  "The pug rests its chin on your knee. The truck halts and the door pops open to flickering signs."
  ],
  "next": [
   "c14-d4",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "The driver waves as you rumble past the glowing hospital, sharing peppermints until the route ends. You transfer to a window-cleaner gondola that hoists you straight up into Rainmaker Rooftops.",
+   "beat": "You rumble past the hospital, then a gondola hoists you up into Rainmaker Rooftops.",
    "then": "Step off at Rainmaker Rooftops",
    "next": "c14-d2"
   }
@@ -44,11 +44,11 @@
     "Stroke little dog"
    ],
    "beats": [
-    "Cheerful synth tunes burst through the fuzz just as brakes squeal. The truck halts, and the door opens to a warm, humming pink glow.",
-    "A delicate glass pretzel gleams inside. You pocket the trinket as the truck pulls up and its door creaks wide before a glowing shop.",
-    "The sleepy little hound gives a cozy grunt against your leg. The engine idles down, and the door springs open to dazzling neon signs."
+    "Cheerful synth tunes burst through the fuzz. The door opens to a warm pink glow.",
+    "A delicate glass pretzel gleams inside. You pocket it as the truck pulls up by a glowing shop.",
+    "The sleepy hound grunts cozily against your leg. The door springs open to dazzling neon signs."
    ],
-   "ride_on": "The driver hands you mints as you cruise past the hospital glow. At the final depot, an outdoor window-cleaner gondola lifts you up to Rainmaker Rooftops."
+   "ride_on": "The driver shares mints as you pass the hospital. Then a gondola lifts you up to Rainmaker Rooftops."
   },
   {
    "scene": "You jolt along over the bridge while humming {tune} above the noisy engine.",
@@ -58,11 +58,11 @@
     "Pat the pug"
    ],
    "beats": [
-    "Crisp synth brass blares over the speakers as the truck eases to a stop. Its door unlocks onto a brilliant pink radiance.",
-    "Peeling the tape reveals a tiny pretzel spun from glowing glass. Tucking it away, you hear the engine die as bright neon welcomes you outside.",
-    "A wrinkly face nuzzles your knee with a contented sigh. The vehicle halts, its door clicking open toward a flurry of colorful lights."
+    "Crisp synth brass blares as the truck stops. Its door unlocks onto pink light.",
+    "Under the tape is a tiny pretzel of glowing glass. You tuck it away as bright neon welcomes you.",
+    "A wrinkly face nuzzles your knee with a sigh. The door clicks open toward colorful lights."
    ],
-   "ride_on": "Snacking on peppermints, you ride past the hospital into the night. A cable gondola used by window cleaners hoists you right up into Rainmaker Rooftops."
+   "ride_on": "Munching peppermints, you ride past the hospital. A cable gondola hoists you to Rainmaker Rooftops."
   },
   {
    "scene": "Old paper scraps rustle across the floorboards of the roaring, sunset-lit truck cabin.",
@@ -72,11 +72,11 @@
     "Soothe the dog"
    ],
    "beats": [
-    "Bouncy synth beats fill the air while the heavy truck glides to a stop. The door flings wide into a sea of electric magenta.",
-    "You discover a shining glass pretzel tucked inside. It slips into your corduroy coat right as the brakes hiss and the glowing workshop appears.",
-    "The chubby dog twitches its paws peacefully against you. Wheels stop turning, and the door swings ajar to reveal a buzzing rainbow of signs."
+    "Bouncy synth beats fill the air. The door flings wide on electric magenta.",
+    "You find a shining glass pretzel inside. It slips into your coat as the glowing workshop appears.",
+    "The chubby dog twitches its paws against you. The door swings open on a buzzing rainbow of signs."
    ],
-   "ride_on": "You share driver's peppermints past the glowing hospital wards. When the cab stops, you hop inside a window-cleaner gondola that rises straight to Rainmaker Rooftops."
+   "ride_on": "You share peppermints past the hospital, then a gondola rises to Rainmaker Rooftops."
   }
  ]
 }

@@ -7,9 +7,9 @@
   "Turn brass valve"
  ],
  "beats": [
-  "You snatch the fluttering letter, but it nips your thumb and flutters toward the sliding doors as the train halts at Lost Property Depot.",
-  "The badger nods wisely and slips a velvet key into your palm just as the brakes hiss and the Depot doors slide wide.",
-  "Warm lavender steam billows from the pipe, soothing the rattling carriage as it glides to a stop and the doors part at the Depot."
+  "You snatch the fluttering letter, but it nips your thumb at Lost Property Depot.",
+  "The badger nods wisely and slips a velvet key into your palm as the Depot doors slide wide.",
+  "Warm lavender steam soothes the rattling carriage as it glides to a stop at the Depot."
  ],
  "next": [
   "c14-d3",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as the Depot slips away, watching telegraph poles whizz past until the line ends. Hitching a ride on a friendly tow truck, you pull up outside the buzzing, colourful Neon Sign Hospital.",
+   "beat": "You stay put, then hitch a ride on a friendly tow truck to Neon Sign Hospital.",
    "then": "Step off at Neon Sign Hospital",
    "next": "c14-d4"
   }
@@ -44,11 +44,11 @@
     "Twist overhead valve"
    ],
    "beats": [
-    "You grab the winged box, but it pecks your finger and swoops toward the opening doors as the train halts at Lost Property Depot.",
-    "The badger gives a polite nod and hands you a tiny velvet key just as the brakes hiss open at Lost Property Depot.",
-    "Lavender steam puffs into the air, steadying the bumpy ride until the mail train rolls safely into Lost Property Depot and its doors open."
+    "You grab the winged box, but it pecks your finger and swoops for the doors at Lost Property Depot.",
+    "The badger nods politely and hands you a tiny velvet key at Lost Property Depot.",
+    "Lavender steam steadies the bumpy ride until the mail train rolls safely into Lost Property Depot."
    ],
-   "ride_on": "You ride past the platform and watch the city flicker by. At the final stop, a friendly tow truck driver gives you a lift straight to Neon Sign Hospital."
+   "ride_on": "You ride to the last stop, where a tow truck gives you a lift to Neon Sign Hospital."
   },
   {
    "scene": "Sunset glows outside the rattling train window while you hum {tune}.",
@@ -58,11 +58,11 @@
     "Adjust brass pipe"
    ],
    "beats": [
-    "You catch the fluttering parcel, but it playfully bites your mitten and zips outside as the carriages stop at Lost Property Depot.",
-    "The badger whispers postal secrets and presses a velvet key into your coat pocket right as the doors part at Lost Property Depot.",
-    "A fragrant cloud of lavender mist gushes forth, calming the squeaky wheels as the train pulls into Lost Property Depot and the doors part."
+    "You catch the fluttering parcel, but it bites your mitten and zips out at Lost Property Depot.",
+    "The badger whispers and tucks a velvet key in your pocket at Lost Property Depot.",
+    "A cloud of lavender mist calms the squeaky wheels as the train pulls into Lost Property Depot."
    ],
-   "ride_on": "Remaining aboard, you leave the depot behind and ride to the end of the line. A cheerful tow truck scoops you up and drops you off at Neon Sign Hospital."
+   "ride_on": "You stay aboard to the end. A cheerful tow truck drops you at Neon Sign Hospital."
   },
   {
    "scene": "Paper parcels and copper pipes shudder inside the busy evening mail carriage.",
@@ -72,11 +72,11 @@
     "Crank steam valve"
    ],
    "beats": [
-    "Your hands cup the little winged package, but it pinches your palm and darts out as the train stops at Lost Property Depot.",
-    "The smart badger bows, slipping a soft velvet key into your hand just before the brakes squeal and the Depot doors slide wide.",
-    "Sweet lavender vapour fills the compartment, softening the ride until the train brakes smoothly and the doors open at Lost Property Depot."
+    "You cup the little winged package, but it pinches your palm and darts out at Lost Property Depot.",
+    "The smart badger bows and slips a soft velvet key into your hand as the Depot doors slide wide.",
+    "Sweet lavender vapour softens the ride until the doors open at Lost Property Depot."
    ],
-   "ride_on": "Skipping the depot, you let the rails carry you to the terminal. From there, you hitch a ride on an amiable tow truck right to Neon Sign Hospital."
+   "ride_on": "Skipping the depot, you ride on and hitch a tow truck to Neon Sign Hospital."
   }
  ]
 }

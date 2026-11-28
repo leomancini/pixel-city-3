@@ -7,9 +7,9 @@
   "Wiggle copper lever"
  ],
  "beats": [
-  "You untangle her golden yarn, and she gifts you a warm knitted patch. The crawler docks with a hiss, opening its doors by a whistling soup stall.",
-  "Through the glass, giant brass teeth mesh in slow, ticking rhythm. The cabin glides to a halt, and the doors slide open onto the busy tool walkway.",
-  "A soft chime rings out, dropping a tiny commemorative gear into your palm. The crawler jolts to a gentle stop as the doors open onto Gear Bridge."
+  "You untangle her golden yarn and get a knitted patch. Doors open by a soup stall.",
+  "Giant brass teeth mesh in a slow tick. The doors open onto the busy tool walkway.",
+  "A soft chime drops a tiny commemorative gear in your palm as the doors open onto Gear Bridge."
  ],
  "next": [
   "c14-d1",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay aboard as the crawler rattles past the bridge, gently startling the sleepy driver. Transferring to a roaring sidecar motorbike, you speed toward the glowing valves of Midnight Radio Repair.",
+   "beat": "You stay on and startle the driver. A roaring sidecar motorbike speeds to Midnight Radio Repair.",
    "then": "Step off at Midnight Radio Repair",
    "next": "c14-d5"
   }
@@ -44,11 +44,11 @@
     "Nudge copper lever"
    ],
    "beats": [
-    "You loosen a snag in her wool, earning a cozy knitted patch. With a slow hiss, the crawler docks beside a steamy soup stall, doors sliding wide.",
-    "Behind the glass, giant cog teeth grind peacefully in the sunset. The cabin eases to a standstill, sliding its doors open to a bustling walkway of tools.",
-    "A cheerful bell rings from the console, rolling a little commemorative gear into your fingers. The crawler gently brakes, opening onto Gear Bridge."
+    "You loosen a snag in her wool and earn a cozy patch as you dock by a soup stall.",
+    "Giant cog teeth grind peacefully in the sunset. Doors open to a walkway of tools.",
+    "A cheerful bell rolls a little commemorative gear to you. Doors open onto Gear Bridge."
    ],
-   "ride_on": "You ride beyond the stop, surprising the sleepy driver at the controls. Switching over to a roaring sidecar motorbike, you zoom off toward the bright valves of Midnight Radio Repair."
+   "ride_on": "You ride on, surprising the sleepy driver, then take a sidecar motorbike to Midnight Radio Repair."
   },
   {
    "scene": "Warm lamplight glows as the timber tram rattles high above the city.",
@@ -58,11 +58,11 @@
     "Tap loose lever"
    ],
    "beats": [
-    "You help gather her stray yarn, and she happily presents you with a stitched wool square. The crawler pulls in and doors part before a whistling soup stall.",
-    "You press close to see enormous brass wheels turn slowly together. The tram glides to a stop, opening right onto the lively tool walkway.",
-    "The small control clicks, popping a shiny souvenir gear right into your hand. With a soft thump, the car stops and doors open over Gear Bridge."
+    "You gather her stray yarn and get a stitched wool square. Doors part at a soup stall.",
+    "You press close to watch enormous brass wheels turn. The tram opens onto the lively tool walkway.",
+    "The control pops a shiny souvenir gear into your hand. Doors open over Gear Bridge."
    ],
-   "ride_on": "Remaining aboard, you roll past the bridge and wake the quiet driver. You hop into a sputtering sidecar motorbike, darting toward the glowing neon glow of Midnight Radio Repair."
+   "ride_on": "You roll past the bridge, wake the driver, then hop in a sidecar motorbike to Midnight Radio Repair."
   },
   {
    "scene": "Rhythmic clicks fill the air as the car ascends toward the crossing.",
@@ -72,11 +72,11 @@
     "Shift small lever"
    ],
    "beats": [
-    "You sort out the striped wool stitches, and the passenger gives you a bright knitted keepsake. The car halts smoothly as doors open near a whistling soup stall.",
-    "Massive interlocking teeth spin steadily beyond the glass frame. The cabin sighs to a halt, parting its doors to reveal the crowded tool walkway.",
-    "The control rattles softly and dispenses a tiny metal gear token for you. Shuddering gently to a stop, the crawler opens its doors onto Gear Bridge."
+    "You sort the striped wool and get a bright knitted keepsake. Doors open near a whistling soup stall.",
+    "Massive teeth spin beyond the glass. The cabin sighs open at the tool walkway.",
+    "The control rattles out a tiny gear token. The crawler opens onto Gear Bridge."
    ],
-   "ride_on": "Riding past the station, you startle the drowsy driver at his desk. You transfer quickly onto a loud sidecar motorbike, racing to the warm lights of Midnight Radio Repair."
+   "ride_on": "Riding on startles the drowsy driver. A sidecar motorbike races to Midnight Radio Repair."
   }
  ]
 }

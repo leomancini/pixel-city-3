@@ -7,9 +7,9 @@
   "Consult grease monkey"
  ],
  "beats": [
-  "You crisp up her creased blueprint, uncovering a secret shortcut to the bridge's noodle stalls just as the crawler docks and clanks its doors open.",
-  "You give the tiny key a twist. The brass bird trills a jaunty tune, signaling the conductor to slide the exit doors wide open.",
-  "He shares clever tricks for dodging turning gears, handing you a wrench ticket as the brakes hiss and the platform doors rumble open."
+  "Crisping her blueprint reveals a shortcut to the noodle stalls as the crawler docks.",
+  "You twist the tiny key. The brass bird trills and the conductor slides the doors open.",
+  "He shares tricks for dodging gears and hands you a wrench ticket as the doors open."
  ],
  "next": [
   "c14-d1",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as Gear Bridge fades behind. After a brisk transfer at the terminal, the night funicular hoists you up toward Comet Watch Rooftop, brimming with cocoa robots and deckchairs.",
+   "beat": "Gear Bridge fades as you stay put. Soon the night funicular hoists you to Comet Watch Rooftop.",
    "then": "Step off at Comet Watch Rooftop",
    "next": "c14-d0"
   }
@@ -44,11 +44,11 @@
     "Chat with mechanic"
    ],
    "beats": [
-    "You smooth the crinkled paper, revealing a hidden pathway to tasty bridge noodle shops just as the car docks and the doors slide open.",
-    "A quick turn of the key makes the metal bird chirp a cheerful melody, prompting the conductor to pull the doors open wide.",
-    "The mechanic explains how to safely bypass huge spinning cogs and gives you a wrench ticket while the brakes hiss and doors rumble open."
+    "You smooth the crinkled paper, revealing a hidden path to the noodle shops as the doors slide open.",
+    "A turn of the key makes the metal bird chirp, and the conductor opens the doors.",
+    "The mechanic explains how to pass the huge cogs and gives you a wrench ticket as the brakes hiss."
    ],
-   "ride_on": "You remain aboard as Gear Bridge disappears. Following a quick change at the terminal, the night funicular carries you up to Comet Watch Rooftop, packed with cocoa robots and deckchairs."
+   "ride_on": "You stay aboard past Gear Bridge, then the night funicular climbs to Comet Watch Rooftop."
   },
   {
    "scene": "Overhead lamps flicker while you sway to the rhythmic hum of {tune}.",
@@ -58,11 +58,11 @@
     "Ask tea drinker"
    ],
    "beats": [
-    "Together you fold the unruly sheet, spotting a quiet shortcut toward fragrant noodle stalls right when the vehicle halts and doors clatter open.",
-    "You wind the toy bird until it whistles a merry jingle, and the conductor responds by parting the entrance doors right away.",
-    "He gives you handy advice on slipping past moving machine parts, passing you a brass wrench ticket as the cabin thumps and doors glide open."
+    "You fold the unruly sheet and spot a shortcut to the noodle stalls as the doors open.",
+    "You wind the toy bird until it whistles, and the conductor parts the doors.",
+    "His advice on moving parts comes with a brass wrench ticket as the doors glide open."
    ],
-   "ride_on": "You ride along into the dark as Gear Bridge recedes. One smooth transfer at the main terminal leads to the night funicular, rising up toward Comet Watch Rooftop's cozy cocoa robots."
+   "ride_on": "You ride on as Gear Bridge recedes, then the night funicular rises to Comet Watch Rooftop."
   },
   {
    "scene": "The carriage rattles steadily across the skyline above glowing streets.",
@@ -72,11 +72,11 @@
     "Question friendly engineer"
    ],
    "beats": [
-    "You press the map flat, pinpointing a clever back route to the bridge's noodle stands as the car stops and its doors swing open.",
-    "Twisting the tiny key sets the brass bird singing a lively song, cueing the conductor to shove the side doors open.",
-    "He shares useful tips for dodging giant clockwork teeth, handing over a stamped wrench ticket just as the brakes squeal and doors roll open."
+    "You press the map flat and pinpoint a back route to the noodle stands as the car stops.",
+    "The key sets the brass bird singing, cueing the conductor to shove the doors open.",
+    "His tips for dodging clockwork teeth come with a stamped wrench ticket as you stop."
    ],
-   "ride_on": "You sit tight while Gear Bridge shrinks away. After switching lines at the bustling terminal, the night funicular lifts you toward Comet Watch Rooftop, full of friendly cocoa robots and deckchairs."
+   "ride_on": "You sit tight as Gear Bridge shrinks, then take the night funicular to Comet Watch Rooftop."
   }
  ]
 }

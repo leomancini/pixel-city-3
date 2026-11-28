@@ -7,9 +7,9 @@
   "Feed mechanical dove"
  ],
  "beats": [
-  "The tag flickers into secret vault coordinates just as the mail car glides smoothly into the Lost Property Depot and the doors slide wide.",
-  "The automaton tips its cap, sliding an unclaimed silver parcel key into your palm right as the brakes hiss and depot doors open.",
-  "The mechanical dove chirps, dropping a vintage baggage ticket into your lap just as the train enters the cavernous depot and doors part open."
+  "The tag flickers into secret vault coordinates at the Lost Property Depot.",
+  "The automaton tips its cap and slides a silver parcel key into your palm as the depot doors open.",
+  "The mechanical dove drops a vintage baggage ticket in your lap as the train enters the depot."
  ],
  "next": [
   "c14-d3",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as the depot zooms past, rumbling to the line's end. Swapping onto a squeaky window-cleaner gondola, you drift upward toward the churning cloud tanks of Rainmaker Rooftops.",
+   "beat": "You stay put past the depot, then a squeaky gondola drifts up to Rainmaker Rooftops.",
    "then": "Step off at Rainmaker Rooftops",
    "next": "c14-d2"
   }
@@ -44,11 +44,11 @@
     "Bribe clockwork bird"
    ],
    "beats": [
-    "The neon label blinks to reveal vault numbers just as the train smoothly stops at the Lost Property Depot and the doors glide open.",
-    "The busy machine clinks a bow and slips you a shiny silver parcel key right as the car brakes and the depot doors slide open.",
-    "With a cheerful click, the tin bird drops an old baggage claim ticket toward your hand as the car rolls in and the doors part."
+    "The neon label blinks to reveal vault numbers just as the train stops at the Lost Property Depot.",
+    "The busy machine clinks a bow and slips you a silver parcel key as the car brakes at the depot.",
+    "With a click, the tin bird drops an old baggage claim ticket to you as the car rolls in."
    ],
-   "ride_on": "You bypass the bustling platform until the line terminates. Transferring to a squeaking window-washer gondola, you rise up toward the swirling cloud tanks of Rainmaker Rooftops."
+   "ride_on": "You ride to the line's end, then rise in a squeaking gondola to Rainmaker Rooftops."
   },
   {
    "scene": "Whirring gears echo through the cozy postal car rolling away from Gear Bridge.",
@@ -58,11 +58,11 @@
     "Toss bird crumbs"
    ],
    "beats": [
-    "Hidden digits for a secret vault flash across the bright tag as the rattling carriage halts at the Lost Property Depot and doors open.",
-    "Your helping hand earns a small silver package key from the grateful robot just as wheels squeal and the depot doors hiss wide.",
-    "The brass dove flutters its wings, dropping an antique baggage slip into your grasp as the coach enters the depot and doors open wide."
+    "Secret vault digits flash across the tag at the Lost Property Depot.",
+    "The grateful robot gives you a small silver package key just as the depot doors hiss wide.",
+    "The brass dove drops an antique baggage slip to you as the depot doors open."
    ],
-   "ride_on": "Remaining aboard, you let the depot slip away until the tracks end. You hop into a rickety window-cleaner gondola, ascending high toward the misty cloud tanks of Rainmaker Rooftops."
+   "ride_on": "You stay aboard until the tracks end, then hop into a rickety gondola rising to Rainmaker Rooftops."
   },
   {
    "scene": "While you ponder {quest}, parcels shift gently in the evening-lit mail car.",
@@ -72,11 +72,11 @@
     "Offer dove treats"
    ],
    "beats": [
-    "Blue letters shift into vault coordinates on the parcel tag as the train pulls into the Lost Property Depot and doors slide apart.",
-    "The brass helper clicks politely, handing you an unclaimed silver parcel key as the train eases to a halt and doors pull open.",
-    "A metallic chirp sounds from above as the toy dove releases a vintage luggage ticket right when the depot doors swing wide."
+    "Blue letters shift into vault coordinates at the Lost Property Depot.",
+    "The brass helper clicks politely and hands you a silver parcel key as the train eases to a halt.",
+    "With a chirp, the toy dove drops a vintage luggage ticket as the doors swing wide."
    ],
-   "ride_on": "Riding past the depot to the end of the line, you switch over to a creaking window-cleaner gondola, floating upward into the cloudy realm of Rainmaker Rooftops."
+   "ride_on": "You ride past the depot, then switch to a creaking gondola up to Rainmaker Rooftops."
   }
  ]
 }

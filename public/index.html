@@ -15,25 +15,15 @@
 <title>Pixel City 3</title>
 <style>
   :root {
-    --radius: 22px; --gap: 20px; --stack-gap: 30px; --card-pad: 30px; --screen-radius: calc(var(--radius) - 3px); --bezel: 0px;
-    /* Text metrics. The font is pixel-exact at multiples of 10px. */
+    --radius: 22px; --gap: 20px; --stack-gap: 30px; --card-pad: 24px; --screen-radius: calc(var(--radius) - 3px); --bezel: 0px;
+    /* Text metrics: one size on every screen. The font is pixel-exact at
+       multiples of 10px. */
     --text: 20px; --line: 27px; --go-text: 30px;
     --option-pad: 4px; --indent: 24px;
     --cursor-w: 8px; --cursor-h: 14px; --cursor-top: 11px;
     /* Leading above the first line's capitals / below the last option's
        baseline, plus the 8px the card's border and inner line take. */
     --ink-top: 15px; --ink-bottom: 18px;
-  }
-  /* Desktop Retina: 15px is 1.5 CSS px per font pixel, which is exactly
-     3 device pixels at 2x, so it stays crisp there. */
-  @media (hover: hover) and (pointer: fine) and (min-resolution: 2dppx) {
-    :root {
-      --card-pad: 24px;
-      --text: 15px; --line: 21px; --go-text: 20px;
-      --option-pad: 3px; --indent: 18px;
-      --cursor-w: 6px; --cursor-h: 10.5px; --cursor-top: 8.5px;
-      --ink-top: 14px; --ink-bottom: 16px;
-    }
   }
   @font-face {
     font-family: "Analog Mono Plus";
@@ -154,6 +144,12 @@
     /* Optical padding: the glyph ink (not the line box) sits --card-pad from
        the card's outer edge on every side. */
     padding: calc(var(--card-pad) - var(--ink-top)) calc(var(--card-pad) - 8px) calc(var(--card-pad) - var(--ink-bottom));
+    /* The text sits at the top and the options at the bottom, with whatever
+       room is left over between them. */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
   }
   #scene {
     margin: 0;
@@ -173,7 +169,7 @@
   }
   @keyframes dots { 0% { width: 1ch; } 33% { width: 2ch; } 66% { width: 3ch; } }
 
-  #options { list-style: none; margin: 16px 0 0; padding: 0; }
+  #options { list-style: none; margin: 0; padding: 0; }
   #options:empty { display: none; }
   /* Letters, and whole option rows, not yet typed out. */
   #scroll .h { visibility: hidden; }
@@ -379,36 +375,6 @@
   addEventListener("resize", fitFrame);
   document.fonts?.ready.then(fitFrame);
 
-  // Phone text: start at the font's native 20px and, only if the card's text
-  // does not fit, step down to the next size that still lands every font pixel
-  // on whole device pixels (the font is drawn on a 10-per-em grid, so that is
-  // any size where size * devicePixelRatio / 10 is a whole number).
-  const TEXT_VARS = { "--text": 20, "--line": 27, "--option-pad": 4, "--indent": 24, "--cursor-w": 8, "--cursor-h": 14, "--cursor-top": 11, "--ink-top": 15, "--ink-bottom": 18 };
-  const TEXT_MIN = 13;
-  const phone = matchMedia("(max-width: 600px)");
-  const scrollBox = document.getElementById("scroll");
-  function setTextSize(px) {
-    const root = document.documentElement.style;
-    const dpr = devicePixelRatio || 1;
-    for (const [name, at20] of Object.entries(TEXT_VARS)) {
-      if (px === null) root.removeProperty(name);
-      else root.setProperty(name, (name === "--text" ? px : Math.round(at20 * px / 20 * dpr) / dpr) + "px");
-    }
-  }
-  function fitText() {
-    if (!phone.matches) return setTextSize(null);
-    const dpr = devicePixelRatio || 1;
-    let k = Math.max(1, Math.round(20 * dpr / 10));   // device px per font pixel
-    setTextSize(k * 10 / dpr);
-    while (scrollBox.scrollHeight > scrollBox.clientHeight + 1 && (k - 1) * 10 / dpr >= TEXT_MIN) {
-      k -= 1;
-      setTextSize(k * 10 / dpr);
-    }
-  }
-  new MutationObserver(fitText).observe(scrollBox, { childList: true, subtree: true, characterData: true });
-  new ResizeObserver(fitText).observe(scrollBox);
-  document.fonts?.ready.then(fitText);
-
   // Layout diagnostics for phone debugging: posts the page's measurements to
   // the server log, only when the page is served from a local address.
   const localHost = /^(localhost|127\.\d+\.\d+\.\d+|\[::1\]|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[a-z0-9-]+\.local)$/i.test(location.hostname);
@@ -566,6 +532,28 @@
   const fill = (text) => String(text).replace(/\{(\w+)\}/g, (all, name) => slots[name] ?? all);
   const hasSlot = (text) => /\{\w+\}/.test(text);
 
+  // The text is written to take at most four lines, which leaves the card room
+  // for three options. How many letters a line holds depends on the screen.
+  const SCENE_LINES = 4;
+  function columns() {
+    const probe = document.createElement("span");
+    probe.textContent = "M".repeat(20);
+    probe.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;font-size:var(--text)";
+    sceneEl.append(probe);
+    const letter = probe.getBoundingClientRect().width / 20;
+    const width = sceneEl.clientWidth;
+    probe.remove();
+    return letter ? Math.floor((width + 0.5) / letter) : 30;
+  }
+  function linesOf(text, cols) {
+    let lines = 1, used = 0;
+    for (const word of text.split(" ")) {
+      if (used && used + 1 + word.length > cols) { lines += 1; used = word.length; }
+      else used += (used ? 1 : 0) + word.length;
+    }
+    return lines;
+  }
+
   // Each level has its own wording and up to three more, all written to fit
   // the same picture. Pick one, but mention a slot at most every few levels.
   function wording(data) {
@@ -576,7 +564,11 @@
       rideOn: v.ride_on || data.after?.[1]?.beat,
     }));
     const quiet = all.filter((v) => !hasSlot(v.scene));
-    const pool = sinceSlot < 3 && quiet.length ? quiet : all;
+    const wanted = sinceSlot < 3 && quiet.length ? quiet : all;
+    // Only wordings whose text fits the card's four lines, when any does.
+    const cols = columns();
+    const fits = (list) => list.filter((v) => linesOf(fill(v.scene), cols) <= SCENE_LINES);
+    const pool = [fits(wanted), fits(all), wanted].find((list) => list.length);
     const pick = pool[Math.floor(Math.random() * pool.length)];
     sinceSlot = hasSlot(pick.scene) ? 0 : sinceSlot + 1;
     return { scene: fill(pick.scene), options: pick.options.map(fill), beats: pick.beats?.map(fill), rideOn: pick.rideOn && fill(pick.rideOn) };
@@ -753,15 +745,16 @@
       await ditherTo(false);
       setGlow(false);
       level += 1;
-      // The session's first level greets the player before its scene, and
-      // asks the question that teaches how to play. A game opened partway
-      // into a district (from the gallery) is mid-story, so it gets neither;
-      // nor does one opened at a district the gallery reached by travelling on.
+      // The session's first level greets the player on a card of its own,
+      // before its scene. A game opened partway into a district (from the
+      // gallery) is mid-story, so it gets no greeting; nor does one opened
+      // at a district the gallery reached by travelling on.
       const arriving = /^c\d+-d\d+$/.test(id) && !midway;
       const words = wording(data);
-      const welcome = "Welcome to Pixel City! " + (slots.quest ? "You're here looking for " + slots.quest + ". " : "");
-      if (level === 1 && arriving) sinceSlot = 0;
-      setScene(level === 1 && arriving ? welcome + words.scene + " What's next?" : words.scene);
+      const welcome = "Welcome to Pixel City!" + (slots.quest ? " You're here looking for " + slots.quest + "." : "");
+      const greet = level === 1 && arriving;
+      if (greet) sinceSlot = 0;
+      setScene(greet ? welcome : words.scene);
       const next = prefetch(data.next);
       // On a ride, a choice first plays out as a line of text under the same
       // picture; then on to wherever the ride arrives.
@@ -777,12 +770,13 @@
             : () => play(stop.next, ahead[k]),
         }));
       };
-      showOptions(words.options.map((text, i) => ({
+      const choices = words.options.map((text, i) => ({
         label: text,
         action: words.beats?.[i]
           ? () => { setScene(words.beats[i]); showOptions(stops()); }
           : () => play(data.next[i], next[i]),
-      })));
+      }));
+      showOptions(greet ? [{ label: "Look around", action: () => { setScene(words.scene); showOptions(choices); } }] : choices);
     } catch (err) {
       setGlow(false);
       setScene("Something went wrong: " + err.message);

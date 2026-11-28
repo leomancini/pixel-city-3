@@ -7,9 +7,9 @@
   "Pet sleepy crow"
  ],
  "beats": [
-  "You crank the grooved winch briskly, speeding the climb until the gondola docks beside a humming cloud condenser and the gate clicks open.",
-  "You squeegee a clear circle through sudsy glass, revealing rainbow sprinklers just as the gondola bumps safely to a halt and slides its door wide.",
-  "The sleepy crow caws softly, nudging a brass rain-token into your palm as the gondola settles beside giant wooden cisterns and unlatches its gate."
+  "You crank the winch briskly until the gondola docks by a humming cloud condenser.",
+  "You squeegee a clear circle and spot rainbow sprinklers just as the gondola bumps to a halt.",
+  "The sleepy crow nudges a brass rain-token into your palm as the gate unlatches."
  ],
  "next": [
   "c14-d2",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay aboard as cool mist tickles your cheeks, riding past the stop to the terminal. After switching to the night funicular, you roll gently into the starry chatter of Comet Watch Rooftop.",
+   "beat": "You ride past the stop in cool mist, then the night funicular rolls into Comet Watch Rooftop.",
    "then": "Step off at Comet Watch Rooftop",
    "next": "c14-d0"
   }
@@ -44,11 +44,11 @@
     "Stroke the crow"
    ],
    "beats": [
-    "You turn the sturdy gear handle, accelerating your rise until the lift aligns with a humming cloud condenser and the gate swings open.",
-    "You drag the squeegee across wet soap to spot sparkling rainbow sprinklers, right as the platform bumps to a stop and opens its door.",
-    "The crow chirps warmly and drops a brass rain-token into your hand while the carriage settles by giant wooden cisterns, unlatching its gate."
+    "You turn the gear handle and rise faster to a humming cloud condenser.",
+    "You drag the squeegee through the soap and spot rainbow sprinklers as the platform bumps to a stop.",
+    "The crow chirps and drops a brass rain-token in your hand by the wooden cisterns."
    ],
-   "ride_on": "You stay aboard while cool vapor drifts past your ears, riding all the way to the end. Transferring to the night funicular, you glide up into bustling Comet Watch Rooftop."
+   "ride_on": "You stay aboard to the end, then take the night funicular up to Comet Watch Rooftop."
   },
   {
    "scene": "Cool lavender smog swirls around the open lift as you hum {tune}.",
@@ -58,11 +58,11 @@
     "Greet the crow"
    ],
    "beats": [
-    "Muscling the bronze wheel round and round speeds your ascent, docking smoothly beside a humming cloud condenser as the latch clicks free.",
-    "A brisk swipe of the rubber blade exposes brilliant rainbow sprinklers just as the lift thuds into place and slides open.",
-    "You gently stroke glossy feathers; the bird gifts you a tiny brass rain-token as the gondola reaches giant wooden cisterns, releasing its gate."
+    "Muscling the bronze wheel round speeds your ascent. You dock beside a humming cloud condenser.",
+    "A swipe of the rubber blade shows rainbow sprinklers as the lift thuds into place.",
+    "You stroke glossy feathers and the bird gifts you a brass rain-token at the cisterns."
    ],
-   "ride_on": "Remaining on the lift, you let damp breezes swirl around your beanie. You catch the connecting night funicular at the depot, climbing smoothly into glowing Comet Watch Rooftop."
+   "ride_on": "You stay on in the damp breeze, then catch the night funicular to Comet Watch Rooftop."
   },
   {
    "scene": "Ropes creak gently as the steel scaffold floats past high brick chimneys.",
@@ -72,11 +72,11 @@
     "Tickle feathered pal"
    ],
    "beats": [
-    "Spinning the geared handle quickens your travel skyward, pulling up next to a humming cloud condenser where the entry gate clicks wide.",
-    "Wiping a clear circle through thick lather reveals joyful rainbow sprinklers just as the vessel docks safely and pushes its door open.",
-    "A quiet caw sounds as the goggled bird nudges a brass rain-token into your fingers, the car mooring by giant wooden cisterns with an open gate."
+    "Spinning the geared handle quickens your climb to a humming cloud condenser.",
+    "Wiping a circle in the lather reveals joyful rainbow sprinklers just as the vessel docks.",
+    "With a quiet caw, the goggled bird nudges a brass rain-token to you as the gate opens."
    ],
-   "ride_on": "You breeze right past the landing into the quiet terminal. Hopping onto the rumbling night funicular, you coast upward to the sparkling chatter of Comet Watch Rooftop."
+   "ride_on": "You breeze past the landing, then hop on the night funicular to Comet Watch Rooftop."
   }
  ]
 }

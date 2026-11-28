@@ -7,9 +7,9 @@
   "Turn the valve"
  ],
  "beats": [
-  "You scrape a clean portal through thick suds, revealing spinning storm vanes just as the gondola bumps the rain barrel platform and the doors slide open wide.",
-  "The pigeon coos happily, leaves behind an iridescent feather, and swoops out into the breeze right as the cabin docks beside a bubbling cloud tank, doors parting.",
-  "Warm rain-scented mist puffs out with a cheerful whistle, billowing through the opening doors to unveil the rainbow-sprinkled rooftops waiting just outside."
+  "You scrape the suds clear and spot spinning storm vanes as the gondola docks.",
+  "The pigeon coos, leaves a shimmering feather and swoops out as the cabin docks by a cloud tank.",
+  "Warm rain-scented mist whistles out as the doors open on rainbow rooftops."
  ],
  "next": [
   "c14-d2",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put as the gondola glides past, swaying gently through drifting drizzle. At the terminus, you hop aboard the rattling mail train, rolling straight into the cavernous, bear-filled Lost Property Depot.",
+   "beat": "You sway on through the drizzle, then hop on the rattling mail train into Lost Property Depot.",
    "then": "Step off at Lost Property Depot",
    "next": "c14-d3"
   }
@@ -44,11 +44,11 @@
     "Twist red valve"
    ],
    "beats": [
-    "You glide the squeegee down, carving a clear oval to watch whirling storm vanes as the cabin nudges against the rain barrel platform and the doors glide open wide.",
-    "The gentle bird pecks eagerly, leaving a shimmering grey feather behind before flapping outside just as the car docks alongside a bubbly cloud tank with sliding doors.",
-    "A friendly hiss releases fragrant steam that curls through the cabin, drifting outward as the metal doors part to reveal shiny, rainbow-tinted rooftops outside."
+    "You squeegee a clear oval and watch storm vanes whirl as the doors glide open.",
+    "The bird pecks eagerly and leaves a grey feather as the car docks.",
+    "A friendly hiss sends fragrant steam curling out as the doors part on rainbow-tinted rooftops."
    ],
-   "ride_on": "You remain aboard through the gentle drizzle until the final stop, switching to the clattering mail train that rolls into the gigantic, bear-filled Lost Property Depot."
+   "ride_on": "You stay on to the last stop. The mail train rolls into Lost Property Depot."
   },
   {
    "scene": "White soap bubbles coat the windows while you ponder {quest} in the gentle warmth.",
@@ -58,11 +58,11 @@
     "Spin the wheel"
    ],
    "beats": [
-    "Rubber scrapes across the wet glass, framing spinning storm vanes outside just as the tram bumps the wooden barrel platform and the doors part smoothly.",
-    "The cooing pigeon accepts your treat, drops a silky feather, and flutters out the moment the cabin meets the frothing cloud tank and doors open.",
-    "Warm steam whistles into the air with a friendly toot, swirling through the newly opened doors toward glistening rooftops painted with soft rainbow colours."
+    "Rubber scrapes the wet glass, framing storm vanes as the tram bumps the platform.",
+    "The pigeon takes your treat, drops a silky feather and flutters out the doors.",
+    "Warm steam toots out through the doors toward rooftops painted in rainbows."
    ],
-   "ride_on": "You stay in your seat past the stop, riding through the mist to transfer onto the loud mail train, which carries you to the cavernous Lost Property Depot full of bears."
+   "ride_on": "You stay seated, then the loud mail train takes you to Lost Property Depot."
   },
   {
    "scene": "Soapy lather drips down the tall glass as the gondola sways softly.",
@@ -72,11 +72,11 @@
     "Crank the valve"
    ],
    "beats": [
-    "Pulling the squeegee creates a bright window showing wild storm vanes right as the gondola touches the rainy barrel platform and doors slide apart.",
-    "With a cheerful chirp, the pigeon flutters away, leaving a shiny feather behind just as the tram docks beside the bubbling cloud tank and doors slide wide.",
-    "A cloud of fresh, rain-scented vapor billows across the floor, drifting through the parting doors to show bright rooftops glittering under rainbow light."
+    "The squeegee makes a bright window onto wild storm vanes as the gondola docks.",
+    "With a chirp, the pigeon flutters off, leaving a shiny feather as the tram docks by the cloud tank.",
+    "Rain-scented vapor drifts out the doors to rooftops glittering in rainbow light."
    ],
-   "ride_on": "You ride along through the misty drizzle, changing at the end of the line for a bouncy mail train that speeds into the grand, bear-filled Lost Property Depot."
+   "ride_on": "You ride on in the drizzle, then a bouncy mail train speeds to Lost Property Depot."
   }
  ]
 }

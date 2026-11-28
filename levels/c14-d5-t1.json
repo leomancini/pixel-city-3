@@ -7,9 +7,9 @@
   "Open mail chute"
  ],
  "beats": [
-  "You dial past squealing static until a jaunty pirate accordion jig fills the car. The crawler thumps against the Gear Bridge bumper, and the pneumatic doors hiss wide open.",
-  "Sweet clove cider warms you down to your toes while the cabin rattles over the final cable. The crawler glides to a halt, doors parting onto Gear Bridge.",
-  "A pleasant chime rings out and a heavy brass token drops into your hand. Outside, giant cogs mesh into place as the crawler docks and the doors slide back."
+  "You dial past static to a jaunty pirate accordion jig. The crawler thumps the Gear Bridge bumper.",
+  "Sweet clove cider warms you to your toes as the doors part onto Gear Bridge.",
+  "A chime rings and a heavy brass token drops into your hand as the crawler docks."
  ],
  "next": [
   "c14-d1",
@@ -30,7 +30,7 @@
   },
   {
    "label": "Stay on",
-   "beat": "You stay put, rolling past Gear Bridge as suspension grease gently mists the windows. At the depot, you transfer onto a creaking window-cleaner gondola that floats you straight up to Rainmaker Rooftops.",
+   "beat": "You stay put past Gear Bridge. A creaking gondola floats you up to Rainmaker Rooftops.",
    "then": "Step off at Rainmaker Rooftops",
    "next": "c14-d2"
   }
@@ -44,11 +44,11 @@
     "Check brass chute"
    ],
    "beats": [
-    "Static clears into a lively accordion tune that gets feet tapping. The car bumps into the Gear Bridge station bumper, and pneumatic doors hiss open.",
-    "The sweet, spiced cider warms your hands through the paper cup. Cable wheels hum to a stop against the dock, and sliding doors rattle wide.",
-    "A chime rings as a shiny metal token plinks into your palm. Giant gears lock outside, and the exit doors slide open with a gentle whoosh."
+    "Static clears into a lively accordion tune as the car bumps the Gear Bridge bumper.",
+    "The spiced cider warms your hands through the cup as the doors rattle wide.",
+    "A shiny metal token plinks into your palm. Giant gears lock and the doors open."
    ],
-   "ride_on": "You keep your seat, coasting past Gear Bridge through the mist. At the end depot, you board a creaky window-cleaner gondola that floats all the way to Rainmaker Rooftops."
+   "ride_on": "You coast past Gear Bridge in the mist, then board a creaky gondola to Rainmaker Rooftops."
   },
   {
    "scene": "Luggage rests in overhead racks while evening colors streak past the window glass.",
@@ -58,11 +58,11 @@
     "Inspect mail slot"
    ],
    "beats": [
-    "You twist the dial until accordion music bounces happily through the compartment. The vehicle thuds against the Gear Bridge buffer, and the pneumatic doors open.",
-    "A sip of clove cider takes the chill away. Outside, the cables slow as the car settles into Gear Bridge and the doors pull apart smoothly.",
-    "A satisfying ping sounds and a thick brass token clatters down. The car docks against massive gears, and the exit doors slide open to the platform."
+    "You twist the dial and accordion music bounces out at the Gear Bridge buffer.",
+    "A sip of clove cider takes the chill away. The cables slow as the car settles into Gear Bridge.",
+    "With a ping, a thick brass token clatters down as the car docks by massive gears."
    ],
-   "ride_on": "Passing Gear Bridge, you ride all the way to the depot. There, you switch into a swaying window-cleaner gondola that hoists you up toward Rainmaker Rooftops."
+   "ride_on": "Passing Gear Bridge, you ride on and switch to a swaying gondola up to Rainmaker Rooftops."
   },
   {
    "scene": "A mechanical parrot perches behind you while you ponder your hunt for {quest}.",
@@ -72,11 +72,11 @@
     "Tap pneumatic box"
    ],
    "beats": [
-    "Fiddling with the dial brings in a jolly accordion jig. With a sudden jolt, the car docks at Gear Bridge and the heavy doors hiss open.",
-    "You take the hot cup, enjoying the cinnamon scent. The rattling cables ease to a halt at Gear Bridge, and the sliding doors part before you.",
-    "You pull the flap and catch a smooth brass token as bells ring. The car brakes at Gear Bridge, and the doors glide open right on time."
+    "Fiddling with the dial brings a jolly accordion jig as you dock at Gear Bridge.",
+    "You take the hot cup and enjoy its cinnamon scent. The cables ease to a halt at Gear Bridge.",
+    "You pull the flap and catch a brass token as the car brakes at Gear Bridge."
    ],
-   "ride_on": "You stay aboard as the car rolls on, gliding beyond Gear Bridge. At the terminal depot, you catch an old window-cleaner gondola rising right to Rainmaker Rooftops."
+   "ride_on": "You stay aboard beyond Gear Bridge, then catch an old gondola up to Rainmaker Rooftops."
   }
  ]
 }
