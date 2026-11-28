@@ -23,7 +23,8 @@
        less (whole pixels, down to none) on a card too short to hold four
        lines of text and three options otherwise. 226px is the inside of that
        card with no space between options; each pixel of padding costs five. */
-    --option-pad: clamp(0px, round(down, calc((100cqh - 226px) / 5), 1px), 4px); --indent: 24px;
+    --card-base: 226px; --card-min: 236; --side-ink: 8px; --text-gap: 16px;
+    --option-pad: clamp(0px, round(down, calc((100cqh - var(--card-base)) / 5), 1px), 4px); --indent: 24px;
     --cursor-w: 8px; --cursor-h: 14px; --cursor-top: calc(var(--option-pad) + 7px);
     /* Leading above the first line's capitals / below the last option's
        baseline, plus the 8px the card's border and inner line take. */
@@ -65,7 +66,9 @@
       max(var(--gap), env(safe-area-inset-bottom)) max(var(--gap), env(safe-area-inset-left));
     overscroll-behavior: none;
   }
-  main { width: 100%; max-width: min(350px, 40dvh); height: 100%; display: flex; flex-direction: column; gap: var(--stack-gap); }
+  /* On a big window the game stays about the size of a phone screen,
+     centred, not stretched tall. */
+  main { width: 100%; max-width: min(350px, 40dvh); height: 100%; max-height: 700px; align-self: center; display: flex; flex-direction: column; gap: var(--stack-gap); }
 
   .frame {
     position: relative;
@@ -149,13 +152,13 @@
     border-radius: calc(var(--radius) - 5px);
     /* Optical padding: the glyph ink (not the line box) sits --card-pad from
        the card's outer edge on every side. */
-    padding: calc(var(--card-pad) - var(--ink-top)) calc(var(--card-pad) - 8px) calc(var(--card-pad) - var(--ink-bottom) - var(--option-pad));
+    padding: calc(var(--card-pad) - var(--ink-top)) calc(var(--card-pad) - var(--side-ink)) calc(var(--card-pad) - var(--ink-bottom) - var(--option-pad));
     /* The text sits at the top and the options at the bottom, with whatever
        room is left over between them. */
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 16px;
+    gap: var(--text-gap);
   }
   #scene {
     margin: 0;
@@ -241,6 +244,24 @@
   /* Phones: use the full width. The text card keeps a usable height and the
      picture frame gives up height (cropping the picture top and bottom) when
      the screen is too short for a full square. */
+  /* A desktop window: wider than a phone, so the text wraps to three lines
+     and the card can be a line shorter. The card is a fixed height that just
+     holds three lines and three options, the picture stays square at the
+     column's width, and the game sits in the middle of the window. The text
+     stays 20px: this font has half-pixel details, so on a 2x screen only
+     10px, 20px and 30px draw every stroke on whole pixels. */
+  @media (min-width: 601px) {
+    :root { --card-base: 199px; --card-min: 209; --scene-lines: 3; }
+    /* Up to 460px wide (34 letters a line), less when the window is too
+       short for a square picture that size above the card and buttons. A
+       whole, even number of pixels, so letters stay on the grid. */
+    main { max-width: round(down, min(460px, calc(100dvh - 363px)), 2px); max-height: 883px; justify-content: space-evenly; gap: 0; }
+    /* The space above the picture, between the three blocks and below the
+       buttons is shared out evenly (at least 25px each, at most 40px, beyond
+       which the game stays put in the middle of the window). */
+    body { padding-top: 0; padding-bottom: 0; }
+    .dialog { flex: none; height: 209px; }
+  }
   @media (max-width: 600px) {
     :root { --card-pad: 24px; }
     /* Sit close to the top and bottom edges of the visible area. */
@@ -251,7 +272,7 @@
     /* The screen is always as wide as the column (and the text card). It is
        square when there is room; on a short screen it gives up height and the
        picture is cropped top and bottom, leaving the card its minimum. */
-    main { max-width: none; }
+    main { max-width: none; max-height: none; align-self: auto; }
     /* --frame-size is measured in script (fitFrame): the column width, or
        less on a short screen. */
     .frame {
@@ -373,13 +394,29 @@
   // Phone layout: the screen is the column's width, and as tall as that (square)
   // unless the height left over once the card has a bare minimum and the
   // buttons theirs is less; then the picture is cropped top and bottom.
-  const CARD_MIN = 236;
+  // The least height the text card needs (from the stylesheet, as it depends on the text size).
+  const cardMin = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--card-min")) || 236;
   function fitFrame() {
     const main = document.querySelector("main");
     const gap = parseFloat(getComputedStyle(main).rowGap) || 20;
     const padH = document.querySelector(".pad").offsetHeight;
-    const size = Math.floor(Math.min(main.clientWidth, main.clientHeight - CARD_MIN - padH - 2 * gap));
+    const size = Math.floor(Math.min(main.clientWidth, main.clientHeight - cardMin() - padH - 2 * gap));
     document.documentElement.style.setProperty("--frame-size", Math.max(80, size) + "px");
+    snap();
+  }
+  // Centring can leave the column on a half pixel, and the picture and card
+  // inside it on another. The pixel font only stays sharp when every letter
+  // starts on a whole pixel, so nudge the column, then each block in it, onto one.
+  const desktop = matchMedia("(min-width: 601px)");
+  function snap() {
+    // Desktop only: phones are laid out edge to edge and are left as they are.
+    if (!desktop.matches) return;
+    for (const el of [document.querySelector("main"), ...document.querySelectorAll("main > *")]) {
+      el.style.translate = "";
+      const box = el.getBoundingClientRect();
+      const dx = Math.round(box.left) - box.left, dy = Math.round(box.top) - box.top;
+      if (dx || dy) el.style.translate = `${dx}px ${dy}px`;
+    }
   }
   fitFrame();
   addEventListener("resize", fitFrame);
@@ -580,7 +617,8 @@
 
   // The text is written to take at most four lines, which leaves the card room
   // for three options. How many letters a line holds depends on the screen.
-  const SCENE_LINES = 4;
+  // Four lines on a phone; a desktop window is wider and its card holds three.
+  const sceneLines = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--scene-lines")) || 4;
   function columns() {
     const probe = document.createElement("span");
     probe.textContent = "M".repeat(20);
@@ -615,7 +653,7 @@
     const cols = columns();
     // An option is always a single line; the cursor's indent takes some of it.
     const room = cols - Math.ceil(parseFloat(getComputedStyle(optionsEl).getPropertyValue("--indent")) / (sceneEl.clientWidth / cols || 12));
-    const fits = (list) => list.filter((v) => linesOf(fill(v.scene), cols) <= SCENE_LINES && v.options.every((o) => fill(o).length <= room));
+    const fits = (list) => list.filter((v) => linesOf(fill(v.scene), cols) <= sceneLines() && v.options.every((o) => fill(o).length <= room));
     const pool = [fits(wanted), fits(all), wanted].find((list) => list.length);
     const pick = pool[Math.floor(Math.random() * pool.length)];
     sinceSlot = hasSlot(pick.scene) ? 0 : sinceSlot + 1;
