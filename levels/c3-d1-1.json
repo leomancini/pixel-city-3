@@ -22,7 +22,7 @@
   {
    "scene": "A mysterious hooded figure presents a bright, magical parchment beside a massive vault.",
    "options": [
-    "Accept shimmering parchment",
+    "Accept shiny parchment",
     "Inspect gear vault",
     "Ascend tall ladder"
    ]
@@ -38,7 +38,7 @@
   {
    "scene": "The quiet librarian holds out clues, but you wonder about {quest}.",
    "options": [
-    "Take gleaming manuscript",
+    "Take gleaming scroll",
     "Study heavy doorway",
     "Scale library ladder"
    ]

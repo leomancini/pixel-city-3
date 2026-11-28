@@ -4,7 +4,7 @@
  "options": [
   "Ring desk bell",
   "Greet the bellhop",
-  "Climb shifting staircase"
+  "Climb shifting stairs"
  ],
  "next": [
   "c10-d5-0",
@@ -31,7 +31,7 @@
    "scene": "You skate past the brass door, still hoping to find {quest} inside.",
    "options": [
     "Tap counter bell",
-    "Approach clockwork robot",
+    "Approach windup robot",
     "Mount tracked staircase"
    ]
   },

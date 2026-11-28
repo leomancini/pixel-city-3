@@ -3,7 +3,7 @@
  "scene": "The funicular rattles upward as a clockwork conductor dispenses glowing star tokens.",
  "options": [
   "Take a token",
-  "Inspect forgotten satchel",
+  "Inspect lost satchel",
   "Peer through window"
  ],
  "beats": [
@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Comet Watch Rooftop",
+   "label": "Step off",
    "next": "c14-d0"
   },
   {
    "label": "Stay on",
    "beat": "You rattle on as a spark tickles you, then hop in a sidecar motorbike to Midnight Radio Repair.",
-   "then": "Step off at Midnight Radio Repair",
+   "then": "Step off",
    "next": "c14-d5"
   }
  ],

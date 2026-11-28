@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Lost Property Depot",
+   "label": "Step off",
    "next": "c14-d3"
   },
   {
    "label": "Stay on",
    "beat": "The conductor shares a warm biscuit as you stay put. The bridge crawler chugs up to Gear Bridge.",
-   "then": "Step off at Gear Bridge",
+   "then": "Step off",
    "next": "c14-d1"
   }
  ],

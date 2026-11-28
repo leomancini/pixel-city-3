@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Lost Property Depot",
+   "label": "Step off",
    "next": "c14-d3"
   },
   {
    "label": "Stay on",
    "beat": "You stay put, spot a rogue stamp, then swap to the bridge crawler for Gear Bridge.",
-   "then": "Step off at Gear Bridge",
+   "then": "Step off",
    "next": "c14-d1"
   }
  ],

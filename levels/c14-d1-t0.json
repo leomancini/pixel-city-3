@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Comet Watch Rooftop",
+   "label": "Step off",
    "next": "c14-d0"
   },
   {
    "label": "Stay on",
    "beat": "You stay put to the terminus, then take the mail train into Lost Property Depot.",
-   "then": "Step off at Lost Property Depot",
+   "then": "Step off",
    "next": "c14-d3"
   }
  ],

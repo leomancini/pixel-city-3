@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Comet Watch Rooftop",
+   "label": "Step off",
    "next": "c14-d0"
   },
   {
    "label": "Stay on",
    "beat": "You glide past the platform, then a friendly tow truck rumbles into Neon Sign Hospital.",
-   "then": "Step off at Neon Sign Hospital",
+   "then": "Step off",
    "next": "c14-d4"
   }
  ],

@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Rainmaker Rooftops",
+   "label": "Step off",
    "next": "c14-d2"
   },
   {
    "label": "Stay on",
    "beat": "You ride past the stop in cool mist, then the night funicular rolls into Comet Watch Rooftop.",
-   "then": "Step off at Comet Watch Rooftop",
+   "then": "Step off",
    "next": "c14-d0"
   }
  ],

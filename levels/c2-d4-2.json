@@ -30,7 +30,7 @@
   {
    "scene": "A low hum echoes as you search the starry grid for {quest}.",
    "options": [
-    "Touch constellation grid",
+    "Touch star grid",
     "Rotate gold wheel",
     "Shift notched stick"
    ]

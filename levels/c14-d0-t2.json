@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Rainmaker Rooftops",
+   "label": "Step off",
    "next": "c14-d2"
   },
   {
    "label": "Stay on",
    "beat": "You stay put, dodging a raindrop, then hop on the bridge crawler to Gear Bridge.",
-   "then": "Step off at Gear Bridge",
+   "then": "Step off",
    "next": "c14-d1"
   }
  ],

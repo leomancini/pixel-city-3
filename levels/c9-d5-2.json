@@ -4,7 +4,7 @@
  "options": [
   "Catch falling sparks",
   "Examine control dial",
-  "Climb maintenance ladder"
+  "Climb service ladder"
  ],
  "next": [
   "c9-d5-2-0",

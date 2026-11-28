@@ -3,7 +3,7 @@
  "scene": "Inside the rumbling tram, brass dials tick and passengers doze.",
  "options": [
   "Inspect brass dials",
-  "Greet sleeping passenger",
+  "Greet sleepy passenger",
   "Pull stop cord"
  ],
  "next": [

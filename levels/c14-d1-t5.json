@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Midnight Radio Repair",
+   "label": "Step off",
    "next": "c14-d5"
   },
   {
    "label": "Stay on",
    "beat": "You wave the shop goodbye, then a creaking gondola climbs to Rainmaker Rooftops.",
-   "then": "Step off at Rainmaker Rooftops",
+   "then": "Step off",
    "next": "c14-d2"
   }
  ],
@@ -69,7 +69,7 @@
    "options": [
     "Adjust dashboard radio",
     "Nudge toy badger",
-    "Consult motorcycle driver"
+    "Ask motorbike driver"
    ],
    "beats": [
     "Upbeat accordion sets the driver dancing as you brake beside Midnight Radio Repair.",

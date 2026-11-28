@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Neon Sign Hospital",
+   "label": "Step off",
    "next": "c14-d4"
   },
   {
    "label": "Stay on",
    "beat": "You wave the hospital goodbye and hop on the bridge crawler up to Gear Bridge.",
-   "then": "Step off at Gear Bridge",
+   "then": "Step off",
    "next": "c14-d1"
   }
  ],
@@ -69,7 +69,7 @@
    "options": [
     "Check neon dog",
     "Turn radio dial",
-    "Question friendly driver"
+    "Ask friendly driver"
    ],
    "beats": [
     "Sparking blue with a perky yip, the neon dachshund buzzes as the door pops open.",

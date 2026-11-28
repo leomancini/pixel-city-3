@@ -31,14 +31,14 @@
    "scene": "You arrive under the nebula, still softly humming {tune} to yourself.",
    "options": [
     "Buy steaming drink",
-    "Examine constellation chart",
+    "Examine star chart",
     "Look through lens"
    ]
   },
   {
    "scene": "Festive lights twinkle brightly across the breezy observation roof above town.",
    "options": [
-    "Greet friendly automaton",
+    "Greet friendly robot",
     "Check star chart",
     "Aim rooftop telescope"
    ]

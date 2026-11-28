@@ -186,7 +186,7 @@ Continuity comes first. This is one continuous story, not a series of unrelated 
 Fields:
 - "scene": at most 12 words and 85 characters (it must fit four short lines on a phone), in second person, present tense, describing a single place or moment that would make a good picture. Just the moment: do not end with a question such as "What next?", "Where to?" or "What now?", because the options below already ask it.
 - "options": exactly three distinct actions the player could take next. Each has:
-  - "label": 2 or 3 short words, starting with a verb, no trailing punctuation. The three lead in genuinely different directions.
+  - "label": 2 or 3 short words and at most 21 characters (it must fit one line on a phone), starting with a verb, no trailing punctuation. The three lead in genuinely different directions.
   - "shown": 6 to 14 words naming the specific thing in the picture this option acts on, where it is in the picture (far left, left, centre, right, far right, or up high) and the state it is in BEFORE the option is taken. Three different things in three different parts of the picture.
 - "picture": 35 to 55 words for the illustrator, never shown to the player, describing exactly what is visible at the moment the question is asked: the place, the player and where they stand, anything carried over from the previous picture, and all three "shown" things. Every wide picture is drawn as a flat side view, like a side-scrolling game: one level ground line along the bottom with everything arranged left to right along it, facing the viewer. Describe it that way, and never mention foreground, background, distance, depth or anything receding.
 - "view": "close" or "wide". Use "close" when the player's latest choice was to look closely at, read, study, play or work one particular thing: a notebook, a letter, a map, a game cabinet, a telescope, a puzzle box, a machine's controls. The picture is then a first-person view through the player's eyes, zoomed right in on that thing so it fills the frame, and the scene describes what they see in it. The three options act on parts of that thing or on things lying right beside it, and "shown" says where each sits in the close-up. For a close view the "picture" describes only what is seen up close (the player's own figure is not in it, at most their hands), and the side-view rule below does not apply. Otherwise use "wide". Never use "close" twice in a row: the step after a close view pulls back to "wide".
@@ -403,7 +403,7 @@ async function build(c, d, path, parent, history) {
       const extra = last
         ? `\nThis is the last step in ${name}. Show the direct result of the player's answer, and make that result open up three ways to travel on, which are the three options, in this order:\n${order
             .map((o, i) => `${i + 1}. by ${DISTRICTS[c][o][1]} to ${DISTRICTS[c][o][0]}`)
-            .join("\n")}\nEach option's label is 2 or 3 words starting with a verb and naming that transport or destination. Each transport, or its stop, door, ticket or driver, is plainly visible in the picture, waiting, not yet boarded.`
+            .join("\n")}\nEach option's label is 2 or 3 words and at most 21 characters, starting with a verb and naming that transport or destination. Each transport, or its stop, door, ticket or driver, is plainly visible in the picture, waiting, not yet boarded.`
         : "";
       const prompt = parent
         ? parent.options[path[path.length - 1]]
@@ -612,8 +612,8 @@ Write two things, in second person, present tense, playful and suitable for all 
         throw new Error("Stops model returned an unexpected shape");
       }
       const after = [
-        { label: `Step off at ${toName}`, next: idOf(c, b, []) },
-        { label: "Stay on", beat: out.ride_on, then: `Step off at ${onName}`, next: idOf(c, onward, []) },
+        { label: "Step off", next: idOf(c, b, []) },
+        { label: "Stay on", beat: out.ride_on, then: "Step off", next: idOf(c, onward, []) },
       ];
       await writeFile(new URL(`${id}.json`, OUT), JSON.stringify({ ...ride, beats: out.beats, after }, null, 1));
       await saveLedger();
@@ -709,7 +709,7 @@ ${ride ? `- what happens after each option, as the vehicle pulls in: ${level.bea
 - if they stay on past the stop: ${level.after?.[1]?.beat || ""}\n` : ""}
 Write three new versions of this text. Each describes exactly the same moment and the same picture, in different words: notice different things that are really in the picture, or sounds, smells and feelings that fit it. Keep the playful tone and second person, present tense.
 - "scene": at most 12 words and 85 characters (it must fit four short lines on a phone). Do not end with a question.
-- "options": the same three actions, in the same order, each acting on the same thing as before and meaning the same thing, reworded: 2 or 3 short words, starting with a verb, no trailing punctuation.${ride ? `
+- "options": the same three actions, in the same order, each acting on the same thing as before and meaning the same thing, reworded: 2 or 3 short words and at most 21 characters, starting with a verb, no trailing punctuation.${ride ? `
 - "beats": the same three outcomes, in the same order, reworded, each at most 15 words and 90 characters, keeping what happens and ending as the vehicle pulls in and its doors open.
 - "ride_on": the stay-on line reworded, at most 16 words and 90 characters, keeping where they change and where they arrive.` : ""}
 Each version must be a clear, natural sentence a child could read aloud and understand. Never draw attention to anyone's body or disability; if the player's own prosthetic leg comes up at all, call it a prosthetic leg.

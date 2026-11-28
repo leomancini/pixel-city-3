@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Gear Bridge",
+   "label": "Step off",
    "next": "c14-d1"
   },
   {
    "label": "Stay on",
    "beat": "You stay put past the stop, then hop a tow truck to glowing Neon Sign Hospital.",
-   "then": "Step off at Neon Sign Hospital",
+   "then": "Step off",
    "next": "c14-d4"
   }
  ],

@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Neon Sign Hospital",
+   "label": "Step off",
    "next": "c14-d4"
   },
   {
    "label": "Stay on",
    "beat": "You wave the hospital goodbye, then board a clanking bridge crawler to Gear Bridge.",
-   "then": "Step off at Gear Bridge",
+   "then": "Step off",
    "next": "c14-d1"
   }
  ],

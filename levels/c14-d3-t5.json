@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Midnight Radio Repair",
+   "label": "Step off",
    "next": "c14-d5"
   },
   {
    "label": "Stay on",
    "beat": "You zoom past under a laundry line, then hop in a tow truck to Neon Sign Hospital.",
-   "then": "Step off at Neon Sign Hospital",
+   "then": "Step off",
    "next": "c14-d4"
   }
  ],
@@ -41,7 +41,7 @@
    "options": [
     "Twist copper dial",
     "Nudge robot rider",
-    "Unlatch small compartment"
+    "Unlatch small hatch"
    ],
    "beats": [
     "Lively horn melodies crackle out. Midnight Radio Repair's bright doors glide apart.",

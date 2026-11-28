@@ -185,6 +185,10 @@
     font-size: var(--text);
     line-height: var(--line);
     text-transform: uppercase;
+    /* An option is one line, always: one too long for a narrow screen is cut
+       off at the edge instead of wrapping. */
+    white-space: nowrap;
+    overflow: hidden;
     /* Only the option the cursor is on is black. */
     color: #9a9a9a;
   }
@@ -573,7 +577,9 @@
     const wanted = sinceSlot < 3 && quiet.length ? quiet : all;
     // Only wordings whose text fits the card's four lines, when any does.
     const cols = columns();
-    const fits = (list) => list.filter((v) => linesOf(fill(v.scene), cols) <= SCENE_LINES);
+    // An option is always a single line; the cursor's indent takes some of it.
+    const room = cols - Math.ceil(parseFloat(getComputedStyle(optionsEl).getPropertyValue("--indent")) / (sceneEl.clientWidth / cols || 12));
+    const fits = (list) => list.filter((v) => linesOf(fill(v.scene), cols) <= SCENE_LINES && v.options.every((o) => fill(o).length <= room));
     const pool = [fits(wanted), fits(all), wanted].find((list) => list.length);
     const pick = pool[Math.floor(Math.random() * pool.length)];
     sinceSlot = hasSlot(pick.scene) ? 0 : sinceSlot + 1;

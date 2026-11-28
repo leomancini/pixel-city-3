@@ -30,7 +30,7 @@
   {
    "scene": "A glowing lotus drifts peacefully while you search for {quest}.",
    "options": [
-    "Approach glowing machine",
+    "Approach the machine",
     "Touch water flower",
     "Take stone steps"
    ]
@@ -39,7 +39,7 @@
    "scene": "Damp air fills the underground canal where brick arches stretch into darkness.",
    "options": [
     "View soda dispenser",
-    "Photograph floating lotus",
+    "Snap floating lotus",
     "Ascend tiled staircase"
    ]
   }

@@ -3,7 +3,7 @@
  "scene": "The brass meter prints transit passes for three waiting rides.",
  "options": [
   "Ride bicycle rickshaw",
-  "Board suspended monorail",
+  "Board hanging monorail",
   "Take funicular railway"
  ],
  "next": [

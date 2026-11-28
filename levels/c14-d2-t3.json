@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Lost Property Depot",
+   "label": "Step off",
    "next": "c14-d3"
   },
   {
    "label": "Stay on",
    "beat": "You stay put, then hitch a ride on a friendly tow truck to Neon Sign Hospital.",
-   "then": "Step off at Neon Sign Hospital",
+   "then": "Step off",
    "next": "c14-d4"
   }
  ],

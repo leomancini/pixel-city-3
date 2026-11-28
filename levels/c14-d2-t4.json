@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Neon Sign Hospital",
+   "label": "Step off",
    "next": "c14-d4"
   },
   {
    "label": "Stay on",
    "beat": "You stay put past Neon Sign Hospital, then hop a mail train to Lost Property Depot.",
-   "then": "Step off at Lost Property Depot",
+   "then": "Step off",
    "next": "c14-d3"
   }
  ],

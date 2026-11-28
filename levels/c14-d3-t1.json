@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Gear Bridge",
+   "label": "Step off",
    "next": "c14-d1"
   },
   {
    "label": "Stay on",
    "beat": "You stay on and startle the driver. A roaring sidecar motorbike speeds to Midnight Radio Repair.",
-   "then": "Step off at Midnight Radio Repair",
+   "then": "Step off",
    "next": "c14-d5"
   }
  ],

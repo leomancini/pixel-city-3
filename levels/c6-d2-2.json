@@ -3,7 +3,7 @@
  "scene": "You climb the stairs into a bustling, sunlit train concourse.",
  "options": [
   "Read departure board",
-  "Approach newspaper kiosk",
+  "Approach news kiosk",
   "Board red tram"
  ],
  "next": [

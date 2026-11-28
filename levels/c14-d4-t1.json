@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Gear Bridge",
+   "label": "Step off",
    "next": "c14-d1"
   },
   {
    "label": "Stay on",
    "beat": "Gear Bridge fades as you stay put. Soon the night funicular hoists you to Comet Watch Rooftop.",
-   "then": "Step off at Comet Watch Rooftop",
+   "then": "Step off",
    "next": "c14-d0"
   }
  ],
@@ -69,7 +69,7 @@
    "options": [
     "Sort floppy blueprint",
     "Tweak golden bird",
-    "Question friendly engineer"
+    "Ask friendly engineer"
    ],
    "beats": [
     "You press the map flat and pinpoint a back route to the noodle stands as the car stops.",

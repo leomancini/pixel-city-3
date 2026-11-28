@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Neon Sign Hospital",
+   "label": "Step off",
    "next": "c14-d4"
   },
   {
    "label": "Stay on",
    "beat": "You wave past the hospital. A sidecar motorbike putters you to Midnight Radio Repair.",
-   "then": "Step off at Midnight Radio Repair",
+   "then": "Step off",
    "next": "c14-d5"
   }
  ],

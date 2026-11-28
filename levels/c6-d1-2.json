@@ -4,7 +4,7 @@
  "options": [
   "Track neon airship",
   "Examine clock tower",
-  "Focus rooftop greenhouse"
+  "Focus on greenhouse"
  ],
  "next": [
   "c6-d1-2-0",
@@ -39,7 +39,7 @@
    "scene": "Crosshairs line up bright rooftops, a ticking clock, and a floating sky vessel.",
    "options": [
     "Track floating zeppelin",
-    "Observe golden clockwork",
+    "Watch golden clockwork",
     "View leafy solarium"
    ]
   }

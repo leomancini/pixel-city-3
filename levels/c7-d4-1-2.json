@@ -2,9 +2,9 @@
  "id": "c7-d4-1-2",
  "scene": "Atop the ramp, you reach the airport's bustling departure overlook.",
  "options": [
-  "Ride chairlift to Kite Hill",
-  "Board sleigh tram to Snow Globe",
-  "Steer boat to Lighthouse Reef"
+  "Chairlift to Kite Hill",
+  "Tram to Snow Globe",
+  "Boat to Lighthouse Reef"
  ],
  "next": [
   "c7-d0",

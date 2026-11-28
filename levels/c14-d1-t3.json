@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Lost Property Depot",
+   "label": "Step off",
    "next": "c14-d3"
   },
   {
    "label": "Stay on",
    "beat": "You stay put past the depot, then a squeaky gondola drifts up to Rainmaker Rooftops.",
-   "then": "Step off at Rainmaker Rooftops",
+   "then": "Step off",
    "next": "c14-d2"
   }
  ],

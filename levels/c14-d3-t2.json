@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Rainmaker Rooftops",
+   "label": "Step off",
    "next": "c14-d2"
   },
   {
    "label": "Stay on",
    "beat": "You stay put, dodging a cloud puff. A sidecar motorbike zips you to Midnight Radio Repair.",
-   "then": "Step off at Midnight Radio Repair",
+   "then": "Step off",
    "next": "c14-d5"
   }
  ],

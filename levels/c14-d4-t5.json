@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Midnight Radio Repair",
+   "label": "Step off",
    "next": "c14-d5"
   },
   {
    "label": "Stay on",
    "beat": "Zooming past, you catch a neon leaf, then switch to the midnight funicular for Comet Watch Rooftop.",
-   "then": "Step off at Comet Watch Rooftop",
+   "then": "Step off",
    "next": "c14-d0"
   }
  ],
@@ -54,7 +54,7 @@
    "scene": "Your brass telescope clinks softly against the metal frame on this bumpy cruise.",
    "options": [
     "Adjust dashboard radio",
-    "Inspect wooden compartment",
+    "Inspect wooden hatch",
     "Tap driver's arm"
    ],
    "beats": [
@@ -68,7 +68,7 @@
    "scene": "The motor hums a steady beat, matching {tune} tucked in your mind.",
    "options": [
     "Fiddle with radio",
-    "Unlatch wooden compartment",
+    "Unlatch wooden hatch",
     "Wave to driver"
    ],
    "beats": [

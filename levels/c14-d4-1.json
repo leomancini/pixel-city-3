@@ -3,7 +3,7 @@
  "scene": "The welder lifts her visor and offers you a crackling test wand.",
  "options": [
   "Take test wand",
-  "Study schematics clipboard",
+  "Study the clipboard",
   "Climb roof ladder"
  ],
  "next": [

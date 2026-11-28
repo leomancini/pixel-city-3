@@ -39,7 +39,7 @@
    "scene": "A cosy hearth crackles softly as you wonder where to find {quest}.",
    "options": [
     "Ask the brewer",
-    "Inspect parchment diagrams",
+    "Inspect paper diagrams",
     "Try warm brew"
    ]
   }

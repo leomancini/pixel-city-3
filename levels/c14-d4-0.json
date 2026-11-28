@@ -3,7 +3,7 @@
  "scene": "You lean over the cluttered worktable, examining intricate bent glass tubes.",
  "options": [
   "Test gas canister",
-  "Read handwritten schematic",
+  "Read handwritten plan",
   "Light mini torch"
  ],
  "next": [

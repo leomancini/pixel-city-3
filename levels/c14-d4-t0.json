@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Comet Watch Rooftop",
+   "label": "Step off",
    "next": "c14-d0"
   },
   {
    "label": "Stay on",
    "beat": "You stay put as the funicular climbs on, then hop onto a bridge crawler to Gear Bridge.",
-   "then": "Step off at Gear Bridge",
+   "then": "Step off",
    "next": "c14-d1"
   }
  ],

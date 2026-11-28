@@ -25,13 +25,13 @@
  "view": "interior",
  "after": [
   {
-   "label": "Step off at Midnight Radio Repair",
+   "label": "Step off",
    "next": "c14-d5"
   },
   {
    "label": "Stay on",
    "beat": "You wave Midnight Radio Repair goodbye and board the bridge crawler to Gear Bridge.",
-   "then": "Step off at Gear Bridge",
+   "then": "Step off",
    "next": "c14-d1"
   }
  ],

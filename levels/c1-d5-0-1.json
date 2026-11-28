@@ -3,7 +3,7 @@
  "scene": "The whistling gauge vents blue steam, revealing three bustling transit departures.",
  "options": [
   "Ride Arcade monorail",
-  "Board Observatory funicular",
+  "Board the funicular",
   "Hail lantern rickshaw"
  ],
  "next": [
@@ -40,7 +40,7 @@
    "options": [
     "Board waiting monorail",
     "Step onto funicular",
-    "Approach friendly rickshaw"
+    "Approach the rickshaw"
    ]
   }
  ]

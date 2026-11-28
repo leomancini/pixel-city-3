@@ -31,8 +31,8 @@
    "scene": "You leave the bright elevator, still wondering how to find {quest} here.",
    "options": [
     "Scale rolling ladder",
-    "Question cloaked librarian",
-    "Inspect glowing catalogue"
+    "Ask cloaked librarian",
+    "Inspect the catalogue"
    ]
   },
   {

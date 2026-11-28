@@ -3,7 +3,7 @@
  "scene": "The glowing key unlocks an atrium transit hub with three waiting departures.",
  "options": [
   "Take rooftop escalator",
-  "Board noodle-cart monorail",
+  "Board noodle monorail",
   "Enter bamboo cable car"
  ],
  "next": [

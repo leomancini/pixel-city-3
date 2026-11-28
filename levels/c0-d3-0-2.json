@@ -30,7 +30,7 @@
   {
    "scene": "Salty harbour air fills the breeze while you search for {quest}.",
    "options": [
-    "Head downstairs underground",
+    "Head down underground",
     "Walk down ramp",
     "Climb into cabin"
    ]

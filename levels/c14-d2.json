@@ -4,7 +4,7 @@
  "options": [
   "Inspect glass tank",
   "Turn iron valve",
-  "Climb maintenance ladder"
+  "Climb service ladder"
  ],
  "next": [
   "c14-d2-0",
