@@ -23,7 +23,7 @@
    "scene": "Your skates click onto the tiled platform under buzzing purple lights.",
    "options": [
     "Play capsule machine",
-    "Eat hot ramen",
+    "Order hot ramen",
     "Enter glowing arch"
    ]
   },
@@ -38,7 +38,7 @@
   {
    "scene": "Delicious broth smells drift past as gamers flock to the flashing gates.",
    "options": [
-    "Win prize ball",
+    "Drop in gold coin",
     "Buy steaming soup",
     "Glide past lanterns"
    ]

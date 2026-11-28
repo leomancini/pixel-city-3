@@ -29,7 +29,7 @@
   {
    "scene": "You tap your cane onto the platform while humming {tune} above the noise.",
    "options": [
-    "Catch toy cat",
+    "Try for toy cat",
     "Ask robotic clerk",
     "Part beaded curtain"
    ]
@@ -37,7 +37,7 @@
   {
    "scene": "Bright neon signs buzz warmly across the busy station platform tonight.",
    "options": [
-    "Win prize cat",
+    "Work the claw",
     "Approach ticket counter",
     "Check out pinball"
    ]

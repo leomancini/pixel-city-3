@@ -709,7 +709,7 @@ ${ride ? `- what happens after each option, as the vehicle pulls in: ${level.bea
 - if they stay on past the stop: ${level.after?.[1]?.beat || ""}\n` : ""}
 Write three new versions of this text. Each describes exactly the same moment and the same picture, in different words: notice different things that are really in the picture, or sounds, smells and feelings that fit it. Keep the playful tone and second person, present tense.
 - "scene": at most 12 words and 85 characters (it must fit four short lines on a phone). Do not end with a question.
-- "options": the same three actions, in the same order, each acting on the same thing as before and meaning the same thing, reworded: 2 or 3 short words and at most 21 characters, starting with a verb, no trailing punctuation.${ride ? `
+- "options": the same three actions, in the same order, each acting on the same thing as before and meaning the same thing, reworded (name the action the player takes, never its result: "Play claw machine", not "Win prize cat"): 2 or 3 short words and at most 21 characters, starting with a verb, no trailing punctuation.${ride ? `
 - "beats": the same three outcomes, in the same order, reworded, each at most 15 words and 90 characters, keeping what happens and ending as the vehicle pulls in and its doors open.
 - "ride_on": the stay-on line reworded, at most 16 words and 90 characters, keeping where they change and where they arrive.` : ""}
 Each version must be a clear, natural sentence a child could read aloud and understand. Never draw attention to anyone's body or disability; if the player's own prosthetic leg comes up at all, call it a prosthetic leg.

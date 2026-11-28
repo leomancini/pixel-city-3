@@ -30,7 +30,7 @@
   {
    "scene": "You hum {tune} as the fortune machine buzzes on the wooden boardwalk.",
    "options": [
-    "Grab white card",
+    "Read white card",
     "Spin side dial",
     "Visit the carousel"
    ]

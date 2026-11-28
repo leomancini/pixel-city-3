@@ -30,8 +30,8 @@
   {
    "scene": "Neon lights reflect on the tiles while you continue searching for {quest}.",
    "options": [
-    "Win a plushie",
-    "Eat robot ramen",
+    "Try for a plushie",
+    "Order robot ramen",
     "Pick cold drink"
    ]
   },
