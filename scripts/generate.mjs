@@ -299,7 +299,7 @@ Player: the player is ${PLAYER}, about one third of the image height, sitting or
 // so every picture is also generated against the same reference image.
 const camera = (PLAYER, view) => (view === "close" ? closeView(PLAYER) : view === "interior" ? interiorView(PLAYER) : wideView(PLAYER));
 const artStyle = (PLAYER, view) => `Draw a new scene for a pixel art video game, in exactly the art style of the STYLE REFERENCE image (the first attached image). The reference shows the style only: match its pixel size, outline weight, shading, colour palette, lighting, level of detail, camera and the scale of its people, but draw the new scene described below from scratch. Do not copy any of the reference's content: not its buildings, shopfronts, tram, tram stop, people or main character.${camera(PLAYER, view)}
-Style: highly detailed 16-bit pixel art with the reference's fine, uniform pixel size, clean dark outlines, flat shading with a little dithering, and its dusk palette of deep purples and blues with warm window and neon accents, indoors as well as outdoors. Many small characters and props. No text, no letters, no UI.
+Style: highly detailed 16-bit pixel art with the reference's fine, uniform pixel size, clean dark outlines, flat shading with a little dithering, and its dusk palette of deep purples and blues with warm window and neon accents, indoors as well as outdoors. Many small characters and props. No text, no letters, no UI: never write captions, labels, subtitles, option names or numbers anywhere in the picture, and draw any sign, screen, ticket or poster with pictograms or tiny illegible marks instead of readable words.
 Framing: a square, full-bleed image. The scene fills the whole canvas edge to edge on all four sides, with detailed artwork right up to every edge. No border, frame, vignette, letterbox bars, or empty black or blank bands at the top, bottom or sides; the ground or street continues, fully drawn, to the bottom edge.`;
 
 const STYLE_REFERENCE = (await readFile(new URL("../art/style-reference.jpg", import.meta.url))).toString("base64");
@@ -332,7 +332,7 @@ async function generateImage(player, { scene, picture, options, view }, prompt, 
   // subject is drawn, and a door the player can "open" is drawn shut.
   const choices = `\nThe player will next choose one of these three options, so the picture must clearly show the subject of each one, large enough to recognise, each in a different part of the picture:\n${options
     .map((o, i) => `${i + 1}. "${o.label}"${o.shown ? `: ${o.shown}` : ""}`)
-    .join("\n")}\nNone of these has happened yet. Show the moment before: all three subjects are visible and still in their untouched state.`;
+    .join("\n")}\nNone of these has happened yet. Show the moment before: all three subjects are visible and still in their untouched state. The option names above are only to tell you what to draw: do not write them, or any other words, in the picture, not as a caption strip and not on a sign.`;
   const interaction = await ai.interactions.create({
     model: IMAGE_MODEL,
     input: [
@@ -530,6 +530,35 @@ The three options are three different things to do on board, each about somethin
     } catch (err) {
       console.error(`${id} attempt ${attempt} failed: ${String(err.message).slice(0, 200)}`);
       await saveLedger();
+      await new Promise((r) => setTimeout(r, 4000 * attempt));
+    }
+  }
+  failed += 1;
+}
+
+// Draw an existing level's picture again, keeping its text and choices: for
+// a picture that came out wrong, such as one with its options written on it.
+async function redrawLevel(id) {
+  const level = await exists(id);
+  if (!level) return console.error(`${id}: no such level`);
+  if (ledger.usd >= BUDGET) { stopped = true; return; }
+  const [, c, , steps] = /^c(\d+)-d(\d+)((?:-\d)*)$/.exec(id);
+  const path = steps.split("-").filter(Boolean).map(Number);
+  const parentId = path.length ? id.slice(0, -2) : null;
+  const parent = parentId && await exists(parentId);
+  const previous = parent && { picture: parent.picture, options: parent.options, view: parent.view, image: `data:image/jpeg;base64,${(await readFile(new URL(`${parentId}.jpg`, OUT))).toString("base64")}` };
+  const story = { scene: level.scene, picture: level.picture, view: level.view, options: level.options.map((label, i) => ({ label, shown: level.shown?.[i] || "" })) };
+  const prompt = parent ? parent.options[path[path.length - 1]] : "";
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const image = await generateImage(CHARACTERS[Number(c)], story, prompt, parent ? [`Player chose: to arrive Then: ${parent.scene}`] : [], previous);
+      await writeFile(new URL(`${id}.jpg`, OUT), Buffer.from(image, "base64"));
+      made += 1;
+      await saveLedger();
+      console.log(`${id} redrawn  $${ledger.usd.toFixed(2)}`);
+      return;
+    } catch (err) {
+      console.error(`${id} redraw attempt ${attempt} failed: ${String(err.message).slice(0, 200)}`);
       await new Promise((r) => setTimeout(r, 4000 * attempt));
     }
   }
@@ -851,7 +880,10 @@ if (PILOT) {
   await Promise.all(ids.map((id) => slot(() => addVariants(id))));
   await writeIndex();
 } else if (process.argv.includes("--redraw")) {
-  //   node scripts/generate.mjs --redraw c14-d0-t3 c14-d1-t0   redraw these rides
+  //   node scripts/generate.mjs --redraw c14-d0-t3 c6-d5 c6-d5-0
+  // Redraw these pictures, in the order given (a level before the ones after
+  // it, so each is drawn from its new previous picture).
+  for (const id of process.argv.filter((x) => /^c\d+-d\d+(-\d)*$/.test(x))) await redrawLevel(id);
   for (const id of process.argv.filter((x) => RIDE_ID.test(x))) {
     const [, c, a, b] = /^c(\d+)-d(\d+)-t(\d+)$/.exec(id).map(Number);
     await slot(() => redrawRide(c, a, b));
