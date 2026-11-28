@@ -436,7 +436,8 @@
     clearInterval(typing);
     typing = null;
     untyped = [];
-    for (const hidden of document.querySelectorAll("#scroll .h")) hidden.classList.remove("h");
+    // A ride's countdown keeps its own time (the letters marked "tick").
+    for (const hidden of document.querySelectorAll("#scroll .h:not(.tick)")) hidden.classList.remove("h");
     return true;
   }
 
@@ -548,20 +549,27 @@
   };
   // On such a ride there is nothing to choose: its line of text, a countdown
   // to the stop, and then the district itself.
-  const TICK_MS = 900;
+  // The countdown is typed like everything else, one character at a time,
+  // only slower: 3, dot, dot, dot, 2, dot, dot, dot, 1, dot, dot, dot.
+  const TICK_MS = 230;
   const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
   async function countDown(data, text, ahead) {
     const here = data.id;
     const still = () => current === here;
-    setScene(text + " Arriving at " + data.arrive + " in 3...");
+    const count = " 3... 2... 1...";
+    setScene(text + " Arriving at " + data.arrive + " in" + count);
     showOptions([]);
-    while (typing && still()) await pause(50);
-    for (const tick of [" 2...", " 1..."]) {
-      await pause(TICK_MS);
+    // Hold the countdown's letters back from the ordinary typing.
+    const ticks = untyped.splice(-[...count].length);
+    for (const letter of ticks) letter.classList.add("tick");
+    while (typing && untyped.length && still()) await pause(40);
+    if (typing) finishTyping();
+    for (const letter of ticks) {
+      if (letter.textContent !== " ") await pause(TICK_MS);
       if (!still()) return;
-      sceneEl.append(tick);
+      letter.classList.remove("h");
     }
-    await pause(TICK_MS);
+    await pause(TICK_MS * 3);
     if (still()) play(data.next[0], ahead[0]);
   }
   let current = null;     // the level on screen
