@@ -23,7 +23,7 @@
     --cursor-w: 8px; --cursor-h: 14px; --cursor-top: 11px;
     /* Leading above the first line's capitals / below the last option's
        baseline, plus the 8px the card's border and inner line take. */
-    --ink-top: 15px; --ink-bottom: 18px;
+    --ink-top: 15px; --ink-bottom: 15px;
   }
   @font-face {
     font-family: "Analog Mono Plus";
@@ -745,8 +745,8 @@
       await ditherTo(false);
       setGlow(false);
       level += 1;
-      // The session's first level greets the player on a card of its own,
-      // before its scene. A game opened partway into a district (from the
+      // The session's first level greets the player in place of its scene
+      // (the two together would not fit the card), with its usual options. A game opened partway into a district (from the
       // gallery) is mid-story, so it gets no greeting; nor does one opened
       // at a district the gallery reached by travelling on.
       const arriving = /^c\d+-d\d+$/.test(id) && !midway;
@@ -776,7 +776,7 @@
           ? () => { setScene(words.beats[i]); showOptions(stops()); }
           : () => play(data.next[i], next[i]),
       }));
-      showOptions(greet ? [{ label: "Look around", action: () => { setScene(words.scene); showOptions(choices); } }] : choices);
+      showOptions(choices);
     } catch (err) {
       setGlow(false);
       setScene("Something went wrong: " + err.message);
